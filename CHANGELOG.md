@@ -2,11 +2,41 @@
 
 ## Contents
 
+- [8.3.0](#830)
 - [8.2.0](#820)
 - [8.1.0](#810)
 - [8.0.1](#801)
 - [8.0.0](#800)
-- [7.0.3](#703)
+
+---
+
+## 8.3.0
+
+Released: **November 30, 2026 at 19:20 UTC**
+
+### Updated packages
+
+#### `ccmm-invenio` 2.6.3
+[2.6.2 → 2.6.3](https://github.com/nrp-cz/ccmm-invenio/compare/v2.6.2...v2.6.3)
+
+- [`d3d7ebd6`](https://github.com/nrp-cz/ccmm-invenio/commit/d3d7ebd67113f2e88c07f0812f3392cd60756f25) Add actions permission to release workflow
+- [`6f96c0ad`](https://github.com/nrp-cz/ccmm-invenio/commit/6f96c0ad92c47459f3d681e4fee8c70d7e82eba5) fix: save ccmm on oai-pmh updates (#110)
+- [`b74e4edf`](https://github.com/nrp-cz/ccmm-invenio/commit/b74e4edfffbd5991c45756cef81efc18674dc88d) [skip ci] Bump version to v2.6.2
+
+#### `oarepo-app` 8.3.0
+[8.2.0 → 8.3.0](https://github.com/oarepo/oarepo-app/compare/v8.2.0...v8.3.0)
+
+
+#### `oarepo-ui` 14.2.0
+[14.1.0 → 14.2.0](https://github.com/oarepo/oarepo-ui/compare/v14.1.0...v14.2.0)
+
+- [`33e2162b`](https://github.com/oarepo/oarepo-ui/commit/33e2162be00fa9a61b46081e874bccfa264b45d2) feat: add default validation error handler for UI resources
+- [`c2a4b6e9`](https://github.com/oarepo/oarepo-ui/commit/c2a4b6e924d02b2c5441393ad0799dcfff859be8) docs: add CONTRIBUTING and LICENSE, refresh README
+- [`1030f8dd`](https://github.com/oarepo/oarepo-ui/commit/1030f8dd13a4e96ee819eff834d5b202257a18ea) refactor!: remove dead UI code
+- [`d61dce20`](https://github.com/oarepo/oarepo-ui/commit/d61dce208ac576f7e1a21c941e40f13b0a8c5cf4) fix: record detail/preview fixes carried over from #498
+- [`85a0deb7`](https://github.com/oarepo/oarepo-ui/commit/85a0deb77351df45f5e474398d006ca2b539529b) style: prettier fix in FundingRemoteSelectField
+- [`e44ed022`](https://github.com/oarepo/oarepo-ui/commit/e44ed02213a1bb23ef335e338df5d47de57d8e84) refactor!: remove dead banners hook
+- [`45c3034b`](https://github.com/oarepo/oarepo-ui/commit/45c3034b4c9a8716944ac7b7dc64d93bd7c8bc39) [skip ci] Bump version to v14.1.0
 
 ---
 
