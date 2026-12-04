@@ -16,89 +16,62 @@ Homepage = "https://github.com/oarepo/oarepo-app"
 
 [project.optional-dependencies]
 ccmm-development = [
-    "ccmm-invenio>=2.0.0,<3.0.0",
+    "ccmm-invenio>=3.0.0a1,<4.0.0",
 ]
 oaipmh-harvester-development = [
-    "oarepo-oai-pmh-harvester>=9.6.1,<10.0.0",
+    "oarepo-oai-pmh-harvester>=10.0.0a1,<11.0.0",
 ]
 llm-development = [
-    "oarepo-checks>=3.0.0,<4.0.0",
+    "oarepo-checks>=4.0.0a1,<5.0.0",
 ]
 ark-development = [
-    "oarepo-ark>=1.0.0,<2.0.0",
+    "oarepo-ark>=2.0.0a1,<3.0.0",
 ]
 antivirus-development = [
-    "oarepo-antivirus>=1.0.1,<2.0.0",
+    "oarepo-antivirus>=2.0.0a1,<3.0.0",
 ]
 development = [
     "oarepo[s3]>=15.0.0a1,<16.0.0",
     "marshmallow-i18n-messages>=0.1.0,<1.0.0",
-    "oarepo-config>=3.1.0,<4.0.0",
-    "oarepo-communities>=14.0.0,<15.0.0",
-    "oarepo-dashboard>=9.0.0,<10.0.0",
-    "oarepo-glitchtip>=1.3.1,<2.0.0",
+    "oarepo-config>=4.0.0a1,<5.0.0",
+    "oarepo-communities>=15.0.0a1,<16.0.0",
+    "oarepo-dashboard>=10.0.0a1,<11.0.0",
+    "oarepo-glitchtip>=2.0.0a1,<3.0.0",
     "oarepo-invenio-typing-stubs>=0.1.47,<1.0.0",
-    "oarepo-model>=7.0.0,<8.0.0",
-    "oarepo-oidc-einfra>=9.1.0,<10.0.0",
-    "oarepo-rdm>=10.0.0,<11.0.0",
-    "oarepo-requests>=11.0.0,<12.0.0",
-    "oarepo-runtime>=8.0.0,<9.0.0",
-    "oarepo-theme>=7.0.0,<8.0.0",
-    "oarepo-ui>=14.2.0,<15.0.0",
-    "oarepo-vocabularies>=11.0.0,<12.0.0",
-    "oarepo-workflows>=9.0.0,<10.0.0",
-    "oarepo-doi>=8.0.0,<9.0.0",
-    "oarepo-related-resources>=7.0.0,<8.0.0",
-    "oarepo-previewer>=1.0.2,<2.0.0",
-    "oarepo-formats>=1.1.0,<2.0.0",
+    "oarepo-model>=8.0.0a1,<9.0.0",
+    "oarepo-oidc-einfra>=10.0.0a1,<11.0.0",
+    "oarepo-rdm>=11.0.0a1,<12.0.0",
+    "oarepo-requests>=12.0.0a1,<13.0.0",
+    "oarepo-runtime>=9.0.0a1,<10.0.0",
+    "oarepo-theme>=8.0.0a1,<9.0.0",
+    "oarepo-ui>=15.0.0a1,<16.0.0",
+    "oarepo-vocabularies>=12.0.0a1,<13.0.0",
+    "oarepo-workflows>=10.0.0a1,<11.0.0",
+    "oarepo-doi>=9.0.0a1,<10.0.0",
+    "oarepo-related-resources>=8.0.0a1,<9.0.0",
+    "oarepo-previewer>=2.0.0a1,<3.0.0",
+    "oarepo-formats>=2.0.0a1,<3.0.0",
     "pygelf>=0.4.0,<1.0.0",
-    "oarepo-kerberos>=0.2.0,<1.0.0",
+    "oarepo-kerberos>=1.0.0a1,<2.0.0",
 ]
 oarepo15 = [
     "oarepo[rdm,tests]>=15.0.0a1,<16.0.0",
 ]
 tests = [
     "pytest",
-    "pytest-oarepo>=7.0.0,<8.0.0",
+    "pytest-oarepo>=8.0.0a1,<9.0.0",
 ]
 ark = [
-    "oarepo-ark==1.0.0",
 ]
 antivirus = [
-    "oarepo-antivirus==1.0.1",
 ]
 production = [
-    "oarepo[s3]==14.2.7+4.rdm.14.0.6",
-    "marshmallow-i18n-messages==0.4.1",
-    "oarepo-config==3.1.0",
-    "oarepo-communities==14.0.0",
-    "oarepo-dashboard==9.0.0",
-    "oarepo-glitchtip==1.3.1",
-    "oarepo-invenio-typing-stubs==0.1.47",
-    "oarepo-model==7.0.0",
-    "oarepo-oidc-einfra==9.1.0",
-    "oarepo-rdm==10.0.0",
-    "oarepo-requests==11.0.0",
-    "oarepo-runtime==8.0.0",
-    "oarepo-theme==7.0.0",
-    "oarepo-ui==14.2.0",
-    "oarepo-vocabularies==11.0.0",
-    "oarepo-workflows==9.0.0",
-    "oarepo-doi==8.0.0",
-    "oarepo-related-resources==7.0.0",
-    "oarepo-previewer==1.0.2",
-    "oarepo-formats==1.1.0",
-    "pygelf==0.4.3",
-    "oarepo-kerberos==0.2.0",
 ]
 ccmm = [
-    "ccmm-invenio==2.6.3",
 ]
 oaipmh-harvester = [
-    "oarepo-oai-pmh-harvester==9.6.1",
 ]
 llm = [
-    "oarepo-checks==3.0.0",
 ]
 
 [project.entry-points."invenio_config.module"]
