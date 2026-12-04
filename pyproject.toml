@@ -1,6 +1,6 @@
 [project]
 name = "oarepo-app"
-version = "8.3.0"
+version = "9.0.0rc1"
 description = "Add your description here"
 readme = "README.md"
 authors = [
@@ -31,20 +31,20 @@ antivirus-development = [
     "oarepo-antivirus>=2.0.0a1,<3.0.0",
 ]
 development = [
-    "oarepo[s3]>=15.0.0a1,<16.0.0",
+    "oarepo[s3]>=15.0.0b10.dev0,<16.0.0",
     "marshmallow-i18n-messages>=0.1.0,<1.0.0",
-    "oarepo-config>=4.0.0a1,<5.0.0",
+    "oarepo-config>=4.0.0a2,<5.0.0",
     "oarepo-communities>=15.0.0a1,<16.0.0",
     "oarepo-dashboard>=10.0.0a1,<11.0.0",
     "oarepo-glitchtip>=2.0.0a1,<3.0.0",
     "oarepo-invenio-typing-stubs>=0.1.47,<1.0.0",
     "oarepo-model>=8.0.0a1,<9.0.0",
-    "oarepo-oidc-einfra>=10.0.0a1,<11.0.0",
+    "oarepo-oidc-einfra>=10.0.0a2,<11.0.0",
     "oarepo-rdm>=11.0.0a1,<12.0.0",
     "oarepo-requests>=12.0.0a1,<13.0.0",
     "oarepo-runtime>=9.0.0a1,<10.0.0",
     "oarepo-theme>=8.0.0a1,<9.0.0",
-    "oarepo-ui>=15.0.0a1,<16.0.0",
+    "oarepo-ui>=15.0.0a3,<16.0.0",
     "oarepo-vocabularies>=12.0.0a1,<13.0.0",
     "oarepo-workflows>=10.0.0a1,<11.0.0",
     "oarepo-doi>=9.0.0a1,<10.0.0",
@@ -55,20 +55,43 @@ development = [
     "oarepo-kerberos>=1.0.0a1,<2.0.0",
 ]
 tests = [
-    "oarepo[tests]>=15.0.0a1,<16.0.0",
-    "pytest-oarepo>=8.0.0a1,<9.0.0",
+    "oarepo[tests]>=15.0.0b10.dev0,<16.0.0",
+    "pytest-oarepo>=8.0.1a1,<9.0.0",
 ]
-ark = [
-]
-antivirus = [
-]
+ark = []
+antivirus = []
 production = [
+    "oarepo[s3]==15.0.0b10.dev0+2.rdm.15.0.0b10.dev0",
+    "marshmallow-i18n-messages==0.4.1",
+    "oarepo-config==4.0.0a2",
+    "oarepo-communities==15.0.0a1",
+    "oarepo-dashboard==10.0.0a1",
+    "oarepo-glitchtip==2.0.0a1",
+    "oarepo-invenio-typing-stubs==0.1.47",
+    "oarepo-model==8.0.0a1",
+    "oarepo-oidc-einfra==10.0.0a2",
+    "oarepo-rdm==11.0.0a1",
+    "oarepo-requests==12.0.0a1",
+    "oarepo-runtime==9.0.0a1",
+    "oarepo-theme==8.0.0a1",
+    "oarepo-ui==15.0.0a3",
+    "oarepo-vocabularies==12.0.0a1",
+    "oarepo-workflows==10.0.0a1",
+    "oarepo-doi==9.0.0a1",
+    "oarepo-related-resources==8.0.0a1",
+    "oarepo-previewer==2.0.0a1",
+    "oarepo-formats==2.0.0a1",
+    "pygelf==0.4.3",
+    "oarepo-kerberos==1.0.0a1",
 ]
 ccmm = [
+    "ccmm-invenio==3.0.0a1",
 ]
 oaipmh-harvester = [
+    "oarepo-oai-pmh-harvester==10.0.0a1",
 ]
 llm = [
+    "oarepo-checks==4.0.0a1",
 ]
 
 [project.entry-points."invenio_config.module"]

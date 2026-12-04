@@ -2,11 +2,1171 @@
 
 ## Contents
 
+- [9.0.0rc1](#900rc1)
 - [8.3.0](#830)
 - [8.2.0](#820)
 - [8.1.0](#810)
 - [8.0.1](#801)
-- [8.0.0](#800)
+
+---
+
+## 9.0.0rc1
+
+Released: **December 4, 2026 at 13:25 UTC**
+
+> ⚠️ This release contains **breaking changes** — packages marked with 💥 have had a major version bump.
+
+### Updated packages
+
+#### `ccmm-invenio` 3.0.0a1 💥
+[2.6.3 → 3.0.0a1](https://github.com/nrp-cz/ccmm-invenio/compare/v2.6.3...v3.0.0a1)
+
+- [`dcfd2f0d`](https://github.com/nrp-cz/ccmm-invenio/commit/dcfd2f0d6319f1da2dec412668cd58ae8c25bf68) updated dependencies for oarepo 15 (#112)
+- [`c560877b`](https://github.com/nrp-cz/ccmm-invenio/commit/c560877b6085384f00c275f6a8d37e17b714fd04) fix: save ccmm on oai-pmh updates (#111)
+- [`de75c19b`](https://github.com/nrp-cz/ccmm-invenio/commit/de75c19bcd84abe72c421ef7110ac15d3109b3b2) feat: serializer changes for lindat (#107)
+- [`ef90c13f`](https://github.com/nrp-cz/ccmm-invenio/commit/ef90c13f3c60ed0485c82ed409752ddc6b5619b1) Bump version to 3.0.0a1 in pyproject.toml (#106)
+
+#### `invenio-access` 7.2.0 💥
+[6.1.1 → 7.2.0](https://github.com/inveniosoftware/invenio-access/compare/v6.1.1...v7.2.0)
+
+- [`c170aae3`](https://github.com/inveniosoftware/invenio-access/commit/c170aae3a31a1e8b9f6266d7a3fa92c9eecb3e27) release: v7.2.0
+- [`692c5022`](https://github.com/inveniosoftware/invenio-access/commit/692c5022fd6e380bba3d1e34c4d998293819cfaf) release: v7.1.1
+- [`7104530c`](https://github.com/inveniosoftware/invenio-access/commit/7104530c4994556f6a91ad82e871a71a8ded39c5) chore: remove `six` library usage
+- [`9fa21026`](https://github.com/inveniosoftware/invenio-access/commit/9fa210260de233ba03923292906b440247f499ed) chore: apply `ruff` linter fixes
+- [`1251b1d9`](https://github.com/inveniosoftware/invenio-access/commit/1251b1d90ff4d783aa75922ec08742bdceca4b46) chore: drop compat hack for old versions of werkzeug and flask-login
+- [`39abcfa1`](https://github.com/inveniosoftware/invenio-access/commit/39abcfa13272f914d1e18e3527db44b004fdbf9a) release: v7.1.0
+- [`5ddd5eed`](https://github.com/inveniosoftware/invenio-access/commit/5ddd5eedcf87650692eaa6f287ab99f561f15971) perf: evaluate needs/excludes once per Permission.allows()
+- [`5ce9c27f`](https://github.com/inveniosoftware/invenio-access/commit/5ce9c27f859da7526a9443003b1addd764304c4f) perf(cache): reuse action expansions within requests
+- [`29819545`](https://github.com/inveniosoftware/invenio-access/commit/29819545e9c81f6044274eb509fd5f0ccfa17f6c) tests: remove obsolete performance test
+- [`ba8ade73`](https://github.com/inveniosoftware/invenio-access/commit/ba8ade730aac75b5a8bff587c47fde21de514cfa) release: v7.0.2
+- [`2004e10a`](https://github.com/inveniosoftware/invenio-access/commit/2004e10a994a04f744318ce77361073ff7fc736f) fix(ci): run tests on maint-*
+- [`2e842110`](https://github.com/inveniosoftware/invenio-access/commit/2e842110e5c9a0405fe75db6ca84196f743edb98) fix(build): include mo files
+- [`496455fe`](https://github.com/inveniosoftware/invenio-access/commit/496455fe01f3dbc257a4cb156405406971fcfa10) release: v7.0.1
+- [`7c7512b6`](https://github.com/inveniosoftware/invenio-access/commit/7c7512b61bea16fffbf49031ad866cb5f3198e55) chore(cleanup): remove outdated and unnecessary file
+- [`23bdc94a`](https://github.com/inveniosoftware/invenio-access/commit/23bdc94abd1d634085db60c4d2a925309aaaabb6) chore(setup): migrate from setuptools to hatchling
+- [`ba37884c`](https://github.com/inveniosoftware/invenio-access/commit/ba37884c64b51ead57a6f9f3d5ed80cec89f8120) chore(setup): bump dependencies
+- [`8010f59c`](https://github.com/inveniosoftware/invenio-access/commit/8010f59c30c43eb1197b5eb075f0234edb2c9763) release: v7.0.0
+
+#### `invenio-accounts` 10.0.0 💥
+[8.3.2 → 10.0.0](https://github.com/inveniosoftware/invenio-accounts/compare/v8.3.2...v10.0.0)
+
+- [`2f124bfb`](https://github.com/inveniosoftware/invenio-accounts/commit/2f124bfb5f58e202a50182370f00a156277e7016) release: v10.0.0
+- [`360b4d07`](https://github.com/inveniosoftware/invenio-accounts/commit/360b4d07a464642abd315d63a697335455035616) fix: NPE when flask limiter is disabled
+- [`794e2d0d`](https://github.com/inveniosoftware/invenio-accounts/commit/794e2d0d9cf4caa912ccdfeea1e9efc8ae0a0ead) chore: replace pytz.all_timezones usage by zoneinfo.available_timezones
+- [`1b3f3bef`](https://github.com/inveniosoftware/invenio-accounts/commit/1b3f3bef95591aae8d3b4aa4fd08afd6cd84b77b) feat(registration): replace reCAPTCHA with ALTCHA
+- [`ef2b1cf7`](https://github.com/inveniosoftware/invenio-accounts/commit/ef2b1cf74bfba274072de8899b05f3e91f582559) fix(profiles): sanitize full name
+- [`9a787383`](https://github.com/inveniosoftware/invenio-accounts/commit/9a787383063e31b3bfd5c063132634b123fb746f) release: v9.2.0
+- [`1da3dea7`](https://github.com/inveniosoftware/invenio-accounts/commit/1da3dea787ed38eb466a997f70692b8bd32b1351) fix(session): only set session permanent if it wasn't permanent before
+- [`39e65256`](https://github.com/inveniosoftware/invenio-accounts/commit/39e652564c833025861a712c450640785ee0492b) test(session): add set-cookie test
+- [`4bb7b3d2`](https://github.com/inveniosoftware/invenio-accounts/commit/4bb7b3d2b2ba281eae915f9e8e622ba35a8dc590) release: v9.1.0
+- [`bc31af49`](https://github.com/inveniosoftware/invenio-accounts/commit/bc31af498fe37ba7023b9cc676c0323332a17e1f) fix(i18n): include *.mo files in distribution
+- [`254d2952`](https://github.com/inveniosoftware/invenio-accounts/commit/254d2952d782bfbbd8d717bb0cc3bab0c7a500e7) cli: don't allow role changes on externally managed
+- [`36b4f55a`](https://github.com/inveniosoftware/invenio-accounts/commit/36b4f55a166c2dc79dad2aaa42b7f91968f7b032) feat: support unmanaged roles with distinct id and name
+- [`cf89313d`](https://github.com/inveniosoftware/invenio-accounts/commit/cf89313d24c5f71d7b6d8f48e487c6660af353b7) feat: enforce Role id and name are equal
+- [`a4fde4b1`](https://github.com/inveniosoftware/invenio-accounts/commit/a4fde4b1c49ef585451934881d464c910e3364f9) release: v9.0.1
+- [`bc912f94`](https://github.com/inveniosoftware/invenio-accounts/commit/bc912f9481b3395fc7c2a3ca46a088e58c9799dd) chore(cleanup): remove outdated and unnecessary file
+- [`d7af36b4`](https://github.com/inveniosoftware/invenio-accounts/commit/d7af36b48baa792be981a8551d30a051f3362180) chore(format): reformat with black
+- [`ae05ec13`](https://github.com/inveniosoftware/invenio-accounts/commit/ae05ec1352df244dad228a181a5278592174759b) chore(setup): migrate from setuptools to hatchling
+- [`abb5e8a4`](https://github.com/inveniosoftware/invenio-accounts/commit/abb5e8a49aab68372423de8066b99331178e907a) chore(setup): bump dependencies
+- [`b44646dd`](https://github.com/inveniosoftware/invenio-accounts/commit/b44646dd939ccdc872d9322cda993a1ea801a700) release: v9.0.0
+
+#### `invenio-administration` 8.1.0+oarepo.1.ul54jkzk5m46usbe 💥
+[6.1.1+oarepo.2.zpvs2xk2qjftphc5 → 8.1.0+oarepo.1.ul54jkzk5m46usbe](https://github.com/inveniosoftware/invenio-administration/compare/v6.1.1...v8.1.0)
+
+- [`fd55ce50`](https://github.com/inveniosoftware/invenio-administration/commit/fd55ce501366528984229e3c03bf3f729389d875) release: v8.1.0
+- [`49996d4d`](https://github.com/inveniosoftware/invenio-administration/commit/49996d4d83dd627061044e1eff8f8ead939d306e) chore(setup): bump dependencies
+- [`3017024d`](https://github.com/inveniosoftware/invenio-administration/commit/3017024d6f112224a29bdbbeacd9f1e2e8be089f) docs: remove docs and switch to md formatting
+- [`3ce8c667`](https://github.com/inveniosoftware/invenio-administration/commit/3ce8c667d33b8fc7b4fc7e66f6f82173e12bd8a9) release: v8.0.1
+- [`97dddf38`](https://github.com/inveniosoftware/invenio-administration/commit/97dddf38f08d096dea6434ae8d4132753a27b46b) fix: react 18 render issue on admin details view
+- [`3ef1174c`](https://github.com/inveniosoftware/invenio-administration/commit/3ef1174ca70ce5c0fc476e74f3a6e28e2c6ebd1e) feat: upgrade to react 18
+- [`4823bc44`](https://github.com/inveniosoftware/invenio-administration/commit/4823bc44cd3145bea07c7d2167fc32ebdb9a3291) chore(setup): bump dependencies
+- [`20140775`](https://github.com/inveniosoftware/invenio-administration/commit/2014077545696c4bf288d5bc25628a7055cad1e8) release: v8.0.0
+- [`ba379d85`](https://github.com/inveniosoftware/invenio-administration/commit/ba379d85f54649e2d592496c85b57a019cc47e02) feat: introduce passing API endpoint by name instead of raw coding URL
+- [`fd653af4`](https://github.com/inveniosoftware/invenio-administration/commit/fd653af4b6fd43ef6cd19695f0e3671dc510f110) release: v7.3.0
+- [`536ba5f6`](https://github.com/inveniosoftware/invenio-administration/commit/536ba5f63c695f0373ca4b8775974b83e8dc6f7e) release: v7.2.0
+- [`1ff46eb4`](https://github.com/inveniosoftware/invenio-administration/commit/1ff46eb4d81688079001c87979eccc077cfccadf) feat: allow overriding the admin search bundle
+- [`09f13160`](https://github.com/inveniosoftware/invenio-administration/commit/09f13160ab25d15ee74a49fb6cbf75879ba1a6f3) fix: use instantiated schema from service wrapper
+- [`32fefc3d`](https://github.com/inveniosoftware/invenio-administration/commit/32fefc3dd6112c10af41cc92d1562b87756894ba) release: v7.1.1
+- [`3ba343bf`](https://github.com/inveniosoftware/invenio-administration/commit/3ba343bf427d6d4aed8e57cd8a141a86afe86edd) fix(ci): run tests on maint-*
+- [`abfff66f`](https://github.com/inveniosoftware/invenio-administration/commit/abfff66ff71a212d80acdfff11a84eb05de5d27c) fix(build): include mo files
+- [`f2959ea3`](https://github.com/inveniosoftware/invenio-administration/commit/f2959ea3123bad683940e50c01f2e416a24e2821) release: v7.1.0
+- [`5a041a56`](https://github.com/inveniosoftware/invenio-administration/commit/5a041a561ee80564c6939492a2eb1cf78230bec8) fix: preserve dynamic field values on edit
+- [`4862d47f`](https://github.com/inveniosoftware/invenio-administration/commit/4862d47ffbb18926866b5974ff280d3c281e00db) admin: render HTTP errors inside administration layout
+- [`a9d96bde`](https://github.com/inveniosoftware/invenio-administration/commit/a9d96bdeb903893def3e9e9a71b249f05f7596c9) feat(admin): link detail fields
+- [`258c853a`](https://github.com/inveniosoftware/invenio-administration/commit/258c853a22285c51da2710b2799e1458cce587c0) chore(setup): migrate from setuptools to hatchling
+- [`ce4f1d90`](https://github.com/inveniosoftware/invenio-administration/commit/ce4f1d9036877869a1f122f2dad82e1ace5dc66c) chore(setup): bump dependencies
+- [`cad03f1f`](https://github.com/inveniosoftware/invenio-administration/commit/cad03f1f415db43b17423449d0959a89c87f633b) release: v7.0.0
+
+#### `invenio-app-rdm` 15.0.0b10.dev0+oarepo.1.664d5wwmzjib3qzg 💥
+[14.0.6+oarepo.1.qv7ageu44liis5cr → 15.0.0b10.dev0+oarepo.1.664d5wwmzjib3qzg](https://github.com/inveniosoftware/invenio-app-rdm/compare/v14.0.6...v15.0.0b10.dev0)
+
+- [`13646896`](https://github.com/inveniosoftware/invenio-app-rdm/commit/13646896a2fb646dde40d39bbe50e6604b3c771e) chore(setup): bump dependencies
+- [`44d9241e`](https://github.com/inveniosoftware/invenio-app-rdm/commit/44d9241e3ca89df3e90ebba5d9339bae1509cef7) release: v15.0.0b10.dev0
+- [`6202992b`](https://github.com/inveniosoftware/invenio-app-rdm/commit/6202992ba19a6f5fad1608fd8208e137192bfa89) chore(setup): bump dependencies
+- [`6821407c`](https://github.com/inveniosoftware/invenio-app-rdm/commit/6821407caf0cf840ce6e43c85cf6c79a5746f602) release: v15.0.0b9.dev0
+- [`a374e3fa`](https://github.com/inveniosoftware/invenio-app-rdm/commit/a374e3fa97ae6d3594dc1a47deed3d70ea1467ba) release: v15.0.0b8.dev0
+- [`7902d6d6`](https://github.com/inveniosoftware/invenio-app-rdm/commit/7902d6d663fe351e9ab4404f64c4c13021d3b744) chore(setup): bump dependencies
+- [`cd925830`](https://github.com/inveniosoftware/invenio-app-rdm/commit/cd925830debf8c3f2e75d326aeadf642dc195470) fix: make license section clickable
+- [`5f6db7f8`](https://github.com/inveniosoftware/invenio-app-rdm/commit/5f6db7f8baa9fb5f2dd57485715584c91268ddab) feat: keep the popup in custom licenses
+- [`865cdb3c`](https://github.com/inveniosoftware/invenio-app-rdm/commit/865cdb3cd72d5111a93f29e8a47c112959183743) feat: remove redundant hugerte assets copying
+- [`0a78491d`](https://github.com/inveniosoftware/invenio-app-rdm/commit/0a78491d5cbea7dc8565a10bfe49f90b8c328615) chore: replace pytz.utc usage by datetime.timezone.utc
+- [`ee95bc89`](https://github.com/inveniosoftware/invenio-app-rdm/commit/ee95bc896803f8f6e8af521873dacf4a42062d22) chore(robots): disallow file downloads in various shapes
+- [`e9bb3371`](https://github.com/inveniosoftware/invenio-app-rdm/commit/e9bb3371ebaf1bcd4277420007cf09ca016f50bf) chore(robots): explicitly set plaintext mimetype for the response
+- [`60c4101d`](https://github.com/inveniosoftware/invenio-app-rdm/commit/60c4101d27838d58767d3c6f056045baf62bdc04) fix(banners): prevent banners from being queried/rendered on error pages
+- [`e22e92cc`](https://github.com/inveniosoftware/invenio-app-rdm/commit/e22e92cc22a58331b9c4d780bc74df62591ead58) feat(records-ui): eagerly provide the default record citation text
+- [`a5eaef81`](https://github.com/inveniosoftware/invenio-app-rdm/commit/a5eaef81c5201fecdfe90d98b57a8fb8100e73ca) fix: semantic ui regressions
+- [`45b3afc3`](https://github.com/inveniosoftware/invenio-app-rdm/commit/45b3afc3d432cad99406259f794f7a392d85557e) feat: upgrade react to version 18
+- [`5e3ab1cd`](https://github.com/inveniosoftware/invenio-app-rdm/commit/5e3ab1cd5f933fc62f1cb5f309fa954562371ba4) chore(setup): bump dependencies
+- [`9fdc5d9f`](https://github.com/inveniosoftware/invenio-app-rdm/commit/9fdc5d9f806abf9d7bc24975b84b04663de6e223) release: v15.0.0b7.dev0
+- [`8690765a`](https://github.com/inveniosoftware/invenio-app-rdm/commit/8690765aca57ef8516176bcb3366d29b80d4e9f5) fix(ui): align community records search controls on mobile
+- [`72f19feb`](https://github.com/inveniosoftware/invenio-app-rdm/commit/72f19febf82159cab6e664539efd02f24a6696b4) fix(records): truncate meta description and link-preview title
+- [`dd166563`](https://github.com/inveniosoftware/invenio-app-rdm/commit/dd166563bc571f14857c105ee4348140d2f4fa79) feat(deposit): optionally collapse empty sections
+- [`3ed34fbe`](https://github.com/inveniosoftware/invenio-app-rdm/commit/3ed34fbee7ae9b27930b32e89483a99025058440) docs: remove docs directory and switch to md formatting
+- [`7af0d5d2`](https://github.com/inveniosoftware/invenio-app-rdm/commit/7af0d5d2e11afa2e5c41be6768c7ece36b957ba0) fix(search): increase .meta class line-height to 1.43em
+- [`90c7be99`](https://github.com/inveniosoftware/invenio-app-rdm/commit/90c7be9912a6cf5c31d11ba5ac8cc73aeb5e7454) fix: set meta line-height relative to them default line-height
+- [`e5e74c18`](https://github.com/inveniosoftware/invenio-app-rdm/commit/e5e74c180899ac99bf88c81d723cc62c911e56f3) feat+fix: add admin moderation requests API to correctly aggregate/filter
+- [`9244d556`](https://github.com/inveniosoftware/invenio-app-rdm/commit/9244d5567697bbff6449e38bc401d726a20837cd) chore(tests): address deprecation es_clear -> search_clear
+- [`2a6a872f`](https://github.com/inveniosoftware/invenio-app-rdm/commit/2a6a872fbfba1c5196eb8fd28587083e4520b08d) fix(ui): reset login button loading state on bfcache restore
+- [`49cfac06`](https://github.com/inveniosoftware/invenio-app-rdm/commit/49cfac060a7547e1052109eb404bac6fd2274eb7) fix(deposit): pass the record_quota max_file_size to the UI
+- [`4afd99c6`](https://github.com/inveniosoftware/invenio-app-rdm/commit/4afd99c6ea6fc2be25950f63de2eedf59462dcb3) fix(previewer): handle zip preview errors
+- [`0fe9710c`](https://github.com/inveniosoftware/invenio-app-rdm/commit/0fe9710c05a5cefb370ca5e86642640cf70c6675) chore(deps): bump rdm-records to 36
+- [`08f82349`](https://github.com/inveniosoftware/invenio-app-rdm/commit/08f823494763847cd9bffda90bc022dde41f6c6a) release: v15.0.0b6.dev0
+- [`1fc26925`](https://github.com/inveniosoftware/invenio-app-rdm/commit/1fc26925d80ec0ea1a05fde68782c75caaf34dc1) fix: provide missing config to load deletion request in admin
+- [`82fe15ed`](https://github.com/inveniosoftware/invenio-app-rdm/commit/82fe15ed3760f7d8e93fcc900797a3a9d1a9419e) fix: remove unsafe safe filter from record macros
+- [`14cc6882`](https://github.com/inveniosoftware/invenio-app-rdm/commit/14cc6882edd56f33bc138af5157ce1e8228df9b6) fix(tombstone): make URLs in removal notes clickable
+- [`66dd5ed7`](https://github.com/inveniosoftware/invenio-app-rdm/commit/66dd5ed74bdccce35b91c815546273c7cb5619e2) release: v15.0.0b5.dev0
+- [`1b09eade`](https://github.com/inveniosoftware/invenio-app-rdm/commit/1b09eade7ce5a4fa58738cfe11eca66c11e6b036) fix(ui): fix spacing on custom field labels
+- [`da819bf5`](https://github.com/inveniosoftware/invenio-app-rdm/commit/da819bf5c9963fe432659021868e3898963e9ffc) fix(ui): align accordion content padding
+- [`2f061818`](https://github.com/inveniosoftware/invenio-app-rdm/commit/2f06181870a0a4e90fc1c20112c34b867caa330b) feat(versions): add resource_type to deserializer
+- [`e200ac00`](https://github.com/inveniosoftware/invenio-app-rdm/commit/e200ac002da06f1da25be2552cb4f2ca38ff6e88) feat(versions): add access_status to deserializer
+- [`f0de7cdb`](https://github.com/inveniosoftware/invenio-app-rdm/commit/f0de7cdb82e372442f07eb900dcb6b096792f292) fix: load only the specialised search bundle
+- [`408aaed2`](https://github.com/inveniosoftware/invenio-app-rdm/commit/408aaed21bf5c003f435f069b22b10edd047a946) packaging: add saml as an extra
+- [`a4001d9b`](https://github.com/inveniosoftware/invenio-app-rdm/commit/a4001d9b38e7b805cec5c0d1ead2f2e932f57325) fix(versions): text for disabled version depends on flag
+- [`dc38b1e1`](https://github.com/inveniosoftware/invenio-app-rdm/commit/dc38b1e1c509a1078018a3e590770dffa34e7539) fix: add spacing to default creatibutors icon (as is done for scheme icons)
+- [`9817f16f`](https://github.com/inveniosoftware/invenio-app-rdm/commit/9817f16fb2f45f1f334e42ac95aa8181eae08237) cleanup: Remove deprecated COMMUNITIES_GROUPS_ENABLED
+- [`f16a8682`](https://github.com/inveniosoftware/invenio-app-rdm/commit/f16a8682937a406d76de46c7aab23e01341b212e) release: v15.0.0b4.dev0
+- [`4c32295d`](https://github.com/inveniosoftware/invenio-app-rdm/commit/4c32295d03cca652a6b5ab5f96dd02e28e85ed17) fix(tests): LegacyAPIWarning
+- [`d9d11789`](https://github.com/inveniosoftware/invenio-app-rdm/commit/d9d117893a6ce7fd1fa6a5654ce623b584992150) fix(tests): DeprecationWarning
+- [`d36e2d31`](https://github.com/inveniosoftware/invenio-app-rdm/commit/d36e2d3161ce02d0205ca4859e5445777c998d4d) fix(tests): DeprecationWarning
+- [`1023e302`](https://github.com/inveniosoftware/invenio-app-rdm/commit/1023e30269e2bc20c8b90b8d54ee6d8dea1ed286) feat(search): add overridable title
+- [`b9fe1b5d`](https://github.com/inveniosoftware/invenio-app-rdm/commit/b9fe1b5d4635ccda8049cd51237b1fbab80d74ab) fix(ui): show link validation error msgs
+- [`cd569aa7`](https://github.com/inveniosoftware/invenio-app-rdm/commit/cd569aa7a077cd8d4ae7283c6a74b3ad4b74201b) config: remove unused APP_RDM_RECORDS_EXPORT_URL config
+- [`98b22eb2`](https://github.com/inveniosoftware/invenio-app-rdm/commit/98b22eb29020a5a349e1972b036470b15947a789) fix: optionally chain user in RecordManagement.recordOwnerID to account for system records
+- [`ad950730`](https://github.com/inveniosoftware/invenio-app-rdm/commit/ad950730bdc937aada767db5916299525ae4958f) 📦 release: v15.0.0b3.dev1
+- [`cf5d08dc`](https://github.com/inveniosoftware/invenio-app-rdm/commit/cf5d08dc7e39848ca6814471f1a0b586c2ae4b1f) chore(deps-dev): bump brace-expansion
+- [`337be050`](https://github.com/inveniosoftware/invenio-app-rdm/commit/337be0504d35f3e994ede5c444e40dd816b21fec) feat(upgrade): migrate role ids to names patch
+- [`12806ed0`](https://github.com/inveniosoftware/invenio-app-rdm/commit/12806ed0c70f8e91463408c584c702ba7a8efe3a) fix: migrate role ids to names across relevant tables w/ new constraints
+- [`53d76b0a`](https://github.com/inveniosoftware/invenio-app-rdm/commit/53d76b0afb2f2cfe93fa124a495ce6bdf9381f3b) fix(config): update deprecated CACHE_TYPE value (#3558)
+- [`773633e8`](https://github.com/inveniosoftware/invenio-app-rdm/commit/773633e8a588b1556bd16c8c7e84f320535fdcf1) 📦 release: v15.0.0b3.dev0
+- [`3098bf66`](https://github.com/inveniosoftware/invenio-app-rdm/commit/3098bf66fb8a153274265220e857a58a09b94162) chore(deps): bump invenio-rdm-records to v35.x
+- [`3c214b84`](https://github.com/inveniosoftware/invenio-app-rdm/commit/3c214b84ced5065d5d5a226af4eac29386ebf190) feat(checks): add subcommunity checks tab
+- [`547f814f`](https://github.com/inveniosoftware/invenio-app-rdm/commit/547f814f8696f683999ceb1df38420478e9b1d8a) views: added comunity slug in request render template
+- [`e95f276c`](https://github.com/inveniosoftware/invenio-app-rdm/commit/e95f276c8365ffca4b0b895e6da4a61d9475e270) feat(ui): add anchor for active tab across page reloads
+- [`9c335a99`](https://github.com/inveniosoftware/invenio-app-rdm/commit/9c335a996687ce0bc2c55164f89ff2f75353e64f) feat(requests): added endpoint to trigger rerunning a check
+- [`557fc660`](https://github.com/inveniosoftware/invenio-app-rdm/commit/557fc6605dd249b0ca31393e76dd92b0df97b2f1) fix(requests): pass community_id to get_runs
+- [`311b0e4b`](https://github.com/inveniosoftware/invenio-app-rdm/commit/311b0e4b7b246789e5751c2aebcf780ca6091473) fix(request_ui): properly fetch subcommunity checks
+- [`ab9a0954`](https://github.com/inveniosoftware/invenio-app-rdm/commit/ab9a09542068cbed0e90f8c7466956fe07e61eec) release: v15.0.0b2.dev1
+- [`4616fdc9`](https://github.com/inveniosoftware/invenio-app-rdm/commit/4616fdc97a4a869b1c2f5b34f8ca505d1086e5d0) feat(search): add overridable ids for result item labels
+- [`35ad3b9e`](https://github.com/inveniosoftware/invenio-app-rdm/commit/35ad3b9e73f4c624b3d1d29f1c000641bc478831) previewer: enable ZIP preview for draft records
+- [`700995a9`](https://github.com/inveniosoftware/invenio-app-rdm/commit/700995a9ad2f5a7a02694d2f86d028eedc758bcd) fix(theme): keep details-list custom field links inline
+- [`fb417c36`](https://github.com/inveniosoftware/invenio-app-rdm/commit/fb417c36883b99f919dc755080b9bf4a3a2daf49) fix(administration): role ui depends on groups
+- [`ddaca69d`](https://github.com/inveniosoftware/invenio-app-rdm/commit/ddaca69dc34d7841d7eb762bc8257b8a7d013fff) fix(build): include mo files
+- [`0af3e2d3`](https://github.com/inveniosoftware/invenio-app-rdm/commit/0af3e2d38c18734c1b147fcb5f507cd81f46be1c) chore(v14/migration): restructure script
+- [`400d7290`](https://github.com/inveniosoftware/invenio-app-rdm/commit/400d72900b70bcd6605bde7d5d7c397e274fe11c) config: fix citation styles for Vancouver and Chicago with csl 1.0.2
+- [`9bec43d5`](https://github.com/inveniosoftware/invenio-app-rdm/commit/9bec43d5f5dbb3dac03f051a036f307cacafbe8d) fix(creatibutors): add selector for modal close button
+- [`6c81ba58`](https://github.com/inveniosoftware/invenio-app-rdm/commit/6c81ba583c9103fb33ff43d85894c25ce429ca4b) feat(Creatibutors): landing-page show-all modal with searching
+- [`df6e4555`](https://github.com/inveniosoftware/invenio-app-rdm/commit/df6e455516af1d0f912734fff5b9526deb81ffc7) fix(creatibuors.html): normalize search and clean-up CSS classes
+- [`8a772bef`](https://github.com/inveniosoftware/invenio-app-rdm/commit/8a772bef322ecac1778c88e3b553c6749c03290e) release: v15.0.0b2.dev0
+- [`da6e1a74`](https://github.com/inveniosoftware/invenio-app-rdm/commit/da6e1a74ba69eef5b6a1dfa86df50582432959af) fix: migration step for removal of user_id column from the transaction table
+- [`7c6a6311`](https://github.com/inveniosoftware/invenio-app-rdm/commit/7c6a63118a7046234283cfa4bcfdcfde92c16b5d) fix: adding server default for system_created
+- [`59c4978e`](https://github.com/inveniosoftware/invenio-app-rdm/commit/59c4978eeb6948c19d9e5487da00e8120f4207fd) fix: unify command with documentation
+- [`c3b3406a`](https://github.com/inveniosoftware/invenio-app-rdm/commit/c3b3406a8a16cb58f0f21e0e4544c0e05c1f098a) Create SECURITY.md
+- [`74cb8f03`](https://github.com/inveniosoftware/invenio-app-rdm/commit/74cb8f03130e8579338df176820f34c8410b7a6e) Apply suggestion from @yarikoptic
+- [`362aa603`](https://github.com/inveniosoftware/invenio-app-rdm/commit/362aa603df510ea17ee85dd5d6547c80b3d5b53f) files: improve external file size display
+- [`7839ba47`](https://github.com/inveniosoftware/invenio-app-rdm/commit/7839ba47b51e9a9a8d08c051cfcba1f18117f23a) release: v15.0.0b1.dev0
+- [`730cdb26`](https://github.com/inveniosoftware/invenio-app-rdm/commit/730cdb26c650334bd160050bc8465a0861d73841) chore(setup): migrate from setuptools to hatchling
+- [`3cc245d1`](https://github.com/inveniosoftware/invenio-app-rdm/commit/3cc245d1381820311c9a55af5f9478433af7af45) fix(admin): update edit roles UI (#3502)
+- [`f631eb69`](https://github.com/inveniosoftware/invenio-app-rdm/commit/f631eb6959502add5411a3e611042d1fd47fe6a7) chore(migration): replace print with secho
+- [`4e2fc9bd`](https://github.com/inveniosoftware/invenio-app-rdm/commit/4e2fc9bd11e3438ddf7007d58627cc36eb6bcd63) chore(migration): add request parent for commenting
+- [`0829dc24`](https://github.com/inveniosoftware/invenio-app-rdm/commit/0829dc24f443ab9b6d975e3521686e0ea6825894) fix(admin): show clear error in View Changes modal on 403
+- [`f18b106a`](https://github.com/inveniosoftware/invenio-app-rdm/commit/f18b106a957fe03c5f23832fee3af4ea0cd0e2bb) chore(setup): bump dependencies
+- [`3acff21a`](https://github.com/inveniosoftware/invenio-app-rdm/commit/3acff21a9e57db112e9172322661622c6dcceea5) chore(git-blame): ignore the SPDX license header commit
+- [`339e3d4b`](https://github.com/inveniosoftware/invenio-app-rdm/commit/339e3d4bffc2adf8891e11758c9227c243baad0d) chore(licenses): update license headers to use SPDX
+- [`1c51a918`](https://github.com/inveniosoftware/invenio-app-rdm/commit/1c51a918fa4a29d3fe724222e9e2eaab89fe88dd) refactor(views): Move get_record_requests to RecordCommunitiesService
+- [`4b1507bb`](https://github.com/inveniosoftware/invenio-app-rdm/commit/4b1507bba871682e70689498790bd1f21e3b48cf) chore(setup): bump dependencies
+- [`6e3a62bf`](https://github.com/inveniosoftware/invenio-app-rdm/commit/6e3a62bfbdb6abe6a344e6414fa19dd6bf8b175f) release: v15.0.0b0.dev0
+
+#### `invenio-audit-logs` 5.2.0 💥
+[3.0.2 → 5.2.0](https://github.com/inveniosoftware/invenio-audit-logs/compare/v3.0.2...v5.2.0)
+
+- [`5b1b96ed`](https://github.com/inveniosoftware/invenio-audit-logs/commit/5b1b96edcb61a13aa13565c39f066471098c6a1b) release: v5.2.0
+- [`fec6cca1`](https://github.com/inveniosoftware/invenio-audit-logs/commit/fec6cca12c1dcf5f75a60507921979f8d83f63d0) chore(setup): bump dependencies
+- [`3e5bf571`](https://github.com/inveniosoftware/invenio-audit-logs/commit/3e5bf5714f8b922e032e89285cdb10c1606e7b33) feat(search): filter audit logs by user_id
+- [`eea39368`](https://github.com/inveniosoftware/invenio-audit-logs/commit/eea39368d913d1176ffd45ecdbd6ae62f8564f2e) release: v5.1.0
+- [`2f360da1`](https://github.com/inveniosoftware/invenio-audit-logs/commit/2f360da1d61685fc4ad2fbfb0308608a9d670c25) chore(setup): bump dependencies
+- [`41c1a161`](https://github.com/inveniosoftware/invenio-audit-logs/commit/41c1a161815fb777f773e19aa5cf3ccda58c743a) release: v5.0.0
+- [`92734424`](https://github.com/inveniosoftware/invenio-audit-logs/commit/9273442471380624e06c8eca96d0008e07e980fb) 📦 release: v4.1.0
+- [`01731212`](https://github.com/inveniosoftware/invenio-audit-logs/commit/0173121248660f2ce924837ce2777df163c41da1) feat: Configuration of service components (#22)
+- [`0bf1fc02`](https://github.com/inveniosoftware/invenio-audit-logs/commit/0bf1fc026c887223e34d865e1db593a0ad6fe06c) release: v4.0.1
+- [`8ba7ed6c`](https://github.com/inveniosoftware/invenio-audit-logs/commit/8ba7ed6c2f2f8da41dce9764ecde5e7c86d2b7c6) chore(setup): migrate from setuptools to hatchling
+- [`a5317a9d`](https://github.com/inveniosoftware/invenio-audit-logs/commit/a5317a9d7e53d058a34e6b6908907f17a360b76f) chore(setup): bump dependencies
+- [`d4a06057`](https://github.com/inveniosoftware/invenio-audit-logs/commit/d4a06057df76423546e8adb28cddc8becbb3584e) release: v4.0.0
+
+#### `invenio-banners` 9.0.0 💥
+[7.1.1 → 9.0.0](https://github.com/inveniosoftware/invenio-banners/compare/v7.1.1...v9.0.0)
+
+- [`bf346cc9`](https://github.com/inveniosoftware/invenio-banners/commit/bf346cc9ad395cb2e1ace04fedb26931facb1334) chore(setup): bump dependencies
+- [`26cfcb15`](https://github.com/inveniosoftware/invenio-banners/commit/26cfcb15c97343e10a20f8c361795b947e86bed4) release: v9.0.0
+- [`0fd2d124`](https://github.com/inveniosoftware/invenio-banners/commit/0fd2d124487d71f942823f7c78323649485c63b8) release: v8.0.2
+- [`c397b41d`](https://github.com/inveniosoftware/invenio-banners/commit/c397b41dac9e058711cb36424c806bb6c906b7b4) fix(ci): run tests on maint-*
+- [`9c21b799`](https://github.com/inveniosoftware/invenio-banners/commit/9c21b7992304f01243c1ec1ec4376f85a78c04c7) fix(build): include mo files
+- [`238ffec2`](https://github.com/inveniosoftware/invenio-banners/commit/238ffec2de95fa7b1826a3b22e23fff365db29fc) release: v8.0.1
+- [`287ba1f3`](https://github.com/inveniosoftware/invenio-banners/commit/287ba1f39899eae726e51351d91a9328d6abf3aa) chore(setup): migrate from setuptools to hatchling
+- [`ca2816e5`](https://github.com/inveniosoftware/invenio-banners/commit/ca2816e5456496d643dbdeffcd522f910e97dfd3) chore(setup): bump dependencies
+- [`32174ee4`](https://github.com/inveniosoftware/invenio-banners/commit/32174ee443af3cf82a10ab17387c30bdc0cd717a) release: v8.0.0
+
+#### `invenio-checks` 13.0.0 💥
+[10.2.1 → 13.0.0](https://github.com/inveniosoftware/invenio-checks/compare/v10.2.1...v13.0.0)
+
+- [`783f5640`](https://github.com/inveniosoftware/invenio-checks/commit/783f564028b3d66f61f368769beb42b26aed7e4f) chore(setup): bump dependencies
+- [`65e7bb76`](https://github.com/inveniosoftware/invenio-checks/commit/65e7bb765116c9e982fabfd05cd4fa46a0b8d952) release: v13.0.0
+- [`09ca8c56`](https://github.com/inveniosoftware/invenio-checks/commit/09ca8c566b7cba223fef56fcadc9cf23d955515a) 📦 release: v12.0.1
+- [`3a9dae2a`](https://github.com/inveniosoftware/invenio-checks/commit/3a9dae2ace6b166392ee02d73e070328c2f0fe9b) fix(components): use past check runs to rerun
+- [`c924aa3e`](https://github.com/inveniosoftware/invenio-checks/commit/c924aa3e57f668c76f37f1ab99c45592d68bbb62) 📦 release: v12.0.0
+- [`9ad24f90`](https://github.com/inveniosoftware/invenio-checks/commit/9ad24f903e669523e88c8ce8fb74e6563bb59a99) feat(checks): add support for subcommunity checks
+- [`e9bd78ae`](https://github.com/inveniosoftware/invenio-checks/commit/e9bd78ae9e25d210cae162bad8b627b09e4afe1f) feat(checks): add member check component
+- [`0deb91f2`](https://github.com/inveniosoftware/invenio-checks/commit/0deb91f2578b66bdc814893862c581324d78b309) refactor(checks): add sync and target_type
+- [`b843e094`](https://github.com/inveniosoftware/invenio-checks/commit/b843e09495c92a0b08c8d8042c8e65c78e0d5429) refactor(checks): pass kwargs to run checks
+- [`e79c7c80`](https://github.com/inveniosoftware/invenio-checks/commit/e79c7c8038427fe047b5d295554943893db5d65b) refactor(ui): display one icon per check type
+- [`bbe8d225`](https://github.com/inveniosoftware/invenio-checks/commit/bbe8d225df2c0ddd29fbb73eb00916afa9cf7b1e) feat(checks): refactored and integrated async checks workflow
+- [`a762b420`](https://github.com/inveniosoftware/invenio-checks/commit/a762b42079139745f8128c1ab2d6e969071c651f) refactor(checks): refactor async checks
+- [`862e49d2`](https://github.com/inveniosoftware/invenio-checks/commit/862e49d22ed5bc41aadd12db97e3dd7bfe44c387) feat(checks): allowing reruning of checks based on flag
+- [`8e7bf767`](https://github.com/inveniosoftware/invenio-checks/commit/8e7bf767eb66184681b6e1ae1b798cfd91415d51) fix(requests): pass community_id to get_runs
+- [`aab71477`](https://github.com/inveniosoftware/invenio-checks/commit/aab714777cea7fb6b39550e9ea0b5c4304d44f98) fix(checks): improve async check execution reliability
+- [`61d7e6d7`](https://github.com/inveniosoftware/invenio-checks/commit/61d7e6d7db423a0a06dc72c425ac79de2208b6b6) fix(ui): handle async error status on checks ui
+- [`97e4bec4`](https://github.com/inveniosoftware/invenio-checks/commit/97e4bec41abedb6fb4ccaac6caa84b7295c865e6) fix(checks): refactored can rerun permission check to class
+- [`632debc4`](https://github.com/inveniosoftware/invenio-checks/commit/632debc46c2f39e1453565a22a8845c9cfa40e49) fix(entrypoint): register invenio checks task
+- [`4c190ab8`](https://github.com/inveniosoftware/invenio-checks/commit/4c190ab8d818da17c0d2d70348a50b7702b1ca98) fix(models): make `is_draft` NOT NULL and remove default for `target_type`
+- [`99f54df6`](https://github.com/inveniosoftware/invenio-checks/commit/99f54df60411e6fe047f569ee5ea77ff91032a2f) refactor(checks): move skip-rerun logic into checks
+- [`72a95aca`](https://github.com/inveniosoftware/invenio-checks/commit/72a95acadb3f36fff339f0b520f63caa4cf299a0) fix(checks): implement CheckTargets registry
+- [`f4be9616`](https://github.com/inveniosoftware/invenio-checks/commit/f4be96164ad4408e8292f3344b4376c028a2aa25) chore: add missing docstring
+- [`731e346a`](https://github.com/inveniosoftware/invenio-checks/commit/731e346af70f45bdcb0890e7a7d1458f5f445913) fix(checks): handle concurrent check runs across publish and edit
+- [`ab963f00`](https://github.com/inveniosoftware/invenio-checks/commit/ab963f00db2e1f70de75cc8c708cdd04065fc03f) feat(rules): allow skipping rules
+- [`5c54c2e7`](https://github.com/inveniosoftware/invenio-checks/commit/5c54c2e71c67c2306a19a46d484de55319cad6aa) feat(checks): add hide_parent_checks to Check
+- [`8bf86b96`](https://github.com/inveniosoftware/invenio-checks/commit/8bf86b96c903d99a0f0accf467c99f3c56ba8ea1) refactor(checks): extract severity icon logic
+- [`8a674708`](https://github.com/inveniosoftware/invenio-checks/commit/8a674708dee7250fdd4839bb8a95162066aab105) refactor(checks): filter visible checks in template
+- [`a2bbc0ee`](https://github.com/inveniosoftware/invenio-checks/commit/a2bbc0eea7614445d8a120547e588b020e1eb5ac) release: v11.0.2
+- [`56823637`](https://github.com/inveniosoftware/invenio-checks/commit/5682363749eef727ea630a9aa00bcb0e1d54cc68) ci: enable CI for feature branches
+- [`2d03cb35`](https://github.com/inveniosoftware/invenio-checks/commit/2d03cb3574ed65ac85e23a6ec8da6d45bb3cee84) fix(build): include mo files
+- [`509eeac5`](https://github.com/inveniosoftware/invenio-checks/commit/509eeac5f8192c6d167e540b9227f1d19aad239a) release: v11.0.1
+- [`eb5b1490`](https://github.com/inveniosoftware/invenio-checks/commit/eb5b1490c642b1e97b33b9f7dcbc99b997d7475b) chore(setup): migrate from setuptools to hatchling
+- [`faa2d04d`](https://github.com/inveniosoftware/invenio-checks/commit/faa2d04dfb8d039d24c063872ab98af45e28e0cc) I18n add translation support for invenio-checks (#49)
+- [`77576ad2`](https://github.com/inveniosoftware/invenio-checks/commit/77576ad27701fb5b6eacf1d9f2dc6bdbdba8cd7d) chore(git-blame): ignore the SPDX license header commit
+- [`2021242e`](https://github.com/inveniosoftware/invenio-checks/commit/2021242ef21d87f83b8c5c82f605f0fb77a77559) chore(licenses): fix some SPDX license headers
+- [`4d349520`](https://github.com/inveniosoftware/invenio-checks/commit/4d349520afb18981a175f3cc7b95b555696742a2) chore(setup): bump dependencies
+- [`6b78f185`](https://github.com/inveniosoftware/invenio-checks/commit/6b78f185fef5e1319916cda7517aedce57c28105) release: v11.0.0
+
+#### `invenio-collections` 11.0.0 💥
+[9.1.1 → 11.0.0](https://github.com/inveniosoftware/invenio-collections/compare/v9.1.1...v11.0.0)
+
+- [`ec212637`](https://github.com/inveniosoftware/invenio-collections/commit/ec2126375d507352d14aec250fd695974cec2f8d) feat: upgrade to react 18
+- [`1919542d`](https://github.com/inveniosoftware/invenio-collections/commit/1919542d8f62e7b4fa88003ec613b8b279c3f044) chore(setup): bump dependencies
+- [`b24f4e11`](https://github.com/inveniosoftware/invenio-collections/commit/b24f4e11f2780a5847d24db7f36325a39bd2f9c8) release: v11.0.0
+- [`0a5394a8`](https://github.com/inveniosoftware/invenio-collections/commit/0a5394a8d60c7dddaa65dcc8b88f900a98855d16) fix: LegacyAPIWarning
+- [`7da8c483`](https://github.com/inveniosoftware/invenio-collections/commit/7da8c4835f188786ea2a2f1046fb71b182d52f94) release: v10.0.3
+- [`b9d4014c`](https://github.com/inveniosoftware/invenio-collections/commit/b9d4014cef0e65539d467fa747d053afce6766d4) fix(build): include mo files
+- [`8700c917`](https://github.com/inveniosoftware/invenio-collections/commit/8700c9175f74989fdfc925e324c96ef90be7bdbc) release: v10.0.2
+- [`6012c280`](https://github.com/inveniosoftware/invenio-collections/commit/6012c2801fe105e08288e03790e27c8a5f681565) fix(babel): initialize a first translations message catalog
+- [`69a5cf8e`](https://github.com/inveniosoftware/invenio-collections/commit/69a5cf8eab6443054f4510167f032bbd30b4173f) release: v10.0.1
+- [`86777037`](https://github.com/inveniosoftware/invenio-collections/commit/86777037eba173e2195b650722ab5f5c480942cf) fix(ci): update publish for backend i18n (#137)
+- [`90e5337a`](https://github.com/inveniosoftware/invenio-collections/commit/90e5337a0b3c7e62c4acb6b4e21137a5e37691a7) fix(i18n): update Transifex config
+- [`28237af6`](https://github.com/inveniosoftware/invenio-collections/commit/28237af682a0cfdff29e3850dd07148b713ccec6) i18n: fix outdated transifex config for UI
+- [`d3cfd9e5`](https://github.com/inveniosoftware/invenio-collections/commit/d3cfd9e53c0308f89b4fef2ede4685351c2b7b7f) i18n: update string format to use %()s instead
+- [`230acd09`](https://github.com/inveniosoftware/invenio-collections/commit/230acd09b2df1593d3da3c7d47aa239559ffece2) fix(i18n): support pyproject extraction
+- [`06372c78`](https://github.com/inveniosoftware/invenio-collections/commit/06372c78950365a0ae049534b4058fc4d78a8d0a) chore(git-blame): ignore the SPDX license header commit
+- [`4b5dd76e`](https://github.com/inveniosoftware/invenio-collections/commit/4b5dd76e7b6acd3f6f05dadaca3c20a49de3c6f0) chore(licenses): fix some SPDX license headers
+- [`a4ca62ee`](https://github.com/inveniosoftware/invenio-collections/commit/a4ca62ee73ad267193853b8ed0424f39a6f09354) chore(setup): bump dependencies
+- [`4b0bebaa`](https://github.com/inveniosoftware/invenio-collections/commit/4b0bebaa935f3067ffda9da2d3d327fd25a038ea) release: v10.0.0
+
+#### `invenio-communities` 30.0.2+oarepo.1.m2y2ze2t3bihytbz 💥
+[28.3.0+oarepo.1.oitvifb6streehxk → 30.0.2+oarepo.1.m2y2ze2t3bihytbz](https://github.com/inveniosoftware/invenio-communities/compare/v28.3.0...v30.0.2)
+
+- [`f7ca20aa`](https://github.com/inveniosoftware/invenio-communities/commit/f7ca20aa99ba2381a6e0d4c4d6dccbd5bf0e8f18) release: v30.0.2
+- [`1f85485f`](https://github.com/inveniosoftware/invenio-communities/commit/1f85485fa003cb86dbff204060033dd3ebf88363) fix: semantic ui regressions
+- [`b54ee6b0`](https://github.com/inveniosoftware/invenio-communities/commit/b54ee6b01e3679fed62b616d30d1715cb67e6084) release: v30.0.1
+- [`e6979489`](https://github.com/inveniosoftware/invenio-communities/commit/e69794897b0b81155dad0b7018e7e23d33af48e5) fix: react 18 render issue on admin details view
+- [`be453429`](https://github.com/inveniosoftware/invenio-communities/commit/be4534292387d23b97b601b14d108700eac6073e) fix: delete community modal focus issue
+- [`91c66a50`](https://github.com/inveniosoftware/invenio-communities/commit/91c66a50960d31b8797a8d82e28c971b30bc3833) feat: upgrade to react 18
+- [`1571d0ee`](https://github.com/inveniosoftware/invenio-communities/commit/1571d0ee4fa7c829d353591ed95b219d9abac398) chore(setup): bump dependencies
+- [`b7006be4`](https://github.com/inveniosoftware/invenio-communities/commit/b7006be42ede02d139fbc1b9b439fff7a9a7c855) release: v30.0.0
+- [`97b66ca9`](https://github.com/inveniosoftware/invenio-communities/commit/97b66ca954a609690242fe0ca2cba84ca86aa2e8) fix(translations): add no results message to select fields explicitly
+- [`95369f40`](https://github.com/inveniosoftware/invenio-communities/commit/95369f40b806d5a8fe7b9a1412abeae32ad6df80) members: make membership-request role configurable
+- [`c8d62318`](https://github.com/inveniosoftware/invenio-communities/commit/c8d62318f8e0406c1b1fcc9a603d7ea6364e21ea) release: v29.3.0
+- [`9d6df193`](https://github.com/inveniosoftware/invenio-communities/commit/9d6df19343dea4def968ac3f24fe4df02c71a952) service: add members_html link and use it in invitations groups modal
+- [`0b2154b4`](https://github.com/inveniosoftware/invenio-communities/commit/0b2154b43970c29afcb96393e26e60eb868fc329) dependencies: remove react-router-dom
+- [`2a46d32b`](https://github.com/inveniosoftware/invenio-communities/commit/2a46d32b454e77d0d2552ff26f59b8e76eebd2d6) fix: fix is_current_user potentially frozen [+]
+- [`d4b5487c`](https://github.com/inveniosoftware/invenio-communities/commit/d4b5487c6f16f6946a99a33af841bd755a92b734) fix: prevent 500 on degenerate community parent field input
+- [`8224da80`](https://github.com/inveniosoftware/invenio-communities/commit/8224da8076a28b873a511f05cbe5ca8a43592be6) release: v29.2.0
+- [`24b3a36a`](https://github.com/inveniosoftware/invenio-communities/commit/24b3a36af118d462e4fb44c32529e2ffdab83447) refactor(schema): align community schemas with custom-fields
+- [`8bfdf571`](https://github.com/inveniosoftware/invenio-communities/commit/8bfdf5715216cd9de6934e79407e221daf17eb03) perf(cache): flush identities with batched scan and unlink
+- [`a414a7ff`](https://github.com/inveniosoftware/invenio-communities/commit/a414a7ffe3a2f3a0cb2e57e5ff617b5e0ba496a7) fix: handle missing logo files
+- [`aeb44be0`](https://github.com/inveniosoftware/invenio-communities/commit/aeb44be0415c6661d50924f00073e2895945e18e) fix: make comunity header title link use self_html
+- [`1f39b64b`](https://github.com/inveniosoftware/invenio-communities/commit/1f39b64ba70156443a5cd87599a08ccfc153b44b) release: v29.1.1
+- [`cfaadf6e`](https://github.com/inveniosoftware/invenio-communities/commit/cfaadf6ec7041f3bc456abb9be40426d4b3ae885) fix(ci): run tests on maint-*
+- [`6e9b675e`](https://github.com/inveniosoftware/invenio-communities/commit/6e9b675e1ab88d711a1eab20770dd27cb962fe47) fix(build): include mo files
+- [`9914d282`](https://github.com/inveniosoftware/invenio-communities/commit/9914d282eb3308477a5c9c6cecbfcbdec23d617a) 📦 release: v29.1.0
+- [`84755e0a`](https://github.com/inveniosoftware/invenio-communities/commit/84755e0a71f0d9006026bc65699f58389eaed887) fix(awards): drop organizations from funding award relation
+- [`d14ca20f`](https://github.com/inveniosoftware/invenio-communities/commit/d14ca20f7a9ff843eda63a83a7af624b46430d04) fix(alembic): alter index safely
+- [`3c2097de`](https://github.com/inveniosoftware/invenio-communities/commit/3c2097de797271b683f2128c67c98e43eb4d0c8f) release: v29.0.2
+- [`a982a17d`](https://github.com/inveniosoftware/invenio-communities/commit/a982a17d63ab620d11520cea73f04c4fb7b2a76c) fix(errors): add error handler for StorageError exceptions
+- [`7d78bdb7`](https://github.com/inveniosoftware/invenio-communities/commit/7d78bdb7416358ca8b8c468f14524fc2835eeb38) 📦 release: v29.0.1
+- [`68e15a5c`](https://github.com/inveniosoftware/invenio-communities/commit/68e15a5c299dd755c1f775972fa89d3a3c28b5b2) fix(members): debounce user/group search in invitation and share modals
+- [`7533d21a`](https://github.com/inveniosoftware/invenio-communities/commit/7533d21ac629ca71e112886d3b268705e91cfce6) chore(setup): migrate from setuptools to hatchling
+- [`933274b1`](https://github.com/inveniosoftware/invenio-communities/commit/933274b1100d3aa466b4d9b5c5efe491cbb8ce8c) chore(setup): bump dependencies
+- [`3bb620ac`](https://github.com/inveniosoftware/invenio-communities/commit/3bb620ac7aa35464f858ed03388d5ced74558d98) release: v29.0.0
+
+#### `invenio-db` 2.7.0+oarepo.1.dlg32qv7l545cy2f
+[2.6.1+oarepo.1.f54jyfg3hwk4rqlw → 2.7.0+oarepo.1.dlg32qv7l545cy2f](https://github.com/inveniosoftware/invenio-db/compare/v2.6.1...v2.7.0)
+
+- [`bdb0ef5b`](https://github.com/inveniosoftware/invenio-db/commit/bdb0ef5b3ccd505081dc8cf9d8eb5883486b5420) 📦 release: v2.7.0
+- [`cb72bcd5`](https://github.com/inveniosoftware/invenio-db/commit/cb72bcd515498b7d95cfda605548f66cc326a243) fix(docs): broken Flask-Alembic link
+- [`fac3e569`](https://github.com/inveniosoftware/invenio-db/commit/fac3e569a8cada66e924965578814484e77724f5) feat(session): allow configuring session bind behavior
+
+#### `invenio-drafts-resources` 12.0.0+oarepo.1.e3v6d67mzlwuve5v 💥
+[10.1.1+oarepo.1.foxf5iwzq4gl6sye → 12.0.0+oarepo.1.e3v6d67mzlwuve5v](https://github.com/inveniosoftware/invenio-drafts-resources/compare/v10.1.1...v12.0.0)
+
+- [`6a70d955`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/6a70d9557909163b5b1965c341d781abb4ffb723) chore(setup): bump dependencies
+- [`48c63921`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/48c639218cf63752c0e76ad9c166b2c000f940fa) release: v12.0.0
+- [`9309b1e9`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/9309b1e91b2e2e971e6e76b82006cb75a2fee2a7) 📦 release: v11.0.4
+- [`62074ed1`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/62074ed156170c6c2658f9ea9e540b380e33695f) fix(cleanup): batch draft hard-deletion to bound memory
+- [`cbce4224`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/cbce42243f7ab2b70edf2347b8e116a89443ea6b) release: v11.0.3
+- [`1ad44fed`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/1ad44fed732743dd06bcf104d18a9493c9e4aa43) fix(versions): fix versioning when older drafts are hard-deleted
+- [`ec094ff9`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/ec094ff9c1043399301664fd0fab0d0222a79643) release: v11.0.2
+- [`3e72d7c2`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/3e72d7c27c193a7bd7fbece881682b111de13a97) fix(ci): run tests on maint-*
+- [`b57ff5ba`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/b57ff5ba17e14658e73a58daf64a7adcd7df851b) fix(build): include mo files
+- [`36fe82ea`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/36fe82ea91bffdc65560b4a9f44e78320d4d0410) release: v11.0.
+- [`93a435fd`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/93a435fde5102687f97625181bff4f9f532f1e18) chore(setup): migrate from setuptools to hatchling
+- [`79f3ba75`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/79f3ba75f8932c5ced66bf21ae7d7797713b7b05) chore(git-blame): ignore the SPDX license header commit
+- [`a02a690a`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/a02a690a7336c416dbed4139bdb886dd23ee5858) chore(license): update license headers to use SPDX
+- [`a12f233e`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/a12f233e55d1b7144217e3253c6f11e8f11dca04) chore(setup): bump dependencies
+- [`8e8e9522`](https://github.com/inveniosoftware/invenio-drafts-resources/commit/8e8e9522966d2ed786f70cfc1b8148a5a5710c47) release: v11.0.0
+
+#### `invenio-files-rest` 6.2.0 💥
+[5.1.1 → 6.2.0](https://github.com/inveniosoftware/invenio-files-rest/compare/v5.1.1...v6.2.0)
+
+- [`79433dca`](https://github.com/inveniosoftware/invenio-files-rest/commit/79433dcaa50d78a6a5de896af9501fa8db1c6da7) release: v6.2.0
+- [`510a1c4d`](https://github.com/inveniosoftware/invenio-files-rest/commit/510a1c4d90fa49d29ecbba824995ed72122e8cf4) chore(setup): bump dependencies
+- [`140ef50f`](https://github.com/inveniosoftware/invenio-files-rest/commit/140ef50fef4dea028d6ceb53cb51254eb5b6b355) release: v6.1.0
+- [`7e6fa236`](https://github.com/inveniosoftware/invenio-files-rest/commit/7e6fa2361e195e3d694a1ecdba6dc120946ee7dd) fix(ci): run tests on maint-*
+- [`26ae5a72`](https://github.com/inveniosoftware/invenio-files-rest/commit/26ae5a7200eda49a5d878a9d27f468d097a797be) fix(build): include mo files
+- [`99f2a742`](https://github.com/inveniosoftware/invenio-files-rest/commit/99f2a742b9a9e31bd143b5b4a16d2eef040ea563) helpers: add no_cache cache-control for restricted files
+- [`7f6190b9`](https://github.com/inveniosoftware/invenio-files-rest/commit/7f6190b97236182f00aa8fe732758e26805129c5) release: v6.0.1
+- [`549a6a57`](https://github.com/inveniosoftware/invenio-files-rest/commit/549a6a57e8ae6bb44d3c58d9cd058ecd686cbad6) fix(errors): fix construction of StorageError instances
+- [`4419b765`](https://github.com/inveniosoftware/invenio-files-rest/commit/4419b76581bf1a798fd7ba0d1b46c469b6758f52) fix(errors): handle FileNotFoundError to avoid leaking details
+- [`8df3bbb6`](https://github.com/inveniosoftware/invenio-files-rest/commit/8df3bbb69a0821c72006adf48e284765a33cb75a) chore(format): reformat with black
+- [`7ba20ed3`](https://github.com/inveniosoftware/invenio-files-rest/commit/7ba20ed39cdf34971bf1eec7be861569469519f1) chore(cleanup): remove outdated and unnecessary files
+- [`1a788660`](https://github.com/inveniosoftware/invenio-files-rest/commit/1a788660cd7b28481d669a448da145117d79d36e) chore(setup): migrate from setuptools to hatchling
+- [`968959a2`](https://github.com/inveniosoftware/invenio-files-rest/commit/968959a29f81d53ff846a8261c7190a439a07187) chore(setup): bump dependencies
+- [`2adc17a9`](https://github.com/inveniosoftware/invenio-files-rest/commit/2adc17a90d650f884244d71b4c108917acde6e4f) release: v6.0.0
+
+#### `invenio-formatter` 5.0.3 💥
+[4.1.0 → 5.0.3](https://github.com/inveniosoftware/invenio-formatter/compare/v4.1.0...v5.0.3)
+
+- [`b2a56a48`](https://github.com/inveniosoftware/invenio-formatter/commit/b2a56a4897144fd2e61c6a01cc3c8b14d6edada6) 📦 release: v5.0.3
+- [`2bb9dd85`](https://github.com/inveniosoftware/invenio-formatter/commit/2bb9dd85333daab6ccec9fb4ca992f5e7811fb07) fix(badges): use the basic text layout engine
+- [`b5f76b26`](https://github.com/inveniosoftware/invenio-formatter/commit/b5f76b263f5a6614a2fa4c4360840b8af0b877f0) release: v5.0.2
+- [`333cbfa9`](https://github.com/inveniosoftware/invenio-formatter/commit/333cbfa94784cefecc560d09b8856f06301e25be) fix(ci): run tests on maint-*
+- [`9500efcd`](https://github.com/inveniosoftware/invenio-formatter/commit/9500efcd87fdce81bafb59227972e47d0bc29f6a) fix(build): include mo files
+- [`668d3068`](https://github.com/inveniosoftware/invenio-formatter/commit/668d3068af4569bf0c0b51e289ccded096345e1c) release: v5.0.1
+- [`31258da8`](https://github.com/inveniosoftware/invenio-formatter/commit/31258da82167b1cb10145b458ae7a92f13765759) chore(setup): migrate from setuptools to hatchling
+- [`0195e7ed`](https://github.com/inveniosoftware/invenio-formatter/commit/0195e7eda9f36640d39484d84df05ff103e2238d) chore(setup): bump dependencies
+- [`37c36c1c`](https://github.com/inveniosoftware/invenio-formatter/commit/37c36c1c4b5f1466c0145a3d662b6d32b4f978df) release: v5.0.0
+
+#### `invenio-i18n` 4.0.3 💥
+[3.6.0 → 4.0.3](https://github.com/inveniosoftware/invenio-i18n/compare/v3.6.0...v4.0.3)
+
+- [`bd774036`](https://github.com/inveniosoftware/invenio-i18n/commit/bd7740369856b160f237573f946c4820c6eef24c) release: v4.0.3
+- [`13df4d49`](https://github.com/inveniosoftware/invenio-i18n/commit/13df4d49b1dbd587a09d76899b59fbf256c40381) chore(tests): replace pytz.timezone usage by zoneinfo.ZoneInfo
+- [`0d9a7d09`](https://github.com/inveniosoftware/invenio-i18n/commit/0d9a7d090b6841c3b415b1d994f29369ed6a9736) chore(deps): remove pytz upper-pin
+- [`ad1922a6`](https://github.com/inveniosoftware/invenio-i18n/commit/ad1922a695ab008d0a3f4e7e0a6f830d51f06899) fix(ci): correct CHANGES.rst formatting
+- [`9825e755`](https://github.com/inveniosoftware/invenio-i18n/commit/9825e7554cd882d126dd7142432adfb0f196f0ca) release: v4.0.2
+- [`dfb69292`](https://github.com/inveniosoftware/invenio-i18n/commit/dfb69292ac53f831517c09552c2821154eebc00b) fix(i18n): include *.mo files in distribution
+- [`b9be13f5`](https://github.com/inveniosoftware/invenio-i18n/commit/b9be13f5fbef6e4626a8a4d609d9c1e53b5bb6f3) release: v4.0.1
+- [`980e2e12`](https://github.com/inveniosoftware/invenio-i18n/commit/980e2e12b8265a84c7ee5a16b91cdfebf1294507) chore(setup): migrate from setuptools to hatchling
+- [`53b00840`](https://github.com/inveniosoftware/invenio-i18n/commit/53b0084097a92b0193fd6074d912294da1770d05) fix(ci): bump node, python, action versions (#173)
+- [`08e70f6d`](https://github.com/inveniosoftware/invenio-i18n/commit/08e70f6d7ea62de433cabef3da5702a8f2ff10e3) fix(i18n): support pyproject packages
+- [`b0a57fed`](https://github.com/inveniosoftware/invenio-i18n/commit/b0a57fed6a25d56986223a83dbb1440f72b4534b) release: v4.0.0
+
+#### `invenio-indexer` 6.0.2 💥
+[5.0.1 → 6.0.2](https://github.com/inveniosoftware/invenio-indexer/compare/v5.0.1...v6.0.2)
+
+- [`4cd9f238`](https://github.com/inveniosoftware/invenio-indexer/commit/4cd9f238ae1b439bdff77ea97df3147e7245426e) release: v6.0.2
+- [`0a77b88d`](https://github.com/inveniosoftware/invenio-indexer/commit/0a77b88d630ea5534d189ac3432541ff74a2cf93) chore(deps): remove redundant unused pytz
+- [`d535d673`](https://github.com/inveniosoftware/invenio-indexer/commit/d535d6737eff6a3912cd63ad084cfd6795c1c4f4) release: v6.0.1
+- [`fa5c2fc5`](https://github.com/inveniosoftware/invenio-indexer/commit/fa5c2fc54f950f86756eaeb3e6781e197d70f064) chore(setup): migrate from setuptools to hatchling
+- [`3a5b9b70`](https://github.com/inveniosoftware/invenio-indexer/commit/3a5b9b70f4f3a3a00ed02eb0708a6a8a06d2b388) chore(setup): bump dependencies
+- [`d9656df2`](https://github.com/inveniosoftware/invenio-indexer/commit/d9656df2f66ebe63006c600bd281b260557e637c) release: v6.0.0
+
+#### `invenio-jobs` 12.0.2 💥
+[10.1.2 → 12.0.2](https://github.com/inveniosoftware/invenio-jobs/compare/v10.1.2...v12.0.2)
+
+- [`bffd17cd`](https://github.com/inveniosoftware/invenio-jobs/commit/bffd17cd4d32c37c76b5cc6176f50bdd6f80d3d5) release: v12.0.2
+- [`a301c871`](https://github.com/inveniosoftware/invenio-jobs/commit/a301c871ed9b14a69fc086047f11fbd6a58cc3a0) refactor(results): Don't fetch last_runs for list results
+- [`09af3660`](https://github.com/inveniosoftware/invenio-jobs/commit/09af36608d21495f0646a94942f4ed80883b1b7f) fix(tests): Check if last successful run is picked up
+- [`9e460ead`](https://github.com/inveniosoftware/invenio-jobs/commit/9e460ead0cb50e27b45657768b32ba8ec2bfd99b) release: v12.0.1
+- [`3344f5cb`](https://github.com/inveniosoftware/invenio-jobs/commit/3344f5cb2cbc461583ccf23e05af911a63d14daa) fix(template): overwrite correct js bundles
+- [`011127e3`](https://github.com/inveniosoftware/invenio-jobs/commit/011127e3ee7488356b14118c275976d81841db4f) feat: upgrade to react 18
+- [`c51c4dc2`](https://github.com/inveniosoftware/invenio-jobs/commit/c51c4dc214438deba50c9ebd61ee8685a055d297) chore(setup): bump dependencies
+- [`e5896737`](https://github.com/inveniosoftware/invenio-jobs/commit/e58967373426b2a971a8767e590f0243422e6f40) release: v12.0.0
+- [`eb16b758`](https://github.com/inveniosoftware/invenio-jobs/commit/eb16b758c2bca960256e38fb84da1ed653582556) release: v11.1.0
+- [`371ccc7a`](https://github.com/inveniosoftware/invenio-jobs/commit/371ccc7ac3da07fd739c1fabaf6aa82c16bbce86) feat(performance): add index on jobs_run for job_id
+- [`4088e162`](https://github.com/inveniosoftware/invenio-jobs/commit/4088e16288405a2daf6bbaa154d45a6318e44fe2) fix(jobs): handle null args on job creation
+- [`254335a1`](https://github.com/inveniosoftware/invenio-jobs/commit/254335a1cdf7853de04cfc71c21cba8f2353cc42) release: v11.0.4
+- [`a201917f`](https://github.com/inveniosoftware/invenio-jobs/commit/a201917f14fb76b2d78459550c918a3b871a6ced) release: v11.0.3
+- [`45a8c8a7`](https://github.com/inveniosoftware/invenio-jobs/commit/45a8c8a79b6504df72982e8c818197dd364ffd5e) fix: subtasks_closed db-side default
+- [`f2f0bf74`](https://github.com/inveniosoftware/invenio-jobs/commit/f2f0bf74a09713d0af6d0fdced000cefbe77ff55) release: v11.0.2
+- [`69ac6b58`](https://github.com/inveniosoftware/invenio-jobs/commit/69ac6b583f1abd48061d79082c45d21104845a07) fix(ci): run tests on maint-*
+- [`3b74023d`](https://github.com/inveniosoftware/invenio-jobs/commit/3b74023d707bcc8d5d6de05a4cc0b85f3b0ead71) fix(build): include mo files
+- [`c544e23b`](https://github.com/inveniosoftware/invenio-jobs/commit/c544e23b68ee321c13112c5406c01e12a7843bd6) release: v11.0.1
+- [`559965af`](https://github.com/inveniosoftware/invenio-jobs/commit/559965af704c548a01a88b60b84df4844afd81e3) fix: preserve saved job arguments for edit and run
+- [`d5e4ac5e`](https://github.com/inveniosoftware/invenio-jobs/commit/d5e4ac5e4e83b98d65c8dccbae5befa467d52d28) chore(setup): migrate from setuptools to hatchling
+- [`f08440fe`](https://github.com/inveniosoftware/invenio-jobs/commit/f08440feeda5e8f2fd90b8c8f5e946e8cede1b67) chore(setup): bump dependencies
+- [`27f0295f`](https://github.com/inveniosoftware/invenio-jobs/commit/27f0295f53516e83c733084ed44c4e5a9d8a39ec) release: v11.0.0
+
+#### `invenio-notifications` 2.0.2+oarepo.1.lb3pw6u67cohtvlj 💥
+[1.4.0+oarepo.3.nchd5zfc7333twv4 → 2.0.2+oarepo.1.lb3pw6u67cohtvlj](https://github.com/inveniosoftware/invenio-notifications/compare/v1.4.0...v2.0.2)
+
+- [`4dbf9ee0`](https://github.com/inveniosoftware/invenio-notifications/commit/4dbf9ee0448a40f26b0373504878f4721f892013) release: v2.0.2
+- [`5262657e`](https://github.com/inveniosoftware/invenio-notifications/commit/5262657ec71d78fcaad96f22253617f2c21c96b6) fix(ci): run tests on maint-*
+- [`5aa128b2`](https://github.com/inveniosoftware/invenio-notifications/commit/5aa128b2e12275552470a8a692e9cb6c096c9048) fix(build): include mo files
+- [`36d20753`](https://github.com/inveniosoftware/invenio-notifications/commit/36d207538f37642eb877210782896bb15a8947b0) release: v2.0.1
+- [`c68e86c9`](https://github.com/inveniosoftware/invenio-notifications/commit/c68e86c928f3753332ddb05a6cdbaa113a6aa370) chore(setup): migrate from setuptools to hatchling
+- [`d8e7e32f`](https://github.com/inveniosoftware/invenio-notifications/commit/d8e7e32fcaa14cc183536d5275022fb4409f7ebf) chore(setup): bump dependencies
+- [`fd972ee0`](https://github.com/inveniosoftware/invenio-notifications/commit/fd972ee0a39b1be656297a380956234bfa349276) release: v2.0.0
+
+#### `invenio-oaiserver` 6.0.3+oarepo.1.momq7enwmswvfzv3 💥
+[5.1.2+oarepo.1.jcj22lcgefrmwuf6 → 6.0.3+oarepo.1.momq7enwmswvfzv3](https://github.com/inveniosoftware/invenio-oaiserver/compare/v5.1.2...v6.0.3)
+
+- [`1cc78000`](https://github.com/inveniosoftware/invenio-oaiserver/commit/1cc78000898027d180ee7457d2ee6c7817b1e5ac) release: v6.0.3
+- [`1dffdee9`](https://github.com/inveniosoftware/invenio-oaiserver/commit/1dffdee9bcffa03b6f9c3f259e0de75ae2ab805a) chore: add test for verbs with included control characters
+- [`3eec0faa`](https://github.com/inveniosoftware/invenio-oaiserver/commit/3eec0faac97dfe22aff58b7e840ec995fdb6d433) fix: strip XML-incompatible characters from the response
+- [`7837559c`](https://github.com/inveniosoftware/invenio-oaiserver/commit/7837559c3f2c042f07b64eac452e09cccb891417) release: v6.0.2
+- [`f226d16b`](https://github.com/inveniosoftware/invenio-oaiserver/commit/f226d16bd3f351fe2a0e23ddf7a29b95f852397f) fix(ci): run tests on maint-*
+- [`2051058e`](https://github.com/inveniosoftware/invenio-oaiserver/commit/2051058ee93a7c199bc310685b2d643aef99687f) fix(build): include mo files
+- [`c3c43ba7`](https://github.com/inveniosoftware/invenio-oaiserver/commit/c3c43ba7ab3a43e2bcac67e752f2b2eb1364ff48) release: v6.0.1
+- [`4ae1b7ab`](https://github.com/inveniosoftware/invenio-oaiserver/commit/4ae1b7abf6790d440ef42bee3b2ff017b5cf5e76) fix(setup): bump minimum required python version
+- [`8e13826c`](https://github.com/inveniosoftware/invenio-oaiserver/commit/8e13826cbb831a0e9c608957c20144a236462192) chore(setup): migrate from setuptools to hatchling
+- [`655081e5`](https://github.com/inveniosoftware/invenio-oaiserver/commit/655081e54415da0e3a0867feab1ed4f0621635b9) chore(git-blame): ignore the SPDX license header commit
+- [`788542d8`](https://github.com/inveniosoftware/invenio-oaiserver/commit/788542d8109a9bdba5b861e830a54b5ad9e00ff7) chore(licenses): fix some SPDX license headers
+- [`34095794`](https://github.com/inveniosoftware/invenio-oaiserver/commit/34095794015e1cff5ad782af97762d9917f112a1) chore(setup): bump dependencies
+- [`903eb20c`](https://github.com/inveniosoftware/invenio-oaiserver/commit/903eb20c30586d3c76dc8913c63eb3a5cf8d552a) release: v6.0.0
+
+#### `invenio-oauth2server` 6.2.0 💥
+[5.2.1 → 6.2.0](https://github.com/inveniosoftware/invenio-oauth2server/compare/v5.2.1...v6.2.0)
+
+- [`55723e2a`](https://github.com/inveniosoftware/invenio-oauth2server/commit/55723e2af06a05cee00a9abb66a4487b0f0dc8b1) release: v6.2.0
+- [`463d21b5`](https://github.com/inveniosoftware/invenio-oauth2server/commit/463d21b59047775da613d4d4c1ed37938f9f7175) chore: removing six
+- [`47ce42eb`](https://github.com/inveniosoftware/invenio-oauth2server/commit/47ce42eb7aed7bbded0bfea85048ae44d63088e7) chore(cleanup): remove unnecessary string literal breaks
+- [`cb8b7e81`](https://github.com/inveniosoftware/invenio-oauth2server/commit/cb8b7e81a291695e8b450b98b3b9573326998beb) chore(setup): remove importlib-metadata as dependency
+- [`bc2a2574`](https://github.com/inveniosoftware/invenio-oauth2server/commit/bc2a257403d5363921d9f1d4789e0f94161ba9cd) feat: configure authorize template
+- [`a37086da`](https://github.com/inveniosoftware/invenio-oauth2server/commit/a37086da35139a60b72c5114f047c9a690b80bb8) 📦 release: v6.1.0
+- [`bdbd64a6`](https://github.com/inveniosoftware/invenio-oauth2server/commit/bdbd64a6ce9610b7a17903fe1262de0df976f9fc) release: v6.0.2
+- [`8c42a84c`](https://github.com/inveniosoftware/invenio-oauth2server/commit/8c42a84c12a513781486ae87536f036e4eea2bb5) fix(ci): run tests on maint-*
+- [`eee2c586`](https://github.com/inveniosoftware/invenio-oauth2server/commit/eee2c58633ff8b134f70038c79111b384a2088fd) fix(build): include mo files
+- [`f8675def`](https://github.com/inveniosoftware/invenio-oauth2server/commit/f8675def7a995b04d589a6234fff0356fef5e6ca) release: v6.0.1
+- [`d2fbf588`](https://github.com/inveniosoftware/invenio-oauth2server/commit/d2fbf58800d9fe4e77dea39cc06a28df68b91a92) chore(cleanup): remove outdated and unnecessary file
+- [`4471f4a2`](https://github.com/inveniosoftware/invenio-oauth2server/commit/4471f4a211c6899c3744a4e3508821fe163566df) chore(setup): migrate from setuptools to hatchling
+- [`2bd2b61e`](https://github.com/inveniosoftware/invenio-oauth2server/commit/2bd2b61e2b858fd5f41741806bdf2b5cdc75e2be) chore(setup): bump dependencies
+- [`897a361b`](https://github.com/inveniosoftware/invenio-oauth2server/commit/897a361bfa14ad08877e86abbd6aaaff86a42990) release: v6.0.0
+
+#### `invenio-oauthclient` 9.3.0 💥
+[8.1.1 → 9.3.0](https://github.com/inveniosoftware/invenio-oauthclient/compare/v8.1.1...v9.3.0)
+
+- [`abc3be9b`](https://github.com/inveniosoftware/invenio-oauthclient/commit/abc3be9b78b4b0d838df22167c85ad60a23b7d2f) release: v9.3.0
+- [`24cd25a2`](https://github.com/inveniosoftware/invenio-oauthclient/commit/24cd25a23cc3561d219ed5c0877fdc272a83150f) chore(setup): bump dependencies
+- [`3d673b26`](https://github.com/inveniosoftware/invenio-oauthclient/commit/3d673b260be2af9458af6e2cfaaa52b4b275cd4e) release: v9.2.0
+- [`366633c9`](https://github.com/inveniosoftware/invenio-oauthclient/commit/366633c9d5fa823ed22e871f9adc56c5f44e3b66) chore(setup): bump dependencies
+- [`6357ab17`](https://github.com/inveniosoftware/invenio-oauthclient/commit/6357ab1756c345cde6b4c72e78b55851968f092d) cleanup(tests): remove unused cache config
+- [`50930dd3`](https://github.com/inveniosoftware/invenio-oauthclient/commit/50930dd38b0a9387b7ab4ec79a104a106ff272d6) fix(alembic): DeprecationWarning
+- [`2746a1c3`](https://github.com/inveniosoftware/invenio-oauthclient/commit/2746a1c3318322a00a5f54da1d0dea67d7c16768) fix(alembic): SADeprecationWarning
+- [`0ebd50be`](https://github.com/inveniosoftware/invenio-oauthclient/commit/0ebd50be9d4ad6289ca8a94a250fc0364854c9f2) release: v9.1.2
+- [`fb7fe478`](https://github.com/inveniosoftware/invenio-oauthclient/commit/fb7fe4789ed075a227a4fade9c9ceadfefefeaf2) fix(refresh): raise error if `access_token` is None
+- [`6e591286`](https://github.com/inveniosoftware/invenio-oauthclient/commit/6e591286b3606cb37ecc0723c7b65f84e075c484) fix(build): include mo files
+- [`1b61bfd1`](https://github.com/inveniosoftware/invenio-oauthclient/commit/1b61bfd1dee7fc3021b885ddef153753e66262fa) release: v9.1.1
+- [`d63215ef`](https://github.com/inveniosoftware/invenio-oauthclient/commit/d63215ef2ace63e40178ae84af2de6601101d3a0) chore(format): reformat with black
+- [`adb6a3ac`](https://github.com/inveniosoftware/invenio-oauthclient/commit/adb6a3ac26f6a588a3c09b3248b85eacd91a8da3) chore(format): settle disagreement between isort and black
+- [`66279b60`](https://github.com/inveniosoftware/invenio-oauthclient/commit/66279b6073189409d620a1f7a484e1317e147c5b) chore(cleanup): remove outdated and unnecessary file
+- [`e57a66af`](https://github.com/inveniosoftware/invenio-oauthclient/commit/e57a66af42a890238fe5650a332c85773d130ea8) chore(setup): migrate from setuptools to hatchling
+- [`ebc5e5f1`](https://github.com/inveniosoftware/invenio-oauthclient/commit/ebc5e5f1ab3423d3fed778fd1e375fbbffa27235) 📦 release: v9.1.0
+- [`352e8e58`](https://github.com/inveniosoftware/invenio-oauthclient/commit/352e8e58eba21346245921dacbf5d553d730f1a1) feat(login): support provider logo images on sign-in buttons
+- [`e3d6bba2`](https://github.com/inveniosoftware/invenio-oauthclient/commit/e3d6bba292a38a98dfbdc98f6b42e61befde5db8) chore(git-blame): ignore the SPDX license header commit
+- [`112aa990`](https://github.com/inveniosoftware/invenio-oauthclient/commit/112aa990111f26d157b068fde831e21e87ba3fbd) chore(licenses): fix some SPDX license headers
+- [`657855de`](https://github.com/inveniosoftware/invenio-oauthclient/commit/657855de93dc4efee5426d005e03597f41694a67) chore(setup): bump dependencies
+- [`17f8ffe4`](https://github.com/inveniosoftware/invenio-oauthclient/commit/17f8ffe4b493f98cb1bebfd71fa3a6678fa5b538) release: v9.0.0
+
+#### `invenio-pages` 11.0.0 💥
+[9.1.1 → 11.0.0](https://github.com/inveniosoftware/invenio-pages/compare/v9.1.1...v11.0.0)
+
+- [`8929e412`](https://github.com/inveniosoftware/invenio-pages/commit/8929e412e4e1ceafe64053bdc7b273a02e0dfa6f) chore(setup): bump dependencies
+- [`23704be7`](https://github.com/inveniosoftware/invenio-pages/commit/23704be7eafb93d44437e7d7c9c2d70028eebf6d) release: v11.0.0
+- [`b138850d`](https://github.com/inveniosoftware/invenio-pages/commit/b138850d7824410a4a4483530db1f8b55b692814) release: v10.0.3
+- [`e75ce340`](https://github.com/inveniosoftware/invenio-pages/commit/e75ce3403d4edc4a1dda9647ce0c64d987b32029) fix(ci): run tests on maint-*
+- [`2a3b8141`](https://github.com/inveniosoftware/invenio-pages/commit/2a3b8141fed5796effb19bbf374a55c00ce1c005) fix(build): include mo files
+- [`f713a3dd`](https://github.com/inveniosoftware/invenio-pages/commit/f713a3ddf33fb201da950a2a65aa39c35160504e) fix(tests): create `Page` fixtures one by one to space out creation
+- [`77c3f0c4`](https://github.com/inveniosoftware/invenio-pages/commit/77c3f0c40bb7b02a7b9b5b57eb2620a8b5771589) release: v10.0.2
+- [`e3308232`](https://github.com/inveniosoftware/invenio-pages/commit/e3308232201f9ae1f693151b2eb7102f87b713dd) fix: initialize jinja_env and app so dynamic pages render
+- [`0c736241`](https://github.com/inveniosoftware/invenio-pages/commit/0c736241ea03dee94427f31cdcce5b752fceed19) release: v10.0.1
+- [`2e256992`](https://github.com/inveniosoftware/invenio-pages/commit/2e256992e428022bd1aa94b9b8ddf6a11ab16008) chore(format): reformat with black
+- [`e847783e`](https://github.com/inveniosoftware/invenio-pages/commit/e847783e33f9d475f6fbb59856d385581da85150) chore(setup): migrate from setuptools to hatchling
+- [`4e33ec75`](https://github.com/inveniosoftware/invenio-pages/commit/4e33ec7532a5fee7bdca82086d833279f3f9293a) chore(setup): bump dependencies
+- [`6a5b5bf0`](https://github.com/inveniosoftware/invenio-pages/commit/6a5b5bf07596b235f22e88d04d9cd7904d10d185) release: v10.0.0
+
+#### `invenio-pidstore` 4.0.3 💥
+[3.1.1 → 4.0.3](https://github.com/inveniosoftware/invenio-pidstore/compare/v3.1.1...v4.0.3)
+
+- [`7f526113`](https://github.com/inveniosoftware/invenio-pidstore/commit/7f526113d1238c4a27289fccb85d99e2b3a24551) release: v4.0.3
+- [`539e56f9`](https://github.com/inveniosoftware/invenio-pidstore/commit/539e56f91e661975e05bd6678b5683b023a5079a) chore: replace usage of `six` compatibility library
+- [`fe096b9d`](https://github.com/inveniosoftware/invenio-pidstore/commit/fe096b9d5e87a379115492f95d0402442859da19) chore: apply ruff linter fixes
+- [`9a744029`](https://github.com/inveniosoftware/invenio-pidstore/commit/9a744029b38e8e51ead0ad62d56309adb370f067) release: v4.0.2
+- [`e57d031a`](https://github.com/inveniosoftware/invenio-pidstore/commit/e57d031a483158a9dad735c016c27cf0416b4b85) fix(ci): run tests on maint-*
+- [`358d3cf0`](https://github.com/inveniosoftware/invenio-pidstore/commit/358d3cf0e53a383eff04e789f6a184741ddaed70) fix(build): include mo files
+- [`1d7f6e07`](https://github.com/inveniosoftware/invenio-pidstore/commit/1d7f6e07789d7c3dc32b783d6f0a696543c5cb3e) release: v4.0.1
+- [`733b19b0`](https://github.com/inveniosoftware/invenio-pidstore/commit/733b19b020ce7fc61a0eceaf33547a1c1571a827) chore(format): reformat with black
+- [`cbef3c40`](https://github.com/inveniosoftware/invenio-pidstore/commit/cbef3c40719c240680f107e64f2a2fe29d4163a8) chore(docs): fix documented exception
+- [`1f1c1b9d`](https://github.com/inveniosoftware/invenio-pidstore/commit/1f1c1b9de1531637f0f8a2b96bb782fecab3239b) chore(cleanup): remove outdated and unnecessary file
+- [`12b184e1`](https://github.com/inveniosoftware/invenio-pidstore/commit/12b184e11309efdc8009f1041cfe056faabc77e0) chore(setup): migrate from setuptools to hatchling
+- [`b7a265cb`](https://github.com/inveniosoftware/invenio-pidstore/commit/b7a265cb77337e5e8d8bbd6344c11eb15339e03f) chore(setup): bump dependencies
+- [`ebd35d39`](https://github.com/inveniosoftware/invenio-pidstore/commit/ebd35d3933060d27b890cbb041cbe1f409dbfc2e) release: v4.0.0
+
+#### `invenio-previewer` 7.0.0 💥
+[5.2.3 → 7.0.0](https://github.com/inveniosoftware/invenio-previewer/compare/v5.2.3...v7.0.0)
+
+- [`c3c09224`](https://github.com/inveniosoftware/invenio-previewer/commit/c3c09224318fbf45ba5a2401f16fc2123cb64d03) release: v7.0.0
+- [`bafa9503`](https://github.com/inveniosoftware/invenio-previewer/commit/bafa950375fd39eab8111fabd9ba7b206e4c6306) feat(pdfjs): bump pdfjs-dist to v6.x
+- [`c5972a60`](https://github.com/inveniosoftware/invenio-previewer/commit/c5972a60d04c35945e0f8ef242b81b7a8d99d279) 📦 release: v6.2.1
+- [`e2c1e18d`](https://github.com/inveniosoftware/invenio-previewer/commit/e2c1e18df74aaff21743550fe524694265b929ad) fix: enforce size limits for notebook and Markdown previews
+- [`71cfba69`](https://github.com/inveniosoftware/invenio-previewer/commit/71cfba6993880b2a653ba699c0a8c1a19d56c393) release: v6.2.0
+- [`e6933a61`](https://github.com/inveniosoftware/invenio-previewer/commit/e6933a6147a7e6e743e70581d73ac48ad4a50a93) fix(zip): do not preview archives with too many files (#277)
+- [`19d1ba66`](https://github.com/inveniosoftware/invenio-previewer/commit/19d1ba6636a4c7ec1c6631773654ed7202d25a3c) release: v6.1.2
+- [`a5faf817`](https://github.com/inveniosoftware/invenio-previewer/commit/a5faf817d02df6c05545a2bc1cf84277dbafb410) Merge commit from fork
+- [`20c72c30`](https://github.com/inveniosoftware/invenio-previewer/commit/20c72c300d279429036dd31e4b8f6f57fea4d211) 📦 release: v6.1.1
+- [`ed10a890`](https://github.com/inveniosoftware/invenio-previewer/commit/ed10a8905783087b3faeccb92b835f38216cca08) markdown: fix default rendering in case of exceptions
+- [`f0a94569`](https://github.com/inveniosoftware/invenio-previewer/commit/f0a94569dd92158903dc223f33b9a144a338d86e) 📦 release: v6.1.0
+- [`1c410040`](https://github.com/inveniosoftware/invenio-previewer/commit/1c4100401717c90e3d89f55a0aae62502f5e812f) markdown: enable plugins strikethrough, footnotes, table
+- [`ed248a88`](https://github.com/inveniosoftware/invenio-previewer/commit/ed248a88c1131f97f6916d193a50dad7c31a1bb6) fix(ci): run tests on maint-*
+- [`bb9871ec`](https://github.com/inveniosoftware/invenio-previewer/commit/bb9871ec37e0e5417f682a80f476d3310ccf7481) fix(build): include mo files
+- [`0375ea42`](https://github.com/inveniosoftware/invenio-previewer/commit/0375ea421f49260d0d726dafffb44cd0ff45e7bd) release: v6.0.2
+- [`adaf30d6`](https://github.com/inveniosoftware/invenio-previewer/commit/adaf30d6736087da36a90e189e2f6d1a30566642) chore(setup): migrate from setuptools to hatchling
+- [`97a0b80f`](https://github.com/inveniosoftware/invenio-previewer/commit/97a0b80f3b432b95379a3e21cd833c24747c1a6b) 📦 release: v6.0.1
+- [`cb71134c`](https://github.com/inveniosoftware/invenio-previewer/commit/cb71134c18b9e45ad69422095bbbde029aab1e97) fix: GeoJSON check for JSON which is not an object
+- [`b36c908d`](https://github.com/inveniosoftware/invenio-previewer/commit/b36c908d20dcc48fd9da9172b7815c09a3151e5e) chore(setup): bump dependencies
+- [`754bac72`](https://github.com/inveniosoftware/invenio-previewer/commit/754bac721bc974922d4b3c2542ef2026b8b646f0) release: v6.0.0
+
+#### `invenio-rdm-records` 38.1.0+oarepo.1.mqwpk2itgzblzv76 💥
+[32.2.2+oarepo.2.2ku2tdkrmh5hrbf7 → 38.1.0+oarepo.1.mqwpk2itgzblzv76](https://github.com/inveniosoftware/invenio-rdm-records/compare/v32.2.2...v38.1.0)
+
+- [`3ed92d9d`](https://github.com/inveniosoftware/invenio-rdm-records/commit/3ed92d9d36bbd26181b25e92b141175f92a7578b) release: v38.1.0
+- [`593f5029`](https://github.com/inveniosoftware/invenio-rdm-records/commit/593f5029112c7fa426f19af2e40369399fa297bd) feat: add support for additional file formats when importing authors and contributors
+- [`74fb6598`](https://github.com/inveniosoftware/invenio-rdm-records/commit/74fb65985a53cec954e16a077ab2dbf8e4bd63b1) release: v38.0.0
+- [`c3773787`](https://github.com/inveniosoftware/invenio-rdm-records/commit/c37737874193d847550b0211714137fb4c801c41) Revert "release: v37.1.0"
+- [`7dd3bbd1`](https://github.com/inveniosoftware/invenio-rdm-records/commit/7dd3bbd187aa6936104c7ba110112e0893441c4a) release: v37.1.0
+- [`91890b68`](https://github.com/inveniosoftware/invenio-rdm-records/commit/91890b68a328fb972789bcece76fff92d8797218) fix(setup): update module description
+- [`81f5088f`](https://github.com/inveniosoftware/invenio-rdm-records/commit/81f5088f1053856a086589adbfbfe5ccb0e54c33) feature: add user-specific max_additional_quota
+- [`7d1ca3bd`](https://github.com/inveniosoftware/invenio-rdm-records/commit/7d1ca3bda036ab13c66faed04e4f782e08bd0464) fix(pids): free external DOI when removed on publish
+- [`1a5d3cc1`](https://github.com/inveniosoftware/invenio-rdm-records/commit/1a5d3cc142b3b2d5ad06b0aff41251cbf557adc1) release: v37.0.3
+- [`c291e44f`](https://github.com/inveniosoftware/invenio-rdm-records/commit/c291e44fffd3d3e010c2656219d1f35755042c64) chore: replace pytz.utc usage by datetime.timezone.utc
+- [`c74b71ab`](https://github.com/inveniosoftware/invenio-rdm-records/commit/c74b71ab8b962010adea29690a221eaec9310d02) chore(deps): remove pytz
+- [`b3b37873`](https://github.com/inveniosoftware/invenio-rdm-records/commit/b3b378738caf1dc61e81ade173df9c4336045662) release: v37.0.2
+- [`69010522`](https://github.com/inveniosoftware/invenio-rdm-records/commit/69010522d561a3266ba92e3db198f1d1f20382ec) fix: enforce per-user quota cap on increase
+- [`71b264bd`](https://github.com/inveniosoftware/invenio-rdm-records/commit/71b264bd2081aa23b3cda6eeedb6cdbd8f93fca7) feat(deposit-ui): pass icon to deserialized errors
+- [`80f98473`](https://github.com/inveniosoftware/invenio-rdm-records/commit/80f98473ef556f2d9321325ab15163941c28a923) release: v37.0.1
+- [`7b915859`](https://github.com/inveniosoftware/invenio-rdm-records/commit/7b9158597c41905c8d6894336ecd0c2608e8e1d8) fix(languages): update title for lang `uig`
+- [`0db746b3`](https://github.com/inveniosoftware/invenio-rdm-records/commit/0db746b366cdb19201251c5b250cf1b874868274) fix: flatten transparent pdf page on white to prevent black JPEG output
+- [`ce9de244`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ce9de2449f70bae6b03dc47bd24ea3c6dc0c3d69) docs: remove docs directory and switch to md formatting
+- [`2c2fdaae`](https://github.com/inveniosoftware/invenio-rdm-records/commit/2c2fdaae1ef3834c1927de0b8aee4c1a79b79520) feat(deposit-ui): allow overriding file items
+- [`f4f327fa`](https://github.com/inveniosoftware/invenio-rdm-records/commit/f4f327fa07d10adcd8db25d0e3c99807b554ea9f) feat: upgrade to react 18
+- [`871b985c`](https://github.com/inveniosoftware/invenio-rdm-records/commit/871b985c29b2bc57a9c432df436e371aec8832b8) chore(setup): bump dependencies
+- [`a99a37c1`](https://github.com/inveniosoftware/invenio-rdm-records/commit/a99a37c112a0a55364226c813189ba1a211b574f) release: v37.0.0
+- [`cae7f3c7`](https://github.com/inveniosoftware/invenio-rdm-records/commit/cae7f3c79a04739f67578005c4ea58be162da535) chore(deps): remove redundant unused nameparser
+- [`6582bf5e`](https://github.com/inveniosoftware/invenio-rdm-records/commit/6582bf5e8211e385890af5a676552b96f6d67422) fix: deposit a record's files with its Crossref metadata
+- [`e5745605`](https://github.com/inveniosoftware/invenio-rdm-records/commit/e57456055dee617e832e78dfcbe23c4df8294157) fix: let CROSSREF_TEST_MODE choose the deposit endpoint
+- [`3698d322`](https://github.com/inveniosoftware/invenio-rdm-records/commit/3698d32247f30347fe4e31e3cf55098f5a1dfd72) fix: default Crossref deposits to the test system
+- [`72b3541a`](https://github.com/inveniosoftware/invenio-rdm-records/commit/72b3541a89a861a1377012f1ceaaa811dcd4a541) fix(crossref): report invalid DOIs on pids.doi
+- [`ca454c7c`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ca454c7caf1e3d67fb1c27271f4c3e66032ed585) fix: call super.validate in CrossrefPIDProvider.validate method
+- [`f14226bc`](https://github.com/inveniosoftware/invenio-rdm-records/commit/f14226bce223d81e9475fccb4f25f445252e125f) fix(serializers): get correctly translated rights
+- [`54f6d185`](https://github.com/inveniosoftware/invenio-rdm-records/commit/54f6d18597223b6f5bf97a36044bf2e25e7db0e5) release: v36.0.0
+- [`ebb46473`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ebb46473be29b780c32eaa3fe848b4bb7deebf24) fix(iiif): reduce memory consumption for PDFs
+- [`fc3cd3fc`](https://github.com/inveniosoftware/invenio-rdm-records/commit/fc3cd3fc88175f1845b40176763c551f984e0232) fix: strip html from thesis not only sanitize unicode
+- [`65560446`](https://github.com/inveniosoftware/invenio-rdm-records/commit/6556044657752ee53e4b87ec1c85ddf68a54aa6a) fix: InsecureKeyLengthWarning
+- [`dcea5ce2`](https://github.com/inveniosoftware/invenio-rdm-records/commit/dcea5ce2cf2993ef1729310b3f6a60c2b811c5ef) fix: PyparsingDeprecationWarning:
+- [`451c8ebf`](https://github.com/inveniosoftware/invenio-rdm-records/commit/451c8ebf901fe5409eb79a2747be1f178623e8b6) chore: remove deprecated code
+- [`bba00169`](https://github.com/inveniosoftware/invenio-rdm-records/commit/bba001697bc36b1600b2dd6428e76f0b5ab36e81) fix(tests): missing os-v2 mapping
+- [`ddade525`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ddade525c087ca19c8e54947c7802a933c1a6f78) fix: DeprecationWarning
+- [`78ac52c7`](https://github.com/inveniosoftware/invenio-rdm-records/commit/78ac52c70b84d1050baff6197165d4a61cdf2359) fix: DeprecationWarning
+- [`eb613fcb`](https://github.com/inveniosoftware/invenio-rdm-records/commit/eb613fcbcdc0aa502b4344979c408f99854d3394) fix(alembic): SADeprecationWarning
+- [`6e9f868c`](https://github.com/inveniosoftware/invenio-rdm-records/commit/6e9f868c3bc29241cfedf01c070042cec7c817fa) fix(translations): add missing German translations to fixtures
+- [`7b651c71`](https://github.com/inveniosoftware/invenio-rdm-records/commit/7b651c71fd4b6bd80697ced12d8c86beca3269dc) fix(translations): add no results message to select fields explicitly
+- [`7556e772`](https://github.com/inveniosoftware/invenio-rdm-records/commit/7556e77271655482180a3b043ba53b15642702b9) release: v35.2.0
+- [`bf323caa`](https://github.com/inveniosoftware/invenio-rdm-records/commit/bf323caabe666cce90a1c38999614e9c0010a827) fix: switch to simple_deepcopy in search dumper
+- [`21c9ddee`](https://github.com/inveniosoftware/invenio-rdm-records/commit/21c9ddeeac9857101078dbb8983ce02819cd8539) fix(iiif): handle DelegateError for unsupported file types
+- [`fdad7ddc`](https://github.com/inveniosoftware/invenio-rdm-records/commit/fdad7ddc2888ea849f4d3251e0933dac3dd9838a) fix(errors): fix incorrect constructor call
+- [`a5fe668c`](https://github.com/inveniosoftware/invenio-rdm-records/commit/a5fe668ce1ae5be3ea61010dd320d49e7e0a67dc) fix(changes): fix docutils bullet points indentation error
+- [`4f4bec97`](https://github.com/inveniosoftware/invenio-rdm-records/commit/4f4bec97a9d91e3ae69c008169ae32f12f9baca5) release: v35.1.0
+- [`0d63e48a`](https://github.com/inveniosoftware/invenio-rdm-records/commit/0d63e48a05b7d541068f0430e7bfbea28e0d11dc) fix(github): resolve badge DOI in 1 query
+- [`31485446`](https://github.com/inveniosoftware/invenio-rdm-records/commit/3148544672af45c7484f83fd23afd4d1a4390804) refactor(schema): optimize RDM record schemas for reusability
+- [`7cf78b30`](https://github.com/inveniosoftware/invenio-rdm-records/commit/7cf78b308e9545ac1df981ed9ef1944453c64349) refactor(schemas): initialize schemas in the service constructors
+- [`72f33bea`](https://github.com/inveniosoftware/invenio-rdm-records/commit/72f33bea5ebd671c38a84a937fe56f36998d8408) feat(utils): add simplified deepcopy implementations to utils
+- [`c73269cf`](https://github.com/inveniosoftware/invenio-rdm-records/commit/c73269cfd5f478255ffd88ddf080a960fa041281) fix(performance): use a less deep copy for record metadata {de,en}coding
+- [`c56cb8ad`](https://github.com/inveniosoftware/invenio-rdm-records/commit/c56cb8ad15ca5b71a9ad92451a9481cc571a8468) fix(tombstone): avoid side effects from shallow copies in removal reason
+- [`9e44c50c`](https://github.com/inveniosoftware/invenio-rdm-records/commit/9e44c50c462c6130de8a924747a0ed13dde4fcad) fix(performance): replace deepcopy in search dumper with a simpler copy
+- [`592cd502`](https://github.com/inveniosoftware/invenio-rdm-records/commit/592cd502bed4c03e442a66c266c7660b63e10391) fix(performance): replace `deepcopy()` in UI serialization
+- [`d305eb67`](https://github.com/inveniosoftware/invenio-rdm-records/commit/d305eb67a3b1db67e0ad94d26884a6657da7a5a2) deposit: update the text of disabled new version btn
+- [`711b0926`](https://github.com/inveniosoftware/invenio-rdm-records/commit/711b0926c9ddb9dbbe6f607d5bb00a2e440dd882) fix(version): text for disabled version depends on flag
+- [`14e58177`](https://github.com/inveniosoftware/invenio-rdm-records/commit/14e58177e9d1fda98c3f52a090140dabd1995137) fix(signposting): fix custom licenses links percent-encoding (#2435)
+- [`5bcdacab`](https://github.com/inveniosoftware/invenio-rdm-records/commit/5bcdacab08feefe4b0bfbbc0c0c28471cf5f589d) feat(notifications): add NOTIFICATIONS_SHOW_EMOJIS config option
+- [`6dbe15c7`](https://github.com/inveniosoftware/invenio-rdm-records/commit/6dbe15c7efd2884b16388238c8ccd9ad192fa064) fix: don't leak if restricted record drafts exists
+- [`0dd10274`](https://github.com/inveniosoftware/invenio-rdm-records/commit/0dd10274e4d5cfdfe6069444bdbfa239ef4f4c22) chore: replace pipenv by uv
+- [`825de02e`](https://github.com/inveniosoftware/invenio-rdm-records/commit/825de02e02d5854bee6b1a179fa666069994384f) fix(custom-fields): add correct landing page search attribute
+- [`3cbe48b9`](https://github.com/inveniosoftware/invenio-rdm-records/commit/3cbe48b901fc4b09f359649e09fd9c7438d78fb2) fix(quota): hide labels in narrow bars
+- [`235b5437`](https://github.com/inveniosoftware/invenio-rdm-records/commit/235b543716f599c0cff20e846c879fe72f4e84dd) feat(quota): refactor quota management logic
+- [`653f7a5d`](https://github.com/inveniosoftware/invenio-rdm-records/commit/653f7a5d1b377875c781d09b816de018f3d3e5cf) fix(access): retain expiry on link updates
+- [`fb25009c`](https://github.com/inveniosoftware/invenio-rdm-records/commit/fb25009c4a8b3aabb57d946a32da7a49d028b827) feat(translations): add Swedish translations for date, relation, and resource types
+- [`8703a7e7`](https://github.com/inveniosoftware/invenio-rdm-records/commit/8703a7e7b4689336b384140b207c3b54943e5e96) change(components): preserve internal note
+- [`706bf649`](https://github.com/inveniosoftware/invenio-rdm-records/commit/706bf6495ca9ae42d5063a7218c91e0ffcd34b06) release: v35.0.2
+- [`f2fc19e5`](https://github.com/inveniosoftware/invenio-rdm-records/commit/f2fc19e51b8fef040b30fd34115f060d8732cb71) release: v35.0.1
+- [`356864d6`](https://github.com/inveniosoftware/invenio-rdm-records/commit/356864d6e19fdf1cd8cc313c1e5df97cff5f83f0) feat(record_community_service): rely on request permission to return community requests
+- [`36ab3076`](https://github.com/inveniosoftware/invenio-rdm-records/commit/36ab3076540c311132be430ea8e493fed0a05180) fix: update crossref serializer fixture
+- [`78b139ec`](https://github.com/inveniosoftware/invenio-rdm-records/commit/78b139ec7c8425a11580be7a87d54e4592362c93) 📦 release: v35.0.0
+- [`2ad1dece`](https://github.com/inveniosoftware/invenio-rdm-records/commit/2ad1dece790863fd17865e80ed535c566ad96f9e) fix(checks): explicitly add target_type
+- [`ab45dab6`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ab45dab69b62efe123cbb87476e4b23fc288f5f3) fix(checks): Define CheckTarget for record
+- [`2da23d53`](https://github.com/inveniosoftware/invenio-rdm-records/commit/2da23d53343db0ceb2f9c6ff17e7b080fb52aad8) chore(deps): bump invenio-checks to v12.x
+- [`3e77c094`](https://github.com/inveniosoftware/invenio-rdm-records/commit/3e77c09463620c7d02105310030e083290d5700d) 📦 release: v34.1.0
+- [`03816424`](https://github.com/inveniosoftware/invenio-rdm-records/commit/0381642404450455fa709fac569e669764d9ced6) fix(files): extract metadata after draft publication
+- [`d0b1b46c`](https://github.com/inveniosoftware/invenio-rdm-records/commit/d0b1b46c84d2ad836c59874fc2f060a0c8ed183b) tests: update citation for bug fixes in citeproc-py 0.10.7
+- [`1f23bb9e`](https://github.com/inveniosoftware/invenio-rdm-records/commit/1f23bb9e5b651d6d181ee8019d63bdffe3457161) fix(file-modification): handle validation errors
+- [`2ed08b03`](https://github.com/inveniosoftware/invenio-rdm-records/commit/2ed08b03085b684188d01b52c90dbaee9d7670c4) release: v34.0.1
+- [`b7cf9652`](https://github.com/inveniosoftware/invenio-rdm-records/commit/b7cf965279956350acf3a325cc1acfb586e779be) feat(quota): implement policy evaluation for allowing users
+- [`fb985567`](https://github.com/inveniosoftware/invenio-rdm-records/commit/fb9855674535472cbcab632aea084f19b05ce6e8) fix(quota): don't cast record id to int
+- [`304a0d4c`](https://github.com/inveniosoftware/invenio-rdm-records/commit/304a0d4c6eeff2b70cf0eb372a5e123b02d63eaa) fix(deposit-ui): enforce file count and storage quotas in Uppy uploader
+- [`351110d4`](https://github.com/inveniosoftware/invenio-rdm-records/commit/351110d4675790065c42f061ddafc8c87c38cccc) fix(uppy): keep failed uploads in dashboard on complete
+- [`5b30f126`](https://github.com/inveniosoftware/invenio-rdm-records/commit/5b30f1260436a3a193a4b41e9918b09c2d980b5a) fix(build): include mo files
+- [`b0731371`](https://github.com/inveniosoftware/invenio-rdm-records/commit/b07313719fbf9cbf94a80fd93a2485ae24a7c756) fix: add IsVersionOf relations to concept doi in crossref serializer
+- [`572bee9a`](https://github.com/inveniosoftware/invenio-rdm-records/commit/572bee9a48842b1e2dc32b8677136b4156cec799) add test
+- [`3c89e374`](https://github.com/inveniosoftware/invenio-rdm-records/commit/3c89e3742873675d8b20e73318e660b471e0bab8) bump commonmeta version
+- [`ebdb3158`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ebdb315890f0f1397076d68315352da2e6f95a51) mappings: disable draft geometry doc values
+- [`925bad39`](https://github.com/inveniosoftware/invenio-rdm-records/commit/925bad391c5e3fd5c38f66282b61c6c9860133cf) fix(awards): drop organizations from funding award relation
+- [`1e8b9ac6`](https://github.com/inveniosoftware/invenio-rdm-records/commit/1e8b9ac6b7e708a6070803c51959aa37f68c7d74) fix(creatibutors): only accept txt files
+- [`0ee8ffb9`](https://github.com/inveniosoftware/invenio-rdm-records/commit/0ee8ffb90c9d725a4edb9b0b585a4fe5eeebf502) feat(Creatibutors): add inline scrolling and file importing in deposit
+- [`ebd21143`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ebd2114304ad305b64f039f6d812e61fab019156) fix(CreatibutorsInlinePanel): Optimize re-render condition
+- [`47c783eb`](https://github.com/inveniosoftware/invenio-rdm-records/commit/47c783eb9fbb7e774471e385a992a08e37a0f800) fix(CreatibutorsFileModal): Simplify components and CSS rendering
+- [`7c0898f2`](https://github.com/inveniosoftware/invenio-rdm-records/commit/7c0898f2b2f4e2c9b011837776d94bd6a05bad54) fix(CreatibutorsInlinePanel): Move props to CreatibutorsItemContext
+- [`89a0289b`](https://github.com/inveniosoftware/invenio-rdm-records/commit/89a0289b85894e1e8b0ed7fbc0fab432a0543398) fix(CreatibutorsFieldItem): Trigger update via context
+- [`7caf8e87`](https://github.com/inveniosoftware/invenio-rdm-records/commit/7caf8e8722d2bb31955afa0eecb594248b9d2013) release: v34.0.0
+- [`44813dbb`](https://github.com/inveniosoftware/invenio-rdm-records/commit/44813dbbbb802da77fab37925dc1ecd2aca0bb52) fix: fixed isParentAlreadyPublished not working on /new
+- [`30e0237a`](https://github.com/inveniosoftware/invenio-rdm-records/commit/30e0237afffae509c80fbfd9a33128f254530204) fix(alembic): alter index safely
+- [`fb953b29`](https://github.com/inveniosoftware/invenio-rdm-records/commit/fb953b29f231725c70dd42b15c8e961e6127ea1e) release: v33.3.0
+- [`295f5f19`](https://github.com/inveniosoftware/invenio-rdm-records/commit/295f5f195e5edb7758f1e94d8de7eaf14fd93139) feat: add support for crossref schema 5.5 via commonmeta-py
+- [`f44206a1`](https://github.com/inveniosoftware/invenio-rdm-records/commit/f44206a19374017f59d9b8997531e4e72b6a5531) fix(iiif): add handlers for more possible IIIF errors
+- [`1ebca19a`](https://github.com/inveniosoftware/invenio-rdm-records/commit/1ebca19a0de69f11a860c756cabeb40ca908e418) fix(tests): add tests for invalid identifiers in IIIF endpoints
+- [`50f9aa39`](https://github.com/inveniosoftware/invenio-rdm-records/commit/50f9aa391885019838725bca2914c4894b5998ca) fix(iiif): validate expected shape of identifiers
+- [`69166b71`](https://github.com/inveniosoftware/invenio-rdm-records/commit/69166b71332063418e03d898124395c998d694f6) feat(ui): make NewVersionButton overridable
+- [`916319f9`](https://github.com/inveniosoftware/invenio-rdm-records/commit/916319f97d3a1df57967151085465fcee1cd0e04) release: v33.2.0
+- [`93ef5382`](https://github.com/inveniosoftware/invenio-rdm-records/commit/93ef5382b9db8b34e85065ca309c432df84c120b) tests: update citation string for csl 1.0.2
+- [`04cd3161`](https://github.com/inveniosoftware/invenio-rdm-records/commit/04cd3161821069b4de5e6fffcf36bd1866f749ae) fix(citation): use harvard-cite-them-right and setup _extras in tests
+- [`994313e7`](https://github.com/inveniosoftware/invenio-rdm-records/commit/994313e7bacbf1d5151473615165be5d6b36b036) fix(entity_resolvers): Fix ghost_record for drafts on submission
+- [`d1cb249d`](https://github.com/inveniosoftware/invenio-rdm-records/commit/d1cb249d645e07a87137b5a228521a59eb41fe6f) fix(checks): Removed redundant check
+- [`fa06369d`](https://github.com/inveniosoftware/invenio-rdm-records/commit/fa06369deb50b62e9b701b72fef831cfb286dde0) fix(checks): resolve section labels
+- [`f7239d11`](https://github.com/inveniosoftware/invenio-rdm-records/commit/f7239d1162b67b63941cbed78fce20c2630aeed7) release: v33.1.0
+- [`e9df0b6b`](https://github.com/inveniosoftware/invenio-rdm-records/commit/e9df0b6bfc9bb6eefa64eeaf53eb512847b6967e) chore(format): reformat with black
+- [`ceabc4c1`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ceabc4c18706063492d6fc9b9a44dff3859a27fa) chore(cleanup): remove outdated and unnecessary files
+- [`87075d4a`](https://github.com/inveniosoftware/invenio-rdm-records/commit/87075d4acf5507c21a5ee572f86c946f4d72cce2) chore(setup): migrate from setuptools to hatchling
+- [`201bdaeb`](https://github.com/inveniosoftware/invenio-rdm-records/commit/201bdaeb61ead81d6ccf1f8e5d5f191d7a61eaf1) iiif: fix: logging without reserved filename key
+- [`290ecc45`](https://github.com/inveniosoftware/invenio-rdm-records/commit/290ecc4505e784b527b2492190c11bea3719e36a) fix(ui): use SECURITY_LOGIN_URL in restricted files login link
+- [`be6cd2c8`](https://github.com/inveniosoftware/invenio-rdm-records/commit/be6cd2c8e03aec7eb4a77260354b4285c00dc034) fix(requests): expose record version in expanded topic
+- [`fb060cc1`](https://github.com/inveniosoftware/invenio-rdm-records/commit/fb060cc1aad06570e371811eb351ffa9c3906130) feat(auditlog): Add audit logs for file create/delete
+- [`b41597b9`](https://github.com/inveniosoftware/invenio-rdm-records/commit/b41597b9bf79040e497f7b15d296dcb4ac46bbff) chore(setup): bump dependencies
+- [`2a7e52be`](https://github.com/inveniosoftware/invenio-rdm-records/commit/2a7e52be9b38d7574158f651890d5cbadafc9671) release: v33.0.0
+
+#### `invenio-records` 6.2.0 💥
+[5.1.0 → 6.2.0](https://github.com/inveniosoftware/invenio-records/compare/v5.1.0...v6.2.0)
+
+- [`da36b3d2`](https://github.com/inveniosoftware/invenio-records/commit/da36b3d267f31b8cbb878510044ae3ef5376afd0) release: v6.2.0
+- [`84f8e7b0`](https://github.com/inveniosoftware/invenio-records/commit/84f8e7b0e264d3920658b9429f368f5448a9cbc0) feat(dictutils): add default parameter to dict_lookup
+- [`ed89fd89`](https://github.com/inveniosoftware/invenio-records/commit/ed89fd8997e5a398c88dd869da926a0fadb2e879) release: v6.1.0
+- [`c12b03a5`](https://github.com/inveniosoftware/invenio-records/commit/c12b03a58b36943175c2f637d355008afec3fc7b) feat(dumper): allow subclasses to override record copy behavior
+- [`5f9c1c27`](https://github.com/inveniosoftware/invenio-records/commit/5f9c1c274ddc21dc1ed0c3246f70fd82a9ad72fe) feat(dumper): let dumper decide on the copy mechanism before load
+- [`9cecc552`](https://github.com/inveniosoftware/invenio-records/commit/9cecc5528f16f12de569a8ac3a069b6f187dd0a3) chore(deprecation)!: remove deprecated code paths requiring inspect
+- [`a237b075`](https://github.com/inveniosoftware/invenio-records/commit/a237b0750fadca6f580d86c4f29c3fda8dae0553) fix(ci): run tests on maint-*
+- [`35baf055`](https://github.com/inveniosoftware/invenio-records/commit/35baf055259fc7056faa7a44bba231e127d7f75d) fix(build): include mo files
+- [`db742e16`](https://github.com/inveniosoftware/invenio-records/commit/db742e161e4e25b914285a599b79f832b2d1606c) release: v6.0.1
+- [`02f4457f`](https://github.com/inveniosoftware/invenio-records/commit/02f4457fc179e0ae57316525209f03b5e6c30160) chore(cleanup): remove outdated and unnecessary files
+- [`ac7a58ff`](https://github.com/inveniosoftware/invenio-records/commit/ac7a58ff1f075a76c7adfb002a07f0bd06075357) chore(setup): migrate from setuptools to hatchling
+- [`625c4ea6`](https://github.com/inveniosoftware/invenio-records/commit/625c4ea69425fd746f9214d14de837e0e874d667) chore(setup): bump dependencies
+- [`ccdc73d9`](https://github.com/inveniosoftware/invenio-records/commit/ccdc73d9242e2c992affe6b9d0f8375ee53aab68) release: v6.0.0
+
+#### `invenio-records-files` 4.0.1 💥
+[3.0.2 → 4.0.1](https://github.com/inveniosoftware/invenio-records-files/compare/v3.0.2...v4.0.1)
+
+- [`256718c3`](https://github.com/inveniosoftware/invenio-records-files/commit/256718c3e289d1c5cd83731ad83dd16c7fdefc94) release: v4.0.1
+- [`11664b98`](https://github.com/inveniosoftware/invenio-records-files/commit/11664b98f1a0a3980e38cc3ce0ff634afaf51024) chore(cleanup): remove outdated and unnecessary file
+- [`fea4544b`](https://github.com/inveniosoftware/invenio-records-files/commit/fea4544bf866caefe2deabcf393d034f96c9f85b) chore(setup): migrate from setuptools to hatchling
+- [`b4ae3a1c`](https://github.com/inveniosoftware/invenio-records-files/commit/b4ae3a1c674e4689237a1d05bb4b4c9ba3240e4f) chore(setup): bump dependencies
+- [`0d2bf049`](https://github.com/inveniosoftware/invenio-records-files/commit/0d2bf049cd9d7c06653cead517d41822114aabdb) release: v4.0.0
+
+#### `invenio-records-permissions` 4.1.0 💥
+[3.0.2 → 4.1.0](https://github.com/inveniosoftware/invenio-records-permissions/compare/v3.0.2...v4.1.0)
+
+- [`33ee0d41`](https://github.com/inveniosoftware/invenio-records-permissions/commit/33ee0d415dae10f4af9ca169e5edb7cd6f111886) release: v4.1.0
+- [`8171af81`](https://github.com/inveniosoftware/invenio-records-permissions/commit/8171af81eaa8fc585e9a847919412795d918e26c) chore: remove six
+- [`a3cba967`](https://github.com/inveniosoftware/invenio-records-permissions/commit/a3cba967623d458f027e0fb5fa7bb314e6cad138) release: v4.0.1
+- [`aaf1624b`](https://github.com/inveniosoftware/invenio-records-permissions/commit/aaf1624b378299f9e0d9231d51df7c8b566ad963) chore(setup): migrate from setuptools to hatchling
+- [`696c9bb1`](https://github.com/inveniosoftware/invenio-records-permissions/commit/696c9bb13cb9d8fca67e2369526855b2bc4ec20e) chore(setup): bump dependencies
+- [`88ad9ae7`](https://github.com/inveniosoftware/invenio-records-permissions/commit/88ad9ae704829d15965b807a45a0f913dde8008d) release: v4.0.0
+
+#### `invenio-records-resources` 11.2.0+oarepo.1.l2qp2l4cjkjoxyvd 💥
+[10.2.4+oarepo.1.qzhcziwljxt4qcp4 → 11.2.0+oarepo.1.l2qp2l4cjkjoxyvd](https://github.com/inveniosoftware/invenio-records-resources/compare/v10.2.4...v11.2.0)
+
+- [`9e01994d`](https://github.com/inveniosoftware/invenio-records-resources/commit/9e01994d2f6654595e3ce22cd889ac8c01c18716) release: v11.2.0
+- [`3e75039e`](https://github.com/inveniosoftware/invenio-records-resources/commit/3e75039e2c930779678a79dadbe681868b037cea) chore(setup): bump dependencies
+- [`ae4c014a`](https://github.com/inveniosoftware/invenio-records-resources/commit/ae4c014a58757f9e30e5a045e621d25a93f35fa8) fix(ci): correct CHANGES.rst formatting
+- [`a628c6dd`](https://github.com/inveniosoftware/invenio-records-resources/commit/a628c6dd8f41f545fa4853084b0f13a41c0a3324) 📦 release: v11.1.3
+- [`8fb523ce`](https://github.com/inveniosoftware/invenio-records-resources/commit/8fb523cee7fd9ce7a7ed1fa4d589ec57f6bdcab8) chore: replace pytz.utc usage by datetime.timezone.utc
+- [`0dce916b`](https://github.com/inveniosoftware/invenio-records-resources/commit/0dce916bdbccc60443465d0cdc5cbdcc0b5a7da4) fix(files): persist malformed zip errors
+- [`340d6f0e`](https://github.com/inveniosoftware/invenio-records-resources/commit/340d6f0e0011c7824b3d60370796d48499b06652) 📦 release: v11.1.2
+- [`6963060c`](https://github.com/inveniosoftware/invenio-records-resources/commit/6963060c7032ea7f1358f64bbec17b1d8173eb53) test(files): cover staged uploads to a separate files bucket
+- [`6cbf4ad5`](https://github.com/inveniosoftware/invenio-records-resources/commit/6cbf4ad515397f2a233a3dfc664d57d420be5890) fix(files): use the files manager's bucket for staged uploads
+- [`3afc2588`](https://github.com/inveniosoftware/invenio-records-resources/commit/3afc25887baf7e2e48067326425e652b8661511b) 📦 release: v11.1.1
+- [`7acf1964`](https://github.com/inveniosoftware/invenio-records-resources/commit/7acf1964c58bd9d6e224e477177dd602c051e627) fix(files): retry metadata extraction on StaleDataError
+- [`962fca86`](https://github.com/inveniosoftware/invenio-records-resources/commit/962fca868a87e300a35a4181d7c8acf000d6a921) 📦 release: v11.1.0
+- [`d612eaca`](https://github.com/inveniosoftware/invenio-records-resources/commit/d612eacaab19ec6ff9cefd5ffa5bc3d3b3e30713) feat(files): release DB connections during uploads
+- [`9935ceec`](https://github.com/inveniosoftware/invenio-records-resources/commit/9935ceec2d262a96732ba3ea70218cf39c3bad74) fix(files): correct staged upload cleanup and connection handling
+- [`80c8bc75`](https://github.com/inveniosoftware/invenio-records-resources/commit/80c8bc75207c65c50079d662bc7c012b6c72963d) fix: file cleanup
+- [`c477c3d3`](https://github.com/inveniosoftware/invenio-records-resources/commit/c477c3d31f1087c19b3216ffd93f9a5c3b929cfa) fix: import files in new version
+- [`f32cc266`](https://github.com/inveniosoftware/invenio-records-resources/commit/f32cc266bfa0a3629455a5ccd0574aaf2e917c20) fix: instantiate fileupload object in service & clanker fixed test + errors
+- [`931f39d4`](https://github.com/inveniosoftware/invenio-records-resources/commit/931f39d46093dd43cfb9fc8f3df91395a298462d) fix(schemas): get service via a context var instead of from the object
+- [`f99a086c`](https://github.com/inveniosoftware/invenio-records-resources/commit/f99a086ce8ae56b1219b2e3def1ded8b5dbdef46) refactor(schemas): initialize schema immediately in the service wrapper
+- [`d718c24f`](https://github.com/inveniosoftware/invenio-records-resources/commit/d718c24f98f6379f3e3cb898fb44c33553a6d1be) refactor(schemas): instantiate schemas in the service constructors
+- [`f41711ef`](https://github.com/inveniosoftware/invenio-records-resources/commit/f41711ef0d6e9740c6f3a668d2593f3850ec445d) fix(files): set default_preview/order after copying files
+- [`63dfec9a`](https://github.com/inveniosoftware/invenio-records-resources/commit/63dfec9a553451bc33298696ad855dd7950708e2) 📦 release: v11.0.4
+- [`06c89480`](https://github.com/inveniosoftware/invenio-records-resources/commit/06c89480631f12bc810df2cf757f67a90168c234) fix(tests): changed minio to rustfs
+- [`e18696d0`](https://github.com/inveniosoftware/invenio-records-resources/commit/e18696d0057ef4158da38c1fbd41f717b59c2afa) i18n: update string formatting
+- [`9cc7539a`](https://github.com/inveniosoftware/invenio-records-resources/commit/9cc7539ad96f9948bde5c3e324d0ca87e5cd4fce) 📦 release: v11.0.3
+- [`249f8768`](https://github.com/inveniosoftware/invenio-records-resources/commit/249f87686fec47766a2bb010c398f6ed69d94f93) fix(files): retry metadata extraction after publication
+- [`5e9f4d56`](https://github.com/inveniosoftware/invenio-records-resources/commit/5e9f4d56bf56ac04ef64a19fb39c104a971751a0) release: v11.0.2
+- [`d2761821`](https://github.com/inveniosoftware/invenio-records-resources/commit/d2761821778703e1c4541380bf4fbfd062ae3e47) fix(ci): run tests on maint-*
+- [`0eed640e`](https://github.com/inveniosoftware/invenio-records-resources/commit/0eed640e5518bfb0e92b2cd3cde01cf96e713286) fix(build): include mo files
+- [`3b5b0288`](https://github.com/inveniosoftware/invenio-records-resources/commit/3b5b0288a7eaab116077208681fb5fcad7810345) release: v11.0.1
+- [`69334f78`](https://github.com/inveniosoftware/invenio-records-resources/commit/69334f78def4bafc521f75eb601c4369b2d2edfb) fix: retry multipart checksum computation
+- [`6ce29813`](https://github.com/inveniosoftware/invenio-records-resources/commit/6ce2981374f5db9209e887b6b0391fa96613a281) chore(cleanup): remove outdated and unnecessary files
+- [`f0afdb1c`](https://github.com/inveniosoftware/invenio-records-resources/commit/f0afdb1c4968f620c77f3b0420ea8e6f6b168b73) chore(setup): migrate from setuptools to hatchling
+- [`24d73206`](https://github.com/inveniosoftware/invenio-records-resources/commit/24d73206989f5b106227b37baf5f6b0b47158998) fix(performance): replace deepcopy with shallow copy for link expansion
+- [`c40a74ac`](https://github.com/inveniosoftware/invenio-records-resources/commit/c40a74acb7afed64876bd58597496c3a772de94d) chore(git-blame): ignore the SPDX license header commit
+- [`9b8c6662`](https://github.com/inveniosoftware/invenio-records-resources/commit/9b8c6662416db90bb8df68c1f69a6eb7a6f4367f) chore(licenses): update license headers to use SPDX
+- [`e171c35e`](https://github.com/inveniosoftware/invenio-records-resources/commit/e171c35eb76ceff77e1bd39389fa4c3788135efa) chore(setup): bump dependencies
+- [`dd198c9d`](https://github.com/inveniosoftware/invenio-records-resources/commit/dd198c9d203175a98011a85713fed647a953b69a) release: v11.0.0
+
+#### `invenio-records-rest` 6.0.2 💥
+[5.1.2 → 6.0.2](https://github.com/inveniosoftware/invenio-records-rest/compare/v5.1.2...v6.0.2)
+
+- [`ae85b9c4`](https://github.com/inveniosoftware/invenio-records-rest/commit/ae85b9c4002e26ec2877cc8fde8cc65183c95ae7) release: v6.0.2
+- [`b7c03174`](https://github.com/inveniosoftware/invenio-records-rest/commit/b7c031740c44186ef09cd2952131d1ed3010c7b7) fix(ci): run tests on maint-*
+- [`08c00f71`](https://github.com/inveniosoftware/invenio-records-rest/commit/08c00f7144df3df7a756d46dd7b44e281247cbf2) fix(build): include mo files
+- [`7b0db79d`](https://github.com/inveniosoftware/invenio-records-rest/commit/7b0db79de42b26c7aca96cca150fb4fd4e78889d) fix(views): accept weak ETags in If-Match for nginx+gzip compatibility
+- [`e60bc0ed`](https://github.com/inveniosoftware/invenio-records-rest/commit/e60bc0ed9a20ff3fcad24cf6ded1232ae2104dfb) fix(views): pass_record swallows StaleDataError as PIDResolveRESTError
+- [`703b7de0`](https://github.com/inveniosoftware/invenio-records-rest/commit/703b7de07ddbcdd315c9aedd996d9ef1c9eeadf3) release: v6.0.1
+- [`cdb581ed`](https://github.com/inveniosoftware/invenio-records-rest/commit/cdb581edd01d8d95e9d854020dd789a3d0c18aee) tests: improved title case in csl 1.0.2
+- [`a2235bbd`](https://github.com/inveniosoftware/invenio-records-rest/commit/a2235bbd55f4534adf03a74faf5ffdfc5032d78a) citeproc: update default citation style to 'harvard-cite-them-right'
+- [`5baa8aa9`](https://github.com/inveniosoftware/invenio-records-rest/commit/5baa8aa951a6414016a9da738f3ece52c4b772dc) chore(format): reformat with black
+- [`67240a73`](https://github.com/inveniosoftware/invenio-records-rest/commit/67240a7366f0de79ac918e032d9ccab8b272f9cc) chore(cleanup): remove outdated and unnecessary file
+- [`a534aaa4`](https://github.com/inveniosoftware/invenio-records-rest/commit/a534aaa4a53db55e03a7ad1ba6700c5c0e67e185) chore(setup): migrate from setuptools to hatchling
+- [`ece1a46b`](https://github.com/inveniosoftware/invenio-records-rest/commit/ece1a46b111f372356f1658b9e78bafd94e400e2) chore(licenses): update license headers to use SPDX
+- [`2c5ea4ad`](https://github.com/inveniosoftware/invenio-records-rest/commit/2c5ea4ade87f6245b3a493627d06df1b7ea5d10e) chore(git-blame): ignore SPDX license header commit
+- [`ef67065a`](https://github.com/inveniosoftware/invenio-records-rest/commit/ef67065ab9c9e01e3a9571b2923900bc52f50e92) chore(setup): bump dependencies
+- [`ce4d388d`](https://github.com/inveniosoftware/invenio-records-rest/commit/ce4d388d4b35e628b4cbdd6532ae295a7ba8ca9e) release: v6.0.0
+
+#### `invenio-records-ui` 5.0.3 💥
+[4.1.2 → 5.0.3](https://github.com/inveniosoftware/invenio-records-ui/compare/v4.1.2...v5.0.3)
+
+- [`b0f3db48`](https://github.com/inveniosoftware/invenio-records-ui/commit/b0f3db48acd40243da7718ae50f0c3c7550985aa) release: v5.0.3
+- [`ba5773ed`](https://github.com/inveniosoftware/invenio-records-ui/commit/ba5773ed7560c779a041548da8bb95250a64eda4) chore: remove compatibility layer with python 2 via `six`
+- [`3982fde2`](https://github.com/inveniosoftware/invenio-records-ui/commit/3982fde22ebc5996a5b56c019c5d97ff80cac590) chore: apply ruff linter fixes
+- [`ac2ac13c`](https://github.com/inveniosoftware/invenio-records-ui/commit/ac2ac13ca7cab53a9c0c8e8bc219fa06c453d937) release: v5.0.2
+- [`ea989a45`](https://github.com/inveniosoftware/invenio-records-ui/commit/ea989a450dafd54a60ffbaac5a8de48c4b4e7a0d) fix(ci): run tests on maint-*
+- [`67b8447b`](https://github.com/inveniosoftware/invenio-records-ui/commit/67b8447bdfd66ccf3edf1007cb6b05926b086a61) fix(build): include mo files
+- [`4f482837`](https://github.com/inveniosoftware/invenio-records-ui/commit/4f4828378299c57cb998a0bc1d9df8d0ed3c542e) release: v5.0.1
+- [`7e8251c7`](https://github.com/inveniosoftware/invenio-records-ui/commit/7e8251c73e2389d0d0f1eae7e2e69a4fbc086950) chore(format): reformat with black
+- [`112b60e2`](https://github.com/inveniosoftware/invenio-records-ui/commit/112b60e289fdfbdad0d27f499cd6358eb674b9a4) chore(cleanup): remove outdated and unnecessary file
+- [`ca165f83`](https://github.com/inveniosoftware/invenio-records-ui/commit/ca165f83ec48ab01e4c3a4b05c2ec947e2320c25) chore(setup): migrate from setuptools to hatchling
+- [`fc6efaf8`](https://github.com/inveniosoftware/invenio-records-ui/commit/fc6efaf8df71e88f25d3512e397a5df7faa49955) chore(setup): bump dependencies
+- [`77071435`](https://github.com/inveniosoftware/invenio-records-ui/commit/7707143557c3f4f8e0e919ce4997cca6756c0a57) release: v5.0.0
+
+#### `invenio-requests` 16.1.0+oarepo.1.54aayv5s6ydrai2k 💥
+[14.1.1+oarepo.1.aq2tlye7mxzugo2d → 16.1.0+oarepo.1.54aayv5s6ydrai2k](https://github.com/inveniosoftware/invenio-requests/compare/v14.1.1...v16.1.0)
+
+- [`4bd486f7`](https://github.com/inveniosoftware/invenio-requests/commit/4bd486f7a5b38acae9cc111e146ce75734eba0ed) release: v16.1.0
+- [`35e3279f`](https://github.com/inveniosoftware/invenio-requests/commit/35e3279fd706de19020d98b38bbcdb51e9c88a45) feat(reviewers): add help text for clarification
+- [`a84c9f20`](https://github.com/inveniosoftware/invenio-requests/commit/a84c9f200b3c8bffdc19648ce2fc26851c78f2f8) feat: upgrade to react 18
+- [`519582a0`](https://github.com/inveniosoftware/invenio-requests/commit/519582a058345e3b1491b4bb99e13e6d6b6ba3f2) chore(setup): bump dependencies
+- [`f494f103`](https://github.com/inveniosoftware/invenio-requests/commit/f494f1035fd313501c0200ab4f3699ebbdba6de4) release: v16.0.0
+- [`0216f2d5`](https://github.com/inveniosoftware/invenio-requests/commit/0216f2d5e92eeadf78fc83ab5963934d4de77bda) release: v15.2.3
+- [`dd5cdab8`](https://github.com/inveniosoftware/invenio-requests/commit/dd5cdab88d33b5c862da271cec52bff5d15d0ec2) fix(mathjax): ignore bare LaTeX environments in comments
+- [`361bfe53`](https://github.com/inveniosoftware/invenio-requests/commit/361bfe53789a54e809c9fffb2c7ac6c23817400f) chore: add test if `str(exception)` returns a string
+- [`c635a255`](https://github.com/inveniosoftware/invenio-requests/commit/c635a255197bf6129fd31567d0e86d1aa8ca1bdc) fix(types): ensure that the result of `str()` is actually a string
+- [`5481df1f`](https://github.com/inveniosoftware/invenio-requests/commit/5481df1f979691e3a35ffef796a656a45f615c91) fix: remove trailing '/' from requests.search route [+]
+- [`c854f22b`](https://github.com/inveniosoftware/invenio-requests/commit/c854f22bbf5c7cb4525d0d78caf8900e0cfbf2b9) 📦 release: v15.2.2
+- [`6ac5db48`](https://github.com/inveniosoftware/invenio-requests/commit/6ac5db48e57f9f3264d72cd07e0bf540724a7330) fix(notifications): refresh replies before resolving participants
+- [`32670baa`](https://github.com/inveniosoftware/invenio-requests/commit/32670baa323cef580aca8598137139fee2c575c1) fix(tests): SyntaxWarning
+- [`60be60dc`](https://github.com/inveniosoftware/invenio-requests/commit/60be60dc641f93cfac14faf175f184642cdbe2fd) fix(tests): DeprecationWarning
+- [`f9920c1d`](https://github.com/inveniosoftware/invenio-requests/commit/f9920c1da387040535f32b758f4e43d2d3b2301c) release: v15.2.1
+- [`f348b0f2`](https://github.com/inveniosoftware/invenio-requests/commit/f348b0f29508ad136a70b3fa588231cfa100a336) fix(permissions): allow receivers to update finalized requests
+- [`72dda7e7`](https://github.com/inveniosoftware/invenio-requests/commit/72dda7e78ba3605427ed952d5971179f313d1978) release: v15.2.0
+- [`6863295a`](https://github.com/inveniosoftware/invenio-requests/commit/6863295a2c3870b0480314a76620eafa598eadb2) fix(timeline): avoid throwing error on request abort during auto refresh
+- [`b354d1d5`](https://github.com/inveniosoftware/invenio-requests/commit/b354d1d59cd2b40ef5c751f27853ffdccbb05019) fix(ci): run tests on maint-*
+- [`a14e9aaf`](https://github.com/inveniosoftware/invenio-requests/commit/a14e9aafcf8cfc6ab6a05e04e07d15c82e7bf0ea) fix(build): include mo files
+- [`5a0e0153`](https://github.com/inveniosoftware/invenio-requests/commit/5a0e015395cf8f236c39b5c6fe3e92c8a91d2a83) config: add config flag for timeline refresh interval
+- [`f78492db`](https://github.com/inveniosoftware/invenio-requests/commit/f78492db5b532f6355ad2145ad10c505577ee0de) fix(comments): resolve collisions in allowed tags configuration
+- [`50fd35db`](https://github.com/inveniosoftware/invenio-requests/commit/50fd35db88cf89d45fcd7aa6e48818db00d4957d) release: v15.1.1
+- [`3fb0e348`](https://github.com/inveniosoftware/invenio-requests/commit/3fb0e348fc9637e87626e22abf34d8b8f1aaac1e) fix(i18n): update variable naming in  translations (#621)
+- [`7fd808af`](https://github.com/inveniosoftware/invenio-requests/commit/7fd808af2743aa563443d24b5cb99eed99da71be) i18n: Static request actions (#598)
+- [`84c35baf`](https://github.com/inveniosoftware/invenio-requests/commit/84c35baf3f48fe07a610d60b72041608024e909e) chore(setup): migrate from setuptools to hatchling
+- [`29080b70`](https://github.com/inveniosoftware/invenio-requests/commit/29080b70cbd8341765666a53b9a5d4fbd5940693) feat(requests): add role grant to shared with me param
+- [`b64bd5f6`](https://github.com/inveniosoftware/invenio-requests/commit/b64bd5f61e4e5ad08e20b19dc916f0beb6810be1) release: v15.1.0
+- [`4fcc140b`](https://github.com/inveniosoftware/invenio-requests/commit/4fcc140bc4f17c05caa6275dabbcf90badee771a) chore(licenses): fix some SPDX license headers
+- [`8d2e7da5`](https://github.com/inveniosoftware/invenio-requests/commit/8d2e7da57ba160128ad70c9bfa76087509328bf5) fix(requests-ui): show record version in submission Record link
+- [`041145b4`](https://github.com/inveniosoftware/invenio-requests/commit/041145b4d5a9070e227550005d3fb0fcaa9ca6d5) chore(setup): bump dependencies
+- [`8099550b`](https://github.com/inveniosoftware/invenio-requests/commit/8099550b53343242f4bbdd32ca6556c446fd1837) release: v15.0.0
+
+#### `invenio-rest` 4.0.2 💥
+[3.0.3 → 4.0.2](https://github.com/inveniosoftware/invenio-rest/compare/v3.0.3...v4.0.2)
+
+- [`6073c37a`](https://github.com/inveniosoftware/invenio-rest/commit/6073c37a7d84e31bf20b3bc59fa9cd3f8dbaf1ba) chore: remove deprecation warning
+- [`db63e635`](https://github.com/inveniosoftware/invenio-rest/commit/db63e63550fd27268da18f77eabdb4a1bedff82d) chore: remove the warning about CSRF default value
+- [`12cab443`](https://github.com/inveniosoftware/invenio-rest/commit/12cab443c0982e9b5798838244c45566e669a006) release: v4.0.2
+- [`b09acfb3`](https://github.com/inveniosoftware/invenio-rest/commit/b09acfb3eacea78a493148e4db7ffb014bc02d0c) release: v4.0.1
+- [`e9f282cb`](https://github.com/inveniosoftware/invenio-rest/commit/e9f282cb8c3587104d9db68152a79e03ed14566c) chore(format): reformat with black
+- [`e1be495f`](https://github.com/inveniosoftware/invenio-rest/commit/e1be495fc036f7e0e0f41f0bfa5649d08fdb26f7) chore(cleanup): remove outdated and unnecessary file
+- [`e7d6a033`](https://github.com/inveniosoftware/invenio-rest/commit/e7d6a0330f282d0c0d64377962d403c7810d8e6f) chore(setup): migrate from setuptools to hatchling
+- [`bf00bf74`](https://github.com/inveniosoftware/invenio-rest/commit/bf00bf749cbdcd5e0acf6d8dfcae3e2d0d737ffb) chore(setup): bump dependencies
+- [`1aadbaf7`](https://github.com/inveniosoftware/invenio-rest/commit/1aadbaf7d52e5647b959424d581e4cdf440d0e32) release: v4.0.0
+
+#### `invenio-s3` 6.1.0 💥
+[5.1.1 → 6.1.0](https://github.com/inveniosoftware/invenio-s3/compare/v5.1.1...v6.1.0)
+
+- [`5710e331`](https://github.com/inveniosoftware/invenio-s3/commit/5710e331daa34a383121e3009ea21682866bc887) release: v6.1.0
+- [`0dfc5c18`](https://github.com/inveniosoftware/invenio-s3/commit/0dfc5c18b7a0f2aaf0e103dcbf8eac58b5477e8f) feat: add cli to create S3 buckets and cert bundle config
+- [`a6a0feed`](https://github.com/inveniosoftware/invenio-s3/commit/a6a0feede1ac7ff1474e7ce8e47ae2dfff3a5527) 📦 release: v6.0.3
+- [`f1c69c38`](https://github.com/inveniosoftware/invenio-s3/commit/f1c69c38fc9e46e65741f9115cb83c120112d45f) fix(tests): changed minio to rustfs
+- [`8b36e714`](https://github.com/inveniosoftware/invenio-s3/commit/8b36e714007342d5878aafdb070e904a544f3cda) release: v6.0.2
+- [`64fbad30`](https://github.com/inveniosoftware/invenio-s3/commit/64fbad301720ae3a5847b61a1915d1da86ff375f) fix: add cache-control for s3 presigned urls
+- [`a3c75aac`](https://github.com/inveniosoftware/invenio-s3/commit/a3c75aac729a9e0fd1ba3ec497ecb802e1851254) fix(cache): mark restricted files as no-cache for cache-control
+- [`942b3773`](https://github.com/inveniosoftware/invenio-s3/commit/942b3773ca55e33e6d05db234a02e9cccd450adf) release: v6.0.1
+- [`9d1fa583`](https://github.com/inveniosoftware/invenio-s3/commit/9d1fa583d4506a5958c1d2a7a62d384004bfcaab) fix: handle NoSuchUpload gracefully when aborting multipart upload
+- [`0e9b54c0`](https://github.com/inveniosoftware/invenio-s3/commit/0e9b54c09296abfb296376ae5c37ad67c2a855b5) revert: removed multipart_upload_exists
+- [`f443e26a`](https://github.com/inveniosoftware/invenio-s3/commit/f443e26acebd20eaccbf64a54fa78aa93fc076be) tests: added duplicated multipart abort test
+- [`a3780c8b`](https://github.com/inveniosoftware/invenio-s3/commit/a3780c8bbbdd644fb273e160c86c49d17e916f5c) chore(cleanup): remove outdated and unnecessary file
+- [`592009b4`](https://github.com/inveniosoftware/invenio-s3/commit/592009b4a9248501d113db66f43dd35478a0fe26) chore(setup): migrate from setuptools to hatchling
+- [`d2fe55c7`](https://github.com/inveniosoftware/invenio-s3/commit/d2fe55c73c2c6c6b417bae742e2a6d5875514064) chore(setup): bump dependencies
+- [`586812bc`](https://github.com/inveniosoftware/invenio-s3/commit/586812bc029ad0bb70c1e206103d8cf7c9b4b361) release: v6.0.0
+
+#### `invenio-search-ui` 6.0.0 💥
+[4.3.1 → 6.0.0](https://github.com/inveniosoftware/invenio-search-ui/compare/v4.3.1...v6.0.0)
+
+- [`5b641974`](https://github.com/inveniosoftware/invenio-search-ui/commit/5b641974df92fc444562fd91161798e13e062c61) feat: react 18 upgrade
+- [`df103f9d`](https://github.com/inveniosoftware/invenio-search-ui/commit/df103f9dad2078345bf249675a712c15b4026bcc) release: v6.0.0
+- [`c49f1837`](https://github.com/inveniosoftware/invenio-search-ui/commit/c49f18371c098d188c8d2dc2187b36562d840056) release: v5.0.3
+- [`8522378d`](https://github.com/inveniosoftware/invenio-search-ui/commit/8522378d6041f76f54200714624555f48e9945fc) fix(build): include mo files
+- [`a3b49a64`](https://github.com/inveniosoftware/invenio-search-ui/commit/a3b49a645aae9de48af2f5f5f27d81706f92ad25) release: v5.0.2
+- [`ad72d9e0`](https://github.com/inveniosoftware/invenio-search-ui/commit/ad72d9e0a7989456172ec4d13755f6ed78352321) chore(format): reformat with black
+- [`c8277566`](https://github.com/inveniosoftware/invenio-search-ui/commit/c8277566e3481c8e3e80bd3957a0ccf340beed57) chore(cleanup): remove outdated and unnecessary file
+- [`bc960e01`](https://github.com/inveniosoftware/invenio-search-ui/commit/bc960e01b67fed698dc96818a80683c4467f6332) chore(setup): migrate from setuptools to hatchling
+- [`e0fe742a`](https://github.com/inveniosoftware/invenio-search-ui/commit/e0fe742a599af01f4680a2cb2b7c089e3805278a) release: v5.0.1
+- [`fcb14884`](https://github.com/inveniosoftware/invenio-search-ui/commit/fcb14884db13bccccfe0d0d4c2f3e3386767773f) chore(spdx): fix missing start of comment for SPDX headers in HTML
+- [`1bb78f5d`](https://github.com/inveniosoftware/invenio-search-ui/commit/1bb78f5d1a9b181319492854113301c34c93a1c9) chore(setup): bump dependencies
+- [`d25967b5`](https://github.com/inveniosoftware/invenio-search-ui/commit/d25967b5f1f9a20976cf5a655dfa676e570283c7) release: v5.0.0
+
+#### `invenio-stats` 7.0.2 💥
+[6.2.0 → 7.0.2](https://github.com/inveniosoftware/invenio-stats/compare/v6.2.0...v7.0.2)
+
+- [`5901517a`](https://github.com/inveniosoftware/invenio-stats/commit/5901517ac06c501adfe0e9ab0aa64c058d483a6e) release: v7.0.2
+- [`915e2279`](https://github.com/inveniosoftware/invenio-stats/commit/915e2279f5d548847db4f4f26da917ab7c27aaec) fix(build): include mo files
+- [`0478a316`](https://github.com/inveniosoftware/invenio-stats/commit/0478a316ee455ebd621a8e68c1afe00a92ef99b3) release: v7.0.1
+- [`f4859e9b`](https://github.com/inveniosoftware/invenio-stats/commit/f4859e9b4446f6d8aa7cd341847eb5603ec26e2a) chore(format): reformat with black
+- [`7f788a12`](https://github.com/inveniosoftware/invenio-stats/commit/7f788a123a2fd4cf4d9dbb21b56b32d3d0d5fa1b) chore(cleanup): remove outdated and unnecessary file
+- [`985c25dd`](https://github.com/inveniosoftware/invenio-stats/commit/985c25dd8e2a2ac6427e23e00d43e0e710f958fd) chore(setup): migrate from setuptools to hatchling
+- [`c3d82229`](https://github.com/inveniosoftware/invenio-stats/commit/c3d82229e2c8c667880b8e450598e0d646bb3c74) chore(setup): bump dependencies
+- [`7253094f`](https://github.com/inveniosoftware/invenio-stats/commit/7253094f52218f13dfaa5a1e06691b32f7f7811f) release: v7.0.0
+
+#### `invenio-theme` 5.0.3 💥
+[4.9.0 → 5.0.3](https://github.com/inveniosoftware/invenio-theme/compare/v4.9.0...v5.0.3)
+
+- [`e9d4ff69`](https://github.com/inveniosoftware/invenio-theme/commit/e9d4ff69278d472e04d4c78d078919112cb26be6) release: v5.0.3
+- [`e385133e`](https://github.com/inveniosoftware/invenio-theme/commit/e385133ed1d54f79a909be444ecf1c52c4e5cc19) fix(build): include mo files
+- [`d5fbd989`](https://github.com/inveniosoftware/invenio-theme/commit/d5fbd9899d0cee52758740033a3a2a6577c6630f) fix(ci): run tests on maint-*
+- [`d681c412`](https://github.com/inveniosoftware/invenio-theme/commit/d681c412ca8f98dab932b5f4c77786ba9b74c3d3) fix(publish): use the right translation step in the publication workflow
+- [`792c1e80`](https://github.com/inveniosoftware/invenio-theme/commit/792c1e8030096b49367dd09ac696e5c85d0c710c) release: v5.0.2
+- [`3372b9e3`](https://github.com/inveniosoftware/invenio-theme/commit/3372b9e3c7964edee05ec10a3765322abf06418a) release: v5.0.1
+- [`47eef71c`](https://github.com/inveniosoftware/invenio-theme/commit/47eef71c0691f1f28795ce60de308ee488237bff) chore(setup): migrate from setuptools to hatchling
+- [`aa1f56fb`](https://github.com/inveniosoftware/invenio-theme/commit/aa1f56fb1e3cee752a2387ad913197c3e211a7d7) chore(setup): bump dependencies
+- [`fe2617f3`](https://github.com/inveniosoftware/invenio-theme/commit/fe2617f369517be3ee63397fd7b78a1a7f1a9243) release: v5.0.0
+
+#### `invenio-userprofiles` 7.1.0 💥
+[6.1.2 → 7.1.0](https://github.com/inveniosoftware/invenio-userprofiles/compare/v6.1.2...v7.1.0)
+
+- [`79cfa424`](https://github.com/inveniosoftware/invenio-userprofiles/commit/79cfa4240d70aa123dabda67d8f728d04165f1bf) release: v7.1.0
+- [`aeb70744`](https://github.com/inveniosoftware/invenio-userprofiles/commit/aeb707442c6623c6f6819469f9489b64a5455f78) fix(alembic): bind the values when moving the user profiles
+- [`e0698f54`](https://github.com/inveniosoftware/invenio-userprofiles/commit/e0698f54394de4a1d4a308ac7076a49f2fdf8015) 📦 release: v7.0.4
+- [`9f848b40`](https://github.com/inveniosoftware/invenio-userprofiles/commit/9f848b4054c607f992d40ad30149aebfb6c29afc) fix(tests): allow sanitized full names in user profiles
+- [`3b0ed5ce`](https://github.com/inveniosoftware/invenio-userprofiles/commit/3b0ed5ce3062f9e58c166a3886c2336424d9afc7) 📦 release: v7.0.3
+- [`4338b025`](https://github.com/inveniosoftware/invenio-userprofiles/commit/4338b025951674292f5ad0c69fb9132a5f12abb1) fix(forms): pass locale choices as strings
+- [`20a7093e`](https://github.com/inveniosoftware/invenio-userprofiles/commit/20a7093ea23638b882460bff336a931304a987f3) release: v7.0.2
+- [`8b3f9a80`](https://github.com/inveniosoftware/invenio-userprofiles/commit/8b3f9a80ae4b45e879ef3d834c06a62b68ec3fce) fix(ci): run tests on maint-*
+- [`322b0aea`](https://github.com/inveniosoftware/invenio-userprofiles/commit/322b0aea880deadfe027cf717070ab8d890bd015) fix(build): include mo files
+- [`3ab3e80c`](https://github.com/inveniosoftware/invenio-userprofiles/commit/3ab3e80ccecbb2de64275fea7bc7d3c9c10b5e87) release: v7.0.1
+- [`6a4e61ca`](https://github.com/inveniosoftware/invenio-userprofiles/commit/6a4e61caef2cf45e2f4e3c0d4e3673fc39ca1522) chore(cleanup): remove outdated and unnecessary files
+- [`c159ef86`](https://github.com/inveniosoftware/invenio-userprofiles/commit/c159ef86514b84c380f904c82a10b64587d8ded9) chore(setup): migrate from setuptools to hatchling
+- [`588aaa11`](https://github.com/inveniosoftware/invenio-userprofiles/commit/588aaa114bd6c20cf4e1668059af6d2c4343e799) chore(setup): bump dependencies
+- [`565ab8e6`](https://github.com/inveniosoftware/invenio-userprofiles/commit/565ab8e63a766c1479e840e817987b0cfbd7212d) release: v7.0.0
+
+#### `invenio-users-resources` 14.1.0 💥
+[12.1.2 → 14.1.0](https://github.com/inveniosoftware/invenio-users-resources/compare/v12.1.2...v14.1.0)
+
+- [`5a85506e`](https://github.com/inveniosoftware/invenio-users-resources/commit/5a85506e5806a97d29028e6bc9b0c0d809ee581c) release: v14.1.0
+- [`25a5bd74`](https://github.com/inveniosoftware/invenio-users-resources/commit/25a5bd74eb016301bc799a2d65aa7d55b4f19e31) chore(setup): bump dependencies
+- [`a63dcfaa`](https://github.com/inveniosoftware/invenio-users-resources/commit/a63dcfaa41514c43f02b01e0275dc14e0025f2d0) release: v14.0.1
+- [`7bce8178`](https://github.com/inveniosoftware/invenio-users-resources/commit/7bce81783e3952126e35c66f3d22df4ca45c86ca) fix(users): restrict search to public fields and match partial emails
+- [`5ca914fd`](https://github.com/inveniosoftware/invenio-users-resources/commit/5ca914fdf4f310906c5b4198f583ab0ee4d238c1) chore(setup): bump dependencies
+- [`e734bcba`](https://github.com/inveniosoftware/invenio-users-resources/commit/e734bcba15b7166bc7a2c0cc3fc731851c75ccf4) release: v14.0.0
+- [`fc311f70`](https://github.com/inveniosoftware/invenio-users-resources/commit/fc311f70794df310deb5cfad9b9fb523f8489000) fix(resources): add type converters to the resource endpoints
+- [`89ee6e11`](https://github.com/inveniosoftware/invenio-users-resources/commit/89ee6e11d8dc0b0d44a428970ee6591a1bd313ed) 📦 release: v13.2.1
+- [`1727fbd2`](https://github.com/inveniosoftware/invenio-users-resources/commit/1727fbd263df0ec59cf96b5e919a447157407a6b) fix: avatar etag hash to avoid header errors
+- [`034bebec`](https://github.com/inveniosoftware/invenio-users-resources/commit/034bebec89164ac76d6a3ebe74e87b052566cb74) feat(users): allow UsersService.read to resolve by email
+- [`59ea8b96`](https://github.com/inveniosoftware/invenio-users-resources/commit/59ea8b96d952d74e0d9744db8211f839b82640d7) release: v13.2.0
+- [`d0d56514`](https://github.com/inveniosoftware/invenio-users-resources/commit/d0d56514e039766628f7fd711234349cb40ccf14) release: v13.1.1
+- [`b1053fed`](https://github.com/inveniosoftware/invenio-users-resources/commit/b1053fed12fa4a6914827995fa66041ed72977a4) fix(build): include mo files
+- [`28a80549`](https://github.com/inveniosoftware/invenio-users-resources/commit/28a805499f329ab03d3ac4a07961bd2bd92debc8) 📦 release: v13.1.0
+- [`7cf001c8`](https://github.com/inveniosoftware/invenio-users-resources/commit/7cf001c86f49745e36b0f300a98c079293758d7d) fix(users): rank exact username matches first in user search
+- [`a248ffc7`](https://github.com/inveniosoftware/invenio-users-resources/commit/a248ffc737c8704e0246e920f2c429828b59dce7) release: v13.0.1
+- [`cd52f61e`](https://github.com/inveniosoftware/invenio-users-resources/commit/cd52f61edcc8848547ed3d9c5e656043cfd596dd) chore(setup): migrate from setuptools to hatchling
+- [`70efde2e`](https://github.com/inveniosoftware/invenio-users-resources/commit/70efde2e70ae75a2cdae84a7b3d21f9768dbc75b) fix(groups): include group check in create permissions
+- [`87a368d2`](https://github.com/inveniosoftware/invenio-users-resources/commit/87a368d295b370f5e00d8827a239d592fe841209) chore(setup): bump dependencies
+- [`96544e6b`](https://github.com/inveniosoftware/invenio-users-resources/commit/96544e6b5f8500aa5130d02c07beb4cfb3674967) release: v13.0.0
+
+#### `invenio-vocabularies` 15.0.1+oarepo.1.ymkvah3apnzdbggw 💥
+[13.1.2+oarepo.1.uaitwmxazuv62xk3 → 15.0.1+oarepo.1.ymkvah3apnzdbggw](https://github.com/inveniosoftware/invenio-vocabularies/compare/v13.1.2...v15.0.1)
+
+- [`c2e08332`](https://github.com/inveniosoftware/invenio-vocabularies/commit/c2e08332376d6225d81282956c97b4f81f894ee9) fix(orcid): update lambda file S3 bucket name
+- [`d84e0f95`](https://github.com/inveniosoftware/invenio-vocabularies/commit/d84e0f9568096ca81e7bc0317303925e0261d83f) release: v15.0.1
+- [`9403fac4`](https://github.com/inveniosoftware/invenio-vocabularies/commit/9403fac4aa98a541ddf98e6f6c31875178720255) feat: upgrade to react 18
+- [`dde8ed7d`](https://github.com/inveniosoftware/invenio-vocabularies/commit/dde8ed7d79c66981439890be36b2d7cf06911aed) chore(setup): bump dependencies
+- [`f3579655`](https://github.com/inveniosoftware/invenio-vocabularies/commit/f3579655ce6af89df1b9e8b22b65fc32e66984cf) release: v15.0.0
+- [`cb19139c`](https://github.com/inveniosoftware/invenio-vocabularies/commit/cb19139c8cdeaf196c8985eb70e63a27d37fbd68) release: v14.6.0
+- [`06f86d54`](https://github.com/inveniosoftware/invenio-vocabularies/commit/06f86d54d73b2acc7b95bdc49b3875aa74c85f92) feat(datastreams): support configurable filter functions
+- [`5b175958`](https://github.com/inveniosoftware/invenio-vocabularies/commit/5b175958330fdcb832f95d35a5f5f60281403158) feat(awards): configurable CORDIS insert/update
+- [`5df99ed3`](https://github.com/inveniosoftware/invenio-vocabularies/commit/5df99ed3e9635d3df834f3758bb1e049dd32b2a3) Update ORCID summaries bucket name
+- [`62c3a147`](https://github.com/inveniosoftware/invenio-vocabularies/commit/62c3a14792d65cb11c1fbc74ab221b1c2d155d73) fix(datastreams): raise IncompleteReadError for partial reads
+- [`c48b1bc9`](https://github.com/inveniosoftware/invenio-vocabularies/commit/c48b1bc9892fea74efc50ab478850b23b498e3de) release: v14.5.0
+- [`1ce93141`](https://github.com/inveniosoftware/invenio-vocabularies/commit/1ce931418e86aa96dea96a887814f6abf5848aed) fix(translations): add no results message to select fields explicitly
+- [`25815eec`](https://github.com/inveniosoftware/invenio-vocabularies/commit/25815eecf1c962bbbb89db5f79d5cddcd4ea58f5) 📦 release: v14.4.0
+- [`2a2a40a3`](https://github.com/inveniosoftware/invenio-vocabularies/commit/2a2a40a3176d3c9697818b5655608d1671f2dea3) refactor(schema): Use reusable IdentifierSchema instances instead of partial calls
+- [`aefca122`](https://github.com/inveniosoftware/invenio-vocabularies/commit/aefca122473d2ee9adfb33a752b968b934ea59eb) 📦 release: v14.3.2
+- [`5d6f78d2`](https://github.com/inveniosoftware/invenio-vocabularies/commit/5d6f78d2cda971b6a2ffada4e793248d7a1c69c1) fix(awards): make `funder` required
+- [`3e38824d`](https://github.com/inveniosoftware/invenio-vocabularies/commit/3e38824db8e108eb0c38027a606d66bf59d50cc2) 📦 release: v14.3.1
+- [`f49bb44b`](https://github.com/inveniosoftware/invenio-vocabularies/commit/f49bb44bf3036f3399f54805f328e31b6db8182c) 📦 release: v14.3.0
+- [`ccf31908`](https://github.com/inveniosoftware/invenio-vocabularies/commit/ccf31908cffa0be02f16262baee40e21e7e48b87) feat(awards): add website field populated from CORDIS
+- [`f500c102`](https://github.com/inveniosoftware/invenio-vocabularies/commit/f500c1026f9d959455bc4550b56aafeb3b763f82) fix(contrib): display all funders api search results
+- [`ac00a084`](https://github.com/inveniosoftware/invenio-vocabularies/commit/ac00a08421fe0a8fe52c36ffd7ec99429e2846f9) 📦 release: v14.2.1
+- [`3b83b56a`](https://github.com/inveniosoftware/invenio-vocabularies/commit/3b83b56a97e32e41b55a7ffb308868403b070e6a) fix(datastreams): log write_entry failures with a stack trace
+- [`6c798c65`](https://github.com/inveniosoftware/invenio-vocabularies/commit/6c798c65581c417cadc9a28de4ee9b4e97640461) fix(ror): drop invalid string default for domains
+- [`1bd32449`](https://github.com/inveniosoftware/invenio-vocabularies/commit/1bd32449311196077675a70931ea19870c3eb7c3) fix(datastreams): allow overriding writer defaults
+- [`7078e4a0`](https://github.com/inveniosoftware/invenio-vocabularies/commit/7078e4a0fed5b8d39a6c661f2b96b7ce509955e8) fix(build): include mo files
+- [`98023ea8`](https://github.com/inveniosoftware/invenio-vocabularies/commit/98023ea8527ca15f53191cbb686c37b33ee1126c) cli: document import and update command difference
+- [`026d02c9`](https://github.com/inveniosoftware/invenio-vocabularies/commit/026d02c98abd9b92d873cb062cb55462ad1063c7) 📦 release: v14.2.0
+- [`bdb8ba94`](https://github.com/inveniosoftware/invenio-vocabularies/commit/bdb8ba9499ef16eb7e57641b6843ff2ea20127cc) feat(awards): add short description in cordis datastream
+- [`a5f087a7`](https://github.com/inveniosoftware/invenio-vocabularies/commit/a5f087a7a2644926721d7e3e31370f4b3a8b308c) feat(awards): dereference organizations against affiliations vocabulary
+- [`a9a6a1f5`](https://github.com/inveniosoftware/invenio-vocabularies/commit/a9a6a1f50ecc781e6721b8374810450717292b4d) refactor(common): extract DOI signposting helper
+- [`e32cc4b3`](https://github.com/inveniosoftware/invenio-vocabularies/commit/e32cc4b310ffc98c1eeecee5a1e203b645b13cdc) feat(awards): resolve CORDIS PICs to ROR ids on import
+- [`85c9c5f2`](https://github.com/inveniosoftware/invenio-vocabularies/commit/85c9c5f2bfb203c85dd33ba5d1934c523acb9dd0) feat(awards): accept name as organizations free-text label
+- [`acf21970`](https://github.com/inveniosoftware/invenio-vocabularies/commit/acf21970eaa6c4092aef104aa1a813bd7accfd34) feat(awards): default PIC mapping source to published Zenodo DOI
+- [`0447592c`](https://github.com/inveniosoftware/invenio-vocabularies/commit/0447592c3845362ffcceb3f0e1cd33307712c4b7) feat(awards): add all awards fields in cordis datastream
+- [`a255ffd5`](https://github.com/inveniosoftware/invenio-vocabularies/commit/a255ffd5637d73088566c94551204af6759a4e88) feat(awards): add grant DOI identifier in cordis datastream
+- [`b42e8a18`](https://github.com/inveniosoftware/invenio-vocabularies/commit/b42e8a18a982e3a6546e903e4473a65f6213518d) feat(ror): updated datastream & mappings to include website & domains
+- [`fdae2f5d`](https://github.com/inveniosoftware/invenio-vocabularies/commit/fdae2f5daf74e6b0d84f670aa7d503c4e023e962) fix(datastreams): OpenAIREHTTPReader allowing to match several tar filenames
+- [`7bb26b52`](https://github.com/inveniosoftware/invenio-vocabularies/commit/7bb26b52eea3920c781a0fd7c9a392af81ac6ce5) release: v14.1.0
+- [`bdd2ac51`](https://github.com/inveniosoftware/invenio-vocabularies/commit/bdd2ac511b08e0b762ef230a54ded6890b8dbde1) fix(datastreams): omit entry payload from skipped-entry logs
+- [`0ec7ccb2`](https://github.com/inveniosoftware/invenio-vocabularies/commit/0ec7ccb26d5e23d281d1ede1fcdcb28959350268) fix(contrib): adding custom funders
+- [`90eb911d`](https://github.com/inveniosoftware/invenio-vocabularies/commit/90eb911de4f3e187db8f4f864a25a9fc840f8035) chore(format): reformat with black
+- [`94d44095`](https://github.com/inveniosoftware/invenio-vocabularies/commit/94d44095e6d55f107b89752194165ba1a14cce99) chore(setup): migrate from setuptools to hatchling
+- [`0b0c1432`](https://github.com/inveniosoftware/invenio-vocabularies/commit/0b0c143243ff341e686b0b6c7cc8a89b4e154d8f) jobs: configured job for inserting EDMO affiliations
+- [`c1ac9e2f`](https://github.com/inveniosoftware/invenio-vocabularies/commit/c1ac9e2f1dd910fc5760446912c03cf078381242) chore(setup): bump dependencies
+- [`59f051a0`](https://github.com/inveniosoftware/invenio-vocabularies/commit/59f051a0620e28c603758e97064ab48d9eaf4692) release: v14.0.0
+
+#### `oarepo-antivirus` 2.0.0a1 💥
+[1.0.1 → 2.0.0a1](https://github.com/oarepo/oarepo-antivirus/compare/v1.0.1...v2.0.0a1)
+
+- [`f579ade7`](https://github.com/oarepo/oarepo-antivirus/commit/f579ade7000b081c8b4a5068b60f00db43c79dec) Merge pull request #6 from oarepo/oarepo-15-dep-update
+- [`feee378c`](https://github.com/oarepo/oarepo-antivirus/commit/feee378c4c3793ea4af05e0e4537d43a76e57fdc) updated dependencies for oarepo 15
+- [`fcd74a3c`](https://github.com/oarepo/oarepo-antivirus/commit/fcd74a3c22bec3abf0fa2cddca07f6f34df9e32d) Merge pull request #5 from oarepo/rdm-15
+- [`e6450f62`](https://github.com/oarepo/oarepo-antivirus/commit/e6450f628cc5201a278307655fe461ab214aa59b) Bump version from 1.x to 2.0.0a1
+- [`ee6af3c5`](https://github.com/oarepo/oarepo-antivirus/commit/ee6af3c58c6f850a81effc45066cea79e20dd4d4) [skip ci] Bump version to v1.0.1
+
+#### `oarepo-app` 9.0.0rc1
+[8.3.0 → 9.0.0rc1](https://github.com/oarepo/oarepo-app/compare/v8.3.0...v9.0.0rc1)
+
+- [`4aa576ae`](https://github.com/oarepo/oarepo-app/commit/4aa576ae2b8c78feae351dbd6c59ba468a2bd5a6) Fix package versions
+- [`8a31edcb`](https://github.com/oarepo/oarepo-app/commit/8a31edcba6897196b2f319d9ceaf255559d6a7c0) removed obsoleted stuff
+- [`52f60cb6`](https://github.com/oarepo/oarepo-app/commit/52f60cb66964c7c6809c864d979615220490165b) added pytest-oarepo
+- [`b7da3fe5`](https://github.com/oarepo/oarepo-app/commit/b7da3fe57d2ec6be479f6b243d17e218934cf5d8) Update oarepo dependencies to version 15.0.0a1
+
+#### `oarepo-ark` 2.0.0a1 💥
+[1.0.0 → 2.0.0a1](https://github.com/oarepo/oarepo-ark/compare/v1.0.0...v2.0.0a1)
+
+- [`62142950`](https://github.com/oarepo/oarepo-ark/commit/62142950f532ef3fd056a58465a190185d5a6e4c) Upgrade to oarepo 15
+- [`5da3d16f`](https://github.com/oarepo/oarepo-ark/commit/5da3d16f411be772614390976c78f0d33a35efe7) Update pyproject.toml (#1)
+
+#### `oarepo-checks` 4.0.0a1 💥
+[3.0.0 → 4.0.0a1](https://github.com/oarepo/oarepo-checks/compare/v3.0.0...v4.0.0a1)
+
+- [`c45fbbb4`](https://github.com/oarepo/oarepo-checks/commit/c45fbbb4505e95f3073c7f8c3f073ea1823e8745) updated dependencies for oarepo 15
+- [`9405d846`](https://github.com/oarepo/oarepo-checks/commit/9405d846063ea046f69c33094f487b7f1a0834d4) removed ty.toml and local deps
+- [`6d09b8c7`](https://github.com/oarepo/oarepo-checks/commit/6d09b8c72afee6756f0855ba499d4339e55f14a4) Bump version from 3.x to 4.0.0a1
+
+#### `oarepo-communities` 15.0.0a1 💥
+[14.0.0 → 15.0.0a1](https://github.com/oarepo/oarepo-communities/compare/v14.0.0...v15.0.0a1)
+
+- [`c18c976c`](https://github.com/oarepo/oarepo-communities/commit/c18c976c1cba5343489e4efd2f753e25a04495f7) updated dependencies for oarepo 15
+- [`8aa11ef9`](https://github.com/oarepo/oarepo-communities/commit/8aa11ef90af6c56b494bc59e45dfb20932ccf869) removed local sources
+- [`afa8699e`](https://github.com/oarepo/oarepo-communities/commit/afa8699e863703dc283464e112ca1bb20c4eb7e1) Bump version from 14.x to 15.0.0a1
+
+#### `oarepo-config` 4.0.0a2 💥
+[3.1.0 → 4.0.0a2](https://github.com/oarepo/oarepo-config/compare/v3.1.0...v4.0.0a2)
+
+- [`cba7c538`](https://github.com/oarepo/oarepo-config/commit/cba7c5386b6ed3d5d970fea8b64ee0a13de68112) updated dependencies for oarepo 15
+- [`1b9fb944`](https://github.com/oarepo/oarepo-config/commit/1b9fb944568097283e5556f9ebd715ab3de4c294) feat: CESiD login configuration
+- [`956a8f55`](https://github.com/oarepo/oarepo-config/commit/956a8f5561ae18adec5346ea836d4c4ccf0b3bed) Bump version from 3.x to 4.0.0a1
+
+#### `oarepo-dashboard` 10.0.0a1 💥
+[9.0.0 → 10.0.0a1](https://github.com/oarepo/oarepo-dashboard/compare/v9.0.0...v10.0.0a1)
+
+- [`816da19e`](https://github.com/oarepo/oarepo-dashboard/commit/816da19ed41b56684d9d3ca918e5c00364d7e7c5) updated dependencies for oarepo 15
+- [`078d06be`](https://github.com/oarepo/oarepo-dashboard/commit/078d06be7e87eb1c83557e1b9ee3bffd2475a1e9) Bump version from 9.x to 10.0.0a1
+
+#### `oarepo-doi` 9.0.0a1 💥
+[8.0.0 → 9.0.0a1](https://github.com/oarepo/oarepo-doi/compare/v8.0.0...v9.0.0a1)
+
+- [`a125887f`](https://github.com/oarepo/oarepo-doi/commit/a125887f1658049714117cbd8531438a67682616) updated dependencies for oarepo 15
+- [`ddf88421`](https://github.com/oarepo/oarepo-doi/commit/ddf88421e8f249a16c58e43c4d0274d714021afa) Bump version from 8.x to 9.0.0a1
+
+#### `oarepo-formats` 2.0.0a1 💥
+[1.1.0 → 2.0.0a1](https://github.com/oarepo/oarepo-formats/compare/v1.1.0...v2.0.0a1)
+
+- [`4755fb13`](https://github.com/oarepo/oarepo-formats/commit/4755fb13c0d3189b9fc7ba20ce6be86263a69545) Oarepo 15 dep update (#6)
+- [`a39d7b27`](https://github.com/oarepo/oarepo-formats/commit/a39d7b276f47e2534cc143889c4d70c812bae6bc) Bump version from 1.x to 2.0.0a1 (#5)
+- [`3422b2f1`](https://github.com/oarepo/oarepo-formats/commit/3422b2f1b1aba236d2a3e2518946081aed99ad8b) [skip ci] Bump version to v1.1.0
+
+#### `oarepo-glitchtip` 2.0.0a1 💥
+[1.3.1 → 2.0.0a1](https://github.com/oarepo/oarepo-glitchtip/compare/v1.3.1...v2.0.0a1)
+
+- [`20a96259`](https://github.com/oarepo/oarepo-glitchtip/commit/20a962594ee613df0c4b62f2e08fba43e7419e6d) updated dependencies for oarepo 15
+- [`248bbf84`](https://github.com/oarepo/oarepo-glitchtip/commit/248bbf84aa78f8b8e2d159621c72c0cff1a4cc1c) Bump version from 1.x to 2.0.0a1
+- [`880f9cf5`](https://github.com/oarepo/oarepo-glitchtip/commit/880f9cf5b7c228237a9efe6402b8cbb12023177d) [skip ci] Bump version to v1.3.1
+
+#### `oarepo-kerberos` 1.0.0a1 💥
+[0.2.0 → 1.0.0a1](https://github.com/oarepo/oarepo-kerberos/compare/v0.2.0...v1.0.0a1)
+
+- [`9d6d7481`](https://github.com/oarepo/oarepo-kerberos/commit/9d6d748122ec15bc348caa8eb268b01559b445e8) updated dependencies for oarepo 15
+- [`484e78be`](https://github.com/oarepo/oarepo-kerberos/commit/484e78be3b6a90c6d95e834aeb8090df673503b5) Bump version from 0.x to 1.0.0a1
+- [`19acdc4f`](https://github.com/oarepo/oarepo-kerberos/commit/19acdc4ff6ca25d8567a5c46b35614fd700ffecb) [skip ci] Bump version to v0.2.0
+
+#### `oarepo-model` 8.0.0a1 💥
+[7.0.0 → 8.0.0a1](https://github.com/oarepo/oarepo-model/compare/v7.0.0...v8.0.0a1)
+
+- [`adf2e7c3`](https://github.com/oarepo/oarepo-model/commit/adf2e7c3a9a1b85dfec375bd009fdfbedd0f3440) updated dependencies for oarepo 15
+- [`0cf29e35`](https://github.com/oarepo/oarepo-model/commit/0cf29e358f665a0e77e0aca677e63d43d14d07b2) Bump version from 7.0.0 to 8.0.0a1
+
+#### `oarepo-oai-pmh-harvester` 10.0.0a1 💥
+[9.6.1 → 10.0.0a1](https://github.com/oarepo/oarepo-oai-pmh-harvester/compare/v9.6.1...v10.0.0a1)
+
+- [`ea2f88e7`](https://github.com/oarepo/oarepo-oai-pmh-harvester/commit/ea2f88e7a6ebd9aeb948e7ccd4bc1f7acf864e33) updated dependencies for oarepo 15
+- [`cb686307`](https://github.com/oarepo/oarepo-oai-pmh-harvester/commit/cb6863071a785b3dcaed59913a4bfd06102603da) Bump version from 9.x to 10.0.0a1
+- [`154530cb`](https://github.com/oarepo/oarepo-oai-pmh-harvester/commit/154530cbe2c42ac66f575b254266c53cefbac197) [skip ci] Bump version to v9.6.1
+
+#### `oarepo-oidc-einfra` 10.0.0a2 💥
+[9.1.0 → 10.0.0a2](https://github.com/oarepo/oarepo-oidc-einfra/compare/v9.1.0...v10.0.0a2)
+
+- [`814d13e7`](https://github.com/oarepo/oarepo-oidc-einfra/commit/814d13e7dec90babca9af8d174628b61a2d0a34c) updated dependencies for oarepo 15
+- [`c4b247e4`](https://github.com/oarepo/oarepo-oidc-einfra/commit/c4b247e4b39830c1df6819f0b5ecf047250a9251) removed erroneously commited local deps
+- [`bbda41be`](https://github.com/oarepo/oarepo-oidc-einfra/commit/bbda41beaa35f05b723751ede90821c9fa57d526) feat: Parsing and validating entitlement suffixes
+- [`76f957de`](https://github.com/oarepo/oarepo-oidc-einfra/commit/76f957dedfc7198e60962c7dc5c2054f7d8470f2) suffix -> issuer
+- [`da7b140a`](https://github.com/oarepo/oarepo-oidc-einfra/commit/da7b140a9ddba815a9f66da12691f9086021e83f) fix: suffix -> issuer
+- [`dcd88f79`](https://github.com/oarepo/oarepo-oidc-einfra/commit/dcd88f79aedee7861ed4a5b1d6ca301ba99b6953) Bump version from 9.0.0 to 10.0.0a1
+
+#### `oarepo-previewer` 2.0.0a1 💥
+[1.0.2 → 2.0.0a1](https://github.com/oarepo/oarepo-previewer/compare/v1.0.2...v2.0.0a1)
+
+- [`412f0f90`](https://github.com/oarepo/oarepo-previewer/commit/412f0f906e631acee6abf7c81f10976b881dbb6c) updated dependencies for oarepo 15
+- [`7d667433`](https://github.com/oarepo/oarepo-previewer/commit/7d667433dc8a48b85c5898c57ab806900d368e96) Bump version from 1.0.0 to 2.0.0a1
+- [`ec9303e1`](https://github.com/oarepo/oarepo-previewer/commit/ec9303e1064011da6e08a9dfc648cffeaf6849e2) [skip ci] Bump version to v1.0.2
+
+#### `oarepo-rdm` 11.0.0a1 💥
+[10.0.0 → 11.0.0a1](https://github.com/oarepo/oarepo-rdm/compare/v10.0.0...v11.0.0a1)
+
+- [`66f3bd2d`](https://github.com/oarepo/oarepo-rdm/commit/66f3bd2d6b37b238c88f175688fd8987d070bc62) updated dependencies for oarepo 15
+- [`e081719e`](https://github.com/oarepo/oarepo-rdm/commit/e081719ee738a8ca6c7ae6ff1f1a973fbad1e259) removed local dependencies
+- [`92d5c15e`](https://github.com/oarepo/oarepo-rdm/commit/92d5c15e6973267daaf678ead21dc439339ae170) removed local dependencies
+- [`c60afcd0`](https://github.com/oarepo/oarepo-rdm/commit/c60afcd001b1cbfce230325efce4673312c24c3b) Bump version from 10.0.0 to 11.0.0a1
+
+#### `oarepo-related-resources` 8.0.0a1 💥
+[7.0.0 → 8.0.0a1](https://github.com/oarepo/oarepo-related-resources/compare/v7.0.0...v8.0.0a1)
+
+- [`371f1868`](https://github.com/oarepo/oarepo-related-resources/commit/371f18688e75a3e30deec3827962e43d80141c68) updated dependencies for oarepo 15 (#24)
+- [`0eac45a3`](https://github.com/oarepo/oarepo-related-resources/commit/0eac45a3a819b82772ee1b01b36627ff463ff705) Bump version from 7.0.0 to 8.0.0a1 (#22)
+
+#### `oarepo-requests` 12.0.0a1 💥
+[11.0.0 → 12.0.0a1](https://github.com/oarepo/oarepo-requests/compare/v11.0.0...v12.0.0a1)
+
+- [`1e33b3e6`](https://github.com/oarepo/oarepo-requests/commit/1e33b3e63d1b5a8e320f81cdf38b79d7e6f1577e) updated dependencies for oarepo 15
+- [`5e90434f`](https://github.com/oarepo/oarepo-requests/commit/5e90434fb4fea1ca3ef12f376b658326cdbe442f) removed local deps
+- [`9713f5f4`](https://github.com/oarepo/oarepo-requests/commit/9713f5f4c1d3c2aad2bc94086fc9147f941687b0) lint temporarily skipped
+- [`23e987c9`](https://github.com/oarepo/oarepo-requests/commit/23e987c94d7a553ad308ed155139f97ce533f12a) Bump version from 11.0.0 to 12.0.0a1
+
+#### `oarepo-runtime` 9.0.0a1 💥
+[8.0.0 → 9.0.0a1](https://github.com/oarepo/oarepo-runtime/compare/v8.0.0...v9.0.0a1)
+
+- [`892ac2c4`](https://github.com/oarepo/oarepo-runtime/commit/892ac2c4cdc92edd84ca94290d7835efaeb1ee3e) dependencies update and test change reflecting upstream
+- [`be3f71a3`](https://github.com/oarepo/oarepo-runtime/commit/be3f71a3e9b720eb94157ecb6957ffdfdc6b905f) Bump version from 8.0.0 to 9.0.0a1
+
+#### `oarepo-theme` 8.0.0a1 💥
+[7.0.0 → 8.0.0a1](https://github.com/oarepo/oarepo-theme/compare/v7.0.0...v8.0.0a1)
+
+- [`ac154217`](https://github.com/oarepo/oarepo-theme/commit/ac154217c1e7d318ed47a5591b9248d2ea024e16) updated dependencies for oarepo-15
+- [`1c75b1ad`](https://github.com/oarepo/oarepo-theme/commit/1c75b1ad42cbcf8e2a0e5284fe72194c898ef9e3) Bump version from 7.0.0 to 8.0.0a1
+
+#### `oarepo-ui` 15.0.0a3 💥
+[14.2.0 → 15.0.0a3](https://github.com/oarepo/oarepo-ui/compare/v14.2.0...v15.0.0a3)
+
+- [`4626ba49`](https://github.com/oarepo/oarepo-ui/commit/4626ba49a678477a972b1dfe8053dd67ebd5838d) updated dependencies for oarepo 15
+- [`f5218a46`](https://github.com/oarepo/oarepo-ui/commit/f5218a46c453ba8e073fa5106cd082472ff222df) [skip ci] Bump version to v15.0.0a2
+- [`96b14349`](https://github.com/oarepo/oarepo-ui/commit/96b1434910f0f84c276fa350e2b875ae48bc14bc) feat(forms): type EDTF dates into the date pickers
+- [`9497ce78`](https://github.com/oarepo/oarepo-ui/commit/9497ce7874d49d37ee8ca9385f44408be4fb6068) fix(forms): review fixes for typed EDTF dates
+- [`11994e73`](https://github.com/oarepo/oarepo-ui/commit/11994e739828ee63f3c5391f091d6b122d726862) feat: add default validation error handler for UI resources
+- [`9dcc3301`](https://github.com/oarepo/oarepo-ui/commit/9dcc3301ad228db62544541c9afea741d008024f) feat: move auto scroll list from ccmm_invenio
+- [`764e94a5`](https://github.com/oarepo/oarepo-ui/commit/764e94a53d8750689ae106c8b9ada3bf5296e134) Bump version from 14.0.0 to 15.0.0a1
+
+#### `oarepo-vocabularies` 12.0.0a1 💥
+[11.0.0 → 12.0.0a1](https://github.com/oarepo/oarepo-vocabularies/compare/v11.0.0...v12.0.0a1)
+
+- [`4a81f5c8`](https://github.com/oarepo/oarepo-vocabularies/commit/4a81f5c87313a883b832354d712b30f4ac4edec9) updated dependencies for oarepo 15
+- [`2a4cdc7f`](https://github.com/oarepo/oarepo-vocabularies/commit/2a4cdc7fc24cada7854a220fe1dd9e3881ebe55d) removed local dependency
+- [`544938be`](https://github.com/oarepo/oarepo-vocabularies/commit/544938befdb6fb01ad03dbcf05487453e06a5c58) linter fixes
+- [`9d685b44`](https://github.com/oarepo/oarepo-vocabularies/commit/9d685b448ee41cbba6e1154c926e99b4f3e5637f) Bump version from 11.0.0 to 12.0.0a1
+
+#### `oarepo-workflows` 10.0.0a1 💥
+[9.0.0 → 10.0.0a1](https://github.com/oarepo/oarepo-workflows/compare/v9.0.0...v10.0.0a1)
+
+- [`44d25b71`](https://github.com/oarepo/oarepo-workflows/commit/44d25b715647f4134429ac9eb9216719d8f33bb8) auto_request_need removed
+- [`6923efa2`](https://github.com/oarepo/oarepo-workflows/commit/6923efa21da0928b2e77330248b4cd55adf119af) format
+- [`99f773cd`](https://github.com/oarepo/oarepo-workflows/commit/99f773cd517892b16f8be31fa7ae3e088dbb89c6) updated dependencies for oarepo 15
+- [`09370cdb`](https://github.com/oarepo/oarepo-workflows/commit/09370cdbdb57aa82c53da82da9a8458a2239aba0) Bump version from 9.0.0 to 10.0.0a1
 
 ---
 
