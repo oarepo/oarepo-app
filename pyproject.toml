@@ -54,12 +54,8 @@ development = [
     "pygelf>=0.4.0,<1.0.0",
     "oarepo-kerberos>=1.0.0a1,<2.0.0",
 ]
-oarepo15 = [
-    "oarepo[rdm,tests]>=15.0.0a1,<16.0.0",
-]
 tests = [
-    "pytest",
-    "pytest-oarepo>=8.0.0a1,<9.0.0",
+    "oarepo[tests]>=15.0.0a1,<16.0.0"
 ]
 ark = [
 ]
