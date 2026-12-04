@@ -31,7 +31,7 @@ antivirus-development = [
     "oarepo-antivirus>=1.0.1,<2.0.0",
 ]
 development = [
-    "oarepo[s3]>=14.2.7,<15.0.0",
+    "oarepo[s3]>=15.0.0a1,<16.0.0",
     "marshmallow-i18n-messages>=0.1.0,<1.0.0",
     "oarepo-config>=3.1.0,<4.0.0",
     "oarepo-communities>=14.0.0,<15.0.0",
@@ -54,8 +54,8 @@ development = [
     "pygelf>=0.4.0,<1.0.0",
     "oarepo-kerberos>=0.2.0,<1.0.0",
 ]
-oarepo14 = [
-    "oarepo[rdm,tests]>=14.0.0,<15.0.0",
+oarepo15 = [
+    "oarepo[rdm,tests]>=15.0.0a1,<16.0.0",
 ]
 tests = [
     "pytest",
