@@ -1,5 +1,4192 @@
 [
   {
+    "version": "9.0.0rc1",
+    "breaking": true,
+    "packages": {
+      "ccmm-invenio": {
+        "version": "3.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "dcfd2f0d6319f1da2dec412668cd58ae8c25bf68",
+            "message": "updated dependencies for oarepo 15 (#112)"
+          },
+          {
+            "commit": "c560877b6085384f00c275f6a8d37e17b714fd04",
+            "message": "fix: save ccmm on oai-pmh updates (#111)"
+          },
+          {
+            "commit": "de75c19bcd84abe72c421ef7110ac15d3109b3b2",
+            "message": "feat: serializer changes for lindat (#107)"
+          },
+          {
+            "commit": "ef90c13f3c60ed0485c82ed409752ddc6b5619b1",
+            "message": "Bump version to 3.0.0a1 in pyproject.toml (#106)"
+          }
+        ],
+        "previous_version": "2.6.3",
+        "github_url": "https://github.com/nrp-cz/ccmm-invenio/compare/v2.6.3...v3.0.0a1"
+      },
+      "invenio-access": {
+        "version": "7.2.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "c170aae3a31a1e8b9f6266d7a3fa92c9eecb3e27",
+            "message": "release: v7.2.0"
+          },
+          {
+            "commit": "692c5022fd6e380bba3d1e34c4d998293819cfaf",
+            "message": "release: v7.1.1"
+          },
+          {
+            "commit": "7104530c4994556f6a91ad82e871a71a8ded39c5",
+            "message": "chore: remove `six` library usage"
+          },
+          {
+            "commit": "9fa210260de233ba03923292906b440247f499ed",
+            "message": "chore: apply `ruff` linter fixes"
+          },
+          {
+            "commit": "1251b1d90ff4d783aa75922ec08742bdceca4b46",
+            "message": "chore: drop compat hack for old versions of werkzeug and flask-login"
+          },
+          {
+            "commit": "39abcfa13272f914d1e18e3527db44b004fdbf9a",
+            "message": "release: v7.1.0"
+          },
+          {
+            "commit": "5ddd5eedcf87650692eaa6f287ab99f561f15971",
+            "message": "perf: evaluate needs/excludes once per Permission.allows()"
+          },
+          {
+            "commit": "5ce9c27f859da7526a9443003b1addd764304c4f",
+            "message": "perf(cache): reuse action expansions within requests"
+          },
+          {
+            "commit": "29819545e9c81f6044274eb509fd5f0ccfa17f6c",
+            "message": "tests: remove obsolete performance test"
+          },
+          {
+            "commit": "ba8ade730aac75b5a8bff587c47fde21de514cfa",
+            "message": "release: v7.0.2"
+          },
+          {
+            "commit": "2004e10a994a04f744318ce77361073ff7fc736f",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "2e842110e5c9a0405fe75db6ca84196f743edb98",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "496455fe01f3dbc257a4cb156405406971fcfa10",
+            "message": "release: v7.0.1"
+          },
+          {
+            "commit": "7c7512b61bea16fffbf49031ad866cb5f3198e55",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "23bdc94abd1d634085db60c4d2a925309aaaabb6",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "ba37884c64b51ead57a6f9f3d5ed80cec89f8120",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "8010f59c30c43eb1197b5eb075f0234edb2c9763",
+            "message": "release: v7.0.0"
+          }
+        ],
+        "previous_version": "6.1.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-access/compare/v6.1.1...v7.2.0"
+      },
+      "invenio-accounts": {
+        "version": "10.0.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "2f124bfb5f58e202a50182370f00a156277e7016",
+            "message": "release: v10.0.0"
+          },
+          {
+            "commit": "360b4d07a464642abd315d63a697335455035616",
+            "message": "fix: NPE when flask limiter is disabled"
+          },
+          {
+            "commit": "794e2d0d9cf4caa912ccdfeea1e9efc8ae0a0ead",
+            "message": "chore: replace pytz.all_timezones usage by zoneinfo.available_timezones"
+          },
+          {
+            "commit": "1b3f3bef95591aae8d3b4aa4fd08afd6cd84b77b",
+            "message": "feat(registration): replace reCAPTCHA with ALTCHA"
+          },
+          {
+            "commit": "ef2b1cf74bfba274072de8899b05f3e91f582559",
+            "message": "fix(profiles): sanitize full name"
+          },
+          {
+            "commit": "9a787383063e31b3bfd5c063132634b123fb746f",
+            "message": "release: v9.2.0"
+          },
+          {
+            "commit": "1da3dea787ed38eb466a997f70692b8bd32b1351",
+            "message": "fix(session): only set session permanent if it wasn't permanent before"
+          },
+          {
+            "commit": "39e652564c833025861a712c450640785ee0492b",
+            "message": "test(session): add set-cookie test"
+          },
+          {
+            "commit": "4bb7b3d2b2ba281eae915f9e8e622ba35a8dc590",
+            "message": "release: v9.1.0"
+          },
+          {
+            "commit": "bc31af498fe37ba7023b9cc676c0323332a17e1f",
+            "message": "fix(i18n): include *.mo files in distribution"
+          },
+          {
+            "commit": "254d2952d782bfbbd8d717bb0cc3bab0c7a500e7",
+            "message": "cli: don't allow role changes on externally managed"
+          },
+          {
+            "commit": "36b4f55a166c2dc79dad2aaa42b7f91968f7b032",
+            "message": "feat: support unmanaged roles with distinct id and name"
+          },
+          {
+            "commit": "cf89313d24c5f71d7b6d8f48e487c6660af353b7",
+            "message": "feat: enforce Role id and name are equal"
+          },
+          {
+            "commit": "a4fde4b1c49ef585451934881d464c910e3364f9",
+            "message": "release: v9.0.1"
+          },
+          {
+            "commit": "bc912f9481b3395fc7c2a3ca46a088e58c9799dd",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "d7af36b48baa792be981a8551d30a051f3362180",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "ae05ec1352df244dad228a181a5278592174759b",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "abb5e8a49aab68372423de8066b99331178e907a",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "b44646dd939ccdc872d9322cda993a1ea801a700",
+            "message": "release: v9.0.0"
+          }
+        ],
+        "previous_version": "8.3.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-accounts/compare/v8.3.2...v10.0.0"
+      },
+      "invenio-administration": {
+        "version": "8.1.0+oarepo.1.ul54jkzk5m46usbe",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "fd55ce501366528984229e3c03bf3f729389d875",
+            "message": "release: v8.1.0"
+          },
+          {
+            "commit": "49996d4d83dd627061044e1eff8f8ead939d306e",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "3017024d6f112224a29bdbbeacd9f1e2e8be089f",
+            "message": "docs: remove docs and switch to md formatting"
+          },
+          {
+            "commit": "3ce8c667d33b8fc7b4fc7e66f6f82173e12bd8a9",
+            "message": "release: v8.0.1"
+          },
+          {
+            "commit": "97dddf38f08d096dea6434ae8d4132753a27b46b",
+            "message": "fix: react 18 render issue on admin details view"
+          },
+          {
+            "commit": "3ef1174ca70ce5c0fc476e74f3a6e28e2c6ebd1e",
+            "message": "feat: upgrade to react 18"
+          },
+          {
+            "commit": "4823bc44cd3145bea07c7d2167fc32ebdb9a3291",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "2014077545696c4bf288d5bc25628a7055cad1e8",
+            "message": "release: v8.0.0"
+          },
+          {
+            "commit": "ba379d85f54649e2d592496c85b57a019cc47e02",
+            "message": "feat: introduce passing API endpoint by name instead of raw coding URL"
+          },
+          {
+            "commit": "fd653af4b6fd43ef6cd19695f0e3671dc510f110",
+            "message": "release: v7.3.0"
+          },
+          {
+            "commit": "536ba5f63c695f0373ca4b8775974b83e8dc6f7e",
+            "message": "release: v7.2.0"
+          },
+          {
+            "commit": "1ff46eb4d81688079001c87979eccc077cfccadf",
+            "message": "feat: allow overriding the admin search bundle"
+          },
+          {
+            "commit": "09f13160ab25d15ee74a49fb6cbf75879ba1a6f3",
+            "message": "fix: use instantiated schema from service wrapper"
+          },
+          {
+            "commit": "32fefc3dd6112c10af41cc92d1562b87756894ba",
+            "message": "release: v7.1.1"
+          },
+          {
+            "commit": "3ba343bf427d6d4aed8e57cd8a141a86afe86edd",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "abfff66ff71a212d80acdfff11a84eb05de5d27c",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "f2959ea3123bad683940e50c01f2e416a24e2821",
+            "message": "release: v7.1.0"
+          },
+          {
+            "commit": "5a041a561ee80564c6939492a2eb1cf78230bec8",
+            "message": "fix: preserve dynamic field values on edit"
+          },
+          {
+            "commit": "4862d47ffbb18926866b5974ff280d3c281e00db",
+            "message": "admin: render HTTP errors inside administration layout"
+          },
+          {
+            "commit": "a9d96bdeb903893def3e9e9a71b249f05f7596c9",
+            "message": "feat(admin): link detail fields"
+          },
+          {
+            "commit": "258c853a22285c51da2710b2799e1458cce587c0",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "ce4f1d9036877869a1f122f2dad82e1ace5dc66c",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "cad03f1f415db43b17423449d0959a89c87f633b",
+            "message": "release: v7.0.0"
+          }
+        ],
+        "previous_version": "6.1.1+oarepo.2.zpvs2xk2qjftphc5",
+        "github_url": "https://github.com/inveniosoftware/invenio-administration/compare/v6.1.1...v8.1.0"
+      },
+      "invenio-app": {
+        "version": "3.2.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "3.2.1"
+      },
+      "invenio-app-rdm": {
+        "version": "15.0.0b10.dev0+oarepo.1.664d5wwmzjib3qzg",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "13646896a2fb646dde40d39bbe50e6604b3c771e",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "44d9241e3ca89df3e90ebba5d9339bae1509cef7",
+            "message": "release: v15.0.0b10.dev0"
+          },
+          {
+            "commit": "6202992ba19a6f5fad1608fd8208e137192bfa89",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "6821407caf0cf840ce6e43c85cf6c79a5746f602",
+            "message": "release: v15.0.0b9.dev0"
+          },
+          {
+            "commit": "a374e3fa97ae6d3594dc1a47deed3d70ea1467ba",
+            "message": "release: v15.0.0b8.dev0"
+          },
+          {
+            "commit": "7902d6d663fe351e9ab4404f64c4c13021d3b744",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "cd925830debf8c3f2e75d326aeadf642dc195470",
+            "message": "fix: make license section clickable"
+          },
+          {
+            "commit": "5f6db7f8baa9fb5f2dd57485715584c91268ddab",
+            "message": "feat: keep the popup in custom licenses"
+          },
+          {
+            "commit": "865cdb3cd72d5111a93f29e8a47c112959183743",
+            "message": "feat: remove redundant hugerte assets copying"
+          },
+          {
+            "commit": "0a78491d5cbea7dc8565a10bfe49f90b8c328615",
+            "message": "chore: replace pytz.utc usage by datetime.timezone.utc"
+          },
+          {
+            "commit": "ee95bc896803f8f6e8af521873dacf4a42062d22",
+            "message": "chore(robots): disallow file downloads in various shapes"
+          },
+          {
+            "commit": "e9bb3371ebaf1bcd4277420007cf09ca016f50bf",
+            "message": "chore(robots): explicitly set plaintext mimetype for the response"
+          },
+          {
+            "commit": "60c4101d27838d58767d3c6f056045baf62bdc04",
+            "message": "fix(banners): prevent banners from being queried/rendered on error pages"
+          },
+          {
+            "commit": "e22e92cc22a58331b9c4d780bc74df62591ead58",
+            "message": "feat(records-ui): eagerly provide the default record citation text"
+          },
+          {
+            "commit": "a5eaef81c5201fecdfe90d98b57a8fb8100e73ca",
+            "message": "fix: semantic ui regressions"
+          },
+          {
+            "commit": "45b3afc3d432cad99406259f794f7a392d85557e",
+            "message": "feat: upgrade react to version 18"
+          },
+          {
+            "commit": "5e3ab1cd5f933fc62f1cb5f309fa954562371ba4",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "9fdc5d9f806abf9d7bc24975b84b04663de6e223",
+            "message": "release: v15.0.0b7.dev0"
+          },
+          {
+            "commit": "8690765aca57ef8516176bcb3366d29b80d4e9f5",
+            "message": "fix(ui): align community records search controls on mobile"
+          },
+          {
+            "commit": "72f19febf82159cab6e664539efd02f24a6696b4",
+            "message": "fix(records): truncate meta description and link-preview title"
+          },
+          {
+            "commit": "dd166563bc571f14857c105ee4348140d2f4fa79",
+            "message": "feat(deposit): optionally collapse empty sections"
+          },
+          {
+            "commit": "3ed34fbee7ae9b27930b32e89483a99025058440",
+            "message": "docs: remove docs directory and switch to md formatting"
+          },
+          {
+            "commit": "7af0d5d2e11afa2e5c41be6768c7ece36b957ba0",
+            "message": "fix(search): increase .meta class line-height to 1.43em"
+          },
+          {
+            "commit": "90c7be9912a6cf5c31d11ba5ac8cc73aeb5e7454",
+            "message": "fix: set meta line-height relative to them default line-height"
+          },
+          {
+            "commit": "e5e74c180899ac99bf88c81d723cc62c911e56f3",
+            "message": "feat+fix: add admin moderation requests API to correctly aggregate/filter"
+          },
+          {
+            "commit": "9244d5567697bbff6449e38bc401d726a20837cd",
+            "message": "chore(tests): address deprecation es_clear -> search_clear"
+          },
+          {
+            "commit": "2a6a872fbfba1c5196eb8fd28587083e4520b08d",
+            "message": "fix(ui): reset login button loading state on bfcache restore"
+          },
+          {
+            "commit": "49cfac060a7547e1052109eb404bac6fd2274eb7",
+            "message": "fix(deposit): pass the record_quota max_file_size to the UI"
+          },
+          {
+            "commit": "4afd99c6ea6fc2be25950f63de2eedf59462dcb3",
+            "message": "fix(previewer): handle zip preview errors"
+          },
+          {
+            "commit": "0fe9710c05a5cefb370ca5e86642640cf70c6675",
+            "message": "chore(deps): bump rdm-records to 36"
+          },
+          {
+            "commit": "08f823494763847cd9bffda90bc022dde41f6c6a",
+            "message": "release: v15.0.0b6.dev0"
+          },
+          {
+            "commit": "1fc26925d80ec0ea1a05fde68782c75caaf34dc1",
+            "message": "fix: provide missing config to load deletion request in admin"
+          },
+          {
+            "commit": "82fe15ed3760f7d8e93fcc900797a3a9d1a9419e",
+            "message": "fix: remove unsafe safe filter from record macros"
+          },
+          {
+            "commit": "14cc6882edd56f33bc138af5157ce1e8228df9b6",
+            "message": "fix(tombstone): make URLs in removal notes clickable"
+          },
+          {
+            "commit": "66dd5ed74bdccce35b91c815546273c7cb5619e2",
+            "message": "release: v15.0.0b5.dev0"
+          },
+          {
+            "commit": "1b09eade7ce5a4fa58738cfe11eca66c11e6b036",
+            "message": "fix(ui): fix spacing on custom field labels"
+          },
+          {
+            "commit": "da819bf5c9963fe432659021868e3898963e9ffc",
+            "message": "fix(ui): align accordion content padding"
+          },
+          {
+            "commit": "2f06181870a0a4e90fc1c20112c34b867caa330b",
+            "message": "feat(versions): add resource_type to deserializer"
+          },
+          {
+            "commit": "e200ac002da06f1da25be2552cb4f2ca38ff6e88",
+            "message": "feat(versions): add access_status to deserializer"
+          },
+          {
+            "commit": "f0de7cdb82e372442f07eb900dcb6b096792f292",
+            "message": "fix: load only the specialised search bundle"
+          },
+          {
+            "commit": "408aaed21bf5c003f435f069b22b10edd047a946",
+            "message": "packaging: add saml as an extra"
+          },
+          {
+            "commit": "a4001d9b38e7b805cec5c0d1ead2f2e932f57325",
+            "message": "fix(versions): text for disabled version depends on flag"
+          },
+          {
+            "commit": "dc38b1e1c509a1078018a3e590770dffa34e7539",
+            "message": "fix: add spacing to default creatibutors icon (as is done for scheme icons)"
+          },
+          {
+            "commit": "9817f16fb2f45f1f334e42ac95aa8181eae08237",
+            "message": "cleanup: Remove deprecated COMMUNITIES_GROUPS_ENABLED"
+          },
+          {
+            "commit": "f16a8682937a406d76de46c7aab23e01341b212e",
+            "message": "release: v15.0.0b4.dev0"
+          },
+          {
+            "commit": "4c32295d03cca652a6b5ab5f96dd02e28e85ed17",
+            "message": "fix(tests): LegacyAPIWarning"
+          },
+          {
+            "commit": "d9d117893a6ce7fd1fa6a5654ce623b584992150",
+            "message": "fix(tests): DeprecationWarning"
+          },
+          {
+            "commit": "d36e2d3161ce02d0205ca4859e5445777c998d4d",
+            "message": "fix(tests): DeprecationWarning"
+          },
+          {
+            "commit": "1023e30269e2bc20c8b90b8d54ee6d8dea1ed286",
+            "message": "feat(search): add overridable title"
+          },
+          {
+            "commit": "b9fe1b5d4635ccda8049cd51237b1fbab80d74ab",
+            "message": "fix(ui): show link validation error msgs"
+          },
+          {
+            "commit": "cd569aa7a077cd8d4ae7283c6a74b3ad4b74201b",
+            "message": "config: remove unused APP_RDM_RECORDS_EXPORT_URL config"
+          },
+          {
+            "commit": "98b22eb29020a5a349e1972b036470b15947a789",
+            "message": "fix: optionally chain user in RecordManagement.recordOwnerID to account for system records"
+          },
+          {
+            "commit": "ad950730bdc937aada767db5916299525ae4958f",
+            "message": "\ud83d\udce6 release: v15.0.0b3.dev1"
+          },
+          {
+            "commit": "cf5d08dc7e39848ca6814471f1a0b586c2ae4b1f",
+            "message": "chore(deps-dev): bump brace-expansion"
+          },
+          {
+            "commit": "337be0504d35f3e994ede5c444e40dd816b21fec",
+            "message": "feat(upgrade): migrate role ids to names patch"
+          },
+          {
+            "commit": "12806ed0c70f8e91463408c584c702ba7a8efe3a",
+            "message": "fix: migrate role ids to names across relevant tables w/ new constraints"
+          },
+          {
+            "commit": "53d76b0afb2f2cfe93fa124a495ce6bdf9381f3b",
+            "message": "fix(config): update deprecated CACHE_TYPE value (#3558)"
+          },
+          {
+            "commit": "773633e8a588b1556bd16c8c7e84f320535fdcf1",
+            "message": "\ud83d\udce6 release: v15.0.0b3.dev0"
+          },
+          {
+            "commit": "3098bf66fb8a153274265220e857a58a09b94162",
+            "message": "chore(deps): bump invenio-rdm-records to v35.x"
+          },
+          {
+            "commit": "3c214b84ced5065d5d5a226af4eac29386ebf190",
+            "message": "feat(checks): add subcommunity checks tab"
+          },
+          {
+            "commit": "547f814f8696f683999ceb1df38420478e9b1d8a",
+            "message": "views: added comunity slug in request render template"
+          },
+          {
+            "commit": "e95f276c8365ffca4b0b895e6da4a61d9475e270",
+            "message": "feat(ui): add anchor for active tab across page reloads"
+          },
+          {
+            "commit": "9c335a996687ce0bc2c55164f89ff2f75353e64f",
+            "message": "feat(requests): added endpoint to trigger rerunning a check"
+          },
+          {
+            "commit": "557fc6605dd249b0ca31393e76dd92b0df97b2f1",
+            "message": "fix(requests): pass community_id to get_runs"
+          },
+          {
+            "commit": "311b0e4b7b246789e5751c2aebcf780ca6091473",
+            "message": "fix(request_ui): properly fetch subcommunity checks"
+          },
+          {
+            "commit": "ab9a09542068cbed0e90f8c7466956fe07e61eec",
+            "message": "release: v15.0.0b2.dev1"
+          },
+          {
+            "commit": "4616fdc97a4a869b1c2f5b34f8ca505d1086e5d0",
+            "message": "feat(search): add overridable ids for result item labels"
+          },
+          {
+            "commit": "35ad3b9e73f4c624b3d1d29f1c000641bc478831",
+            "message": "previewer: enable ZIP preview for draft records"
+          },
+          {
+            "commit": "700995a9ad2f5a7a02694d2f86d028eedc758bcd",
+            "message": "fix(theme): keep details-list custom field links inline"
+          },
+          {
+            "commit": "fb417c36883b99f919dc755080b9bf4a3a2daf49",
+            "message": "fix(administration): role ui depends on groups"
+          },
+          {
+            "commit": "ddaca69dc34d7841d7eb762bc8257b8a7d013fff",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "0af3e2d38c18734c1b147fcb5f507cd81f46be1c",
+            "message": "chore(v14/migration): restructure script"
+          },
+          {
+            "commit": "400d72900b70bcd6605bde7d5d7c397e274fe11c",
+            "message": "config: fix citation styles for Vancouver and Chicago with csl 1.0.2"
+          },
+          {
+            "commit": "9bec43d5f5dbb3dac03f051a036f307cacafbe8d",
+            "message": "fix(creatibutors): add selector for modal close button"
+          },
+          {
+            "commit": "6c81ba583c9103fb33ff43d85894c25ce429ca4b",
+            "message": "feat(Creatibutors): landing-page show-all modal with searching"
+          },
+          {
+            "commit": "df6e455516af1d0f912734fff5b9526deb81ffc7",
+            "message": "fix(creatibuors.html): normalize search and clean-up CSS classes"
+          },
+          {
+            "commit": "8a772bef322ecac1778c88e3b553c6749c03290e",
+            "message": "release: v15.0.0b2.dev0"
+          },
+          {
+            "commit": "da6e1a74ba69eef5b6a1dfa86df50582432959af",
+            "message": "fix: migration step for removal of user_id column from the transaction table"
+          },
+          {
+            "commit": "7c6a63118a7046234283cfa4bcfdcfde92c16b5d",
+            "message": "fix: adding server default for system_created"
+          },
+          {
+            "commit": "59c4978eeb6948c19d9e5487da00e8120f4207fd",
+            "message": "fix: unify command with documentation"
+          },
+          {
+            "commit": "c3b3406a8a16cb58f0f21e0e4544c0e05c1f098a",
+            "message": "Create SECURITY.md"
+          },
+          {
+            "commit": "74cb8f03130e8579338df176820f34c8410b7a6e",
+            "message": "Apply suggestion from @yarikoptic"
+          },
+          {
+            "commit": "362aa603df510ea17ee85dd5d6547c80b3d5b53f",
+            "message": "files: improve external file size display"
+          },
+          {
+            "commit": "7839ba47b51e9a9a8d08c051cfcba1f18117f23a",
+            "message": "release: v15.0.0b1.dev0"
+          },
+          {
+            "commit": "730cdb26c650334bd160050bc8465a0861d73841",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "3cc245d1381820311c9a55af5f9478433af7af45",
+            "message": "fix(admin): update edit roles UI (#3502)"
+          },
+          {
+            "commit": "f631eb6959502add5411a3e611042d1fd47fe6a7",
+            "message": "chore(migration): replace print with secho"
+          },
+          {
+            "commit": "4e2fc9bd11e3438ddf7007d58627cc36eb6bcd63",
+            "message": "chore(migration): add request parent for commenting"
+          },
+          {
+            "commit": "0829dc24f443ab9b6d975e3521686e0ea6825894",
+            "message": "fix(admin): show clear error in View Changes modal on 403"
+          },
+          {
+            "commit": "f18b106a957fe03c5f23832fee3af4ea0cd0e2bb",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "3acff21a9e57db112e9172322661622c6dcceea5",
+            "message": "chore(git-blame): ignore the SPDX license header commit"
+          },
+          {
+            "commit": "339e3d4bffc2adf8891e11758c9227c243baad0d",
+            "message": "chore(licenses): update license headers to use SPDX"
+          },
+          {
+            "commit": "1c51a918fa4a29d3fe724222e9e2eaab89fe88dd",
+            "message": "refactor(views): Move get_record_requests to RecordCommunitiesService"
+          },
+          {
+            "commit": "4b1507bba871682e70689498790bd1f21e3b48cf",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "6e3a62bfbdb6abe6a344e6414fa19dd6bf8b175f",
+            "message": "release: v15.0.0b0.dev0"
+          }
+        ],
+        "previous_version": "14.0.6+oarepo.1.qv7ageu44liis5cr",
+        "github_url": "https://github.com/inveniosoftware/invenio-app-rdm/compare/v14.0.6...v15.0.0b10.dev0"
+      },
+      "invenio-assets": {
+        "version": "4.2.9",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.2.9"
+      },
+      "invenio-audit-logs": {
+        "version": "5.2.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "5b1b96edcb61a13aa13565c39f066471098c6a1b",
+            "message": "release: v5.2.0"
+          },
+          {
+            "commit": "fec6cca12c1dcf5f75a60507921979f8d83f63d0",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "3e5bf5714f8b922e032e89285cdb10c1606e7b33",
+            "message": "feat(search): filter audit logs by user_id"
+          },
+          {
+            "commit": "eea39368d913d1176ffd45ecdbd6ae62f8564f2e",
+            "message": "release: v5.1.0"
+          },
+          {
+            "commit": "2f360da1d61685fc4ad2fbfb0308608a9d670c25",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "41c1a161815fb777f773e19aa5cf3ccda58c743a",
+            "message": "release: v5.0.0"
+          },
+          {
+            "commit": "9273442471380624e06c8eca96d0008e07e980fb",
+            "message": "\ud83d\udce6 release: v4.1.0"
+          },
+          {
+            "commit": "0173121248660f2ce924837ce2777df163c41da1",
+            "message": "feat: Configuration of service components (#22)"
+          },
+          {
+            "commit": "0bf1fc026c887223e34d865e1db593a0ad6fe06c",
+            "message": "release: v4.0.1"
+          },
+          {
+            "commit": "8ba7ed6c2f2f8da41dce9764ecde5e7c86d2b7c6",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "a5317a9d7e53d058a34e6b6908907f17a360b76f",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "d4a06057df76423546e8adb28cddc8becbb3584e",
+            "message": "release: v4.0.0"
+          }
+        ],
+        "previous_version": "3.0.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-audit-logs/compare/v3.0.2...v5.2.0"
+      },
+      "invenio-banners": {
+        "version": "9.0.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "bf346cc9ad395cb2e1ace04fedb26931facb1334",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "26cfcb15c97343e10a20f8c361795b947e86bed4",
+            "message": "release: v9.0.0"
+          },
+          {
+            "commit": "0fd2d124487d71f942823f7c78323649485c63b8",
+            "message": "release: v8.0.2"
+          },
+          {
+            "commit": "c397b41dac9e058711cb36424c806bb6c906b7b4",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "9c21b7992304f01243c1ec1ec4376f85a78c04c7",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "238ffec2de95fa7b1826a3b22e23fff365db29fc",
+            "message": "release: v8.0.1"
+          },
+          {
+            "commit": "287ba1f39899eae726e51351d91a9328d6abf3aa",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "ca2816e5456496d643dbdeffcd522f910e97dfd3",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "32174ee443af3cf82a10ab17387c30bdc0cd717a",
+            "message": "release: v8.0.0"
+          }
+        ],
+        "previous_version": "7.1.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-banners/compare/v7.1.1...v9.0.0"
+      },
+      "invenio-base": {
+        "version": "2.4.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.4.1"
+      },
+      "invenio-cache": {
+        "version": "3.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "3.0.2"
+      },
+      "invenio-celery": {
+        "version": "2.2.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.2.1"
+      },
+      "invenio-checks": {
+        "version": "13.0.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "783f564028b3d66f61f368769beb42b26aed7e4f",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "65e7bb765116c9e982fabfd05cd4fa46a0b8d952",
+            "message": "release: v13.0.0"
+          },
+          {
+            "commit": "09ca8c566b7cba223fef56fcadc9cf23d955515a",
+            "message": "\ud83d\udce6 release: v12.0.1"
+          },
+          {
+            "commit": "3a9dae2ace6b166392ee02d73e070328c2f0fe9b",
+            "message": "fix(components): use past check runs to rerun"
+          },
+          {
+            "commit": "c924aa3e57f668c76f37f1ab99c45592d68bbb62",
+            "message": "\ud83d\udce6 release: v12.0.0"
+          },
+          {
+            "commit": "9ad24f903e669523e88c8ce8fb74e6563bb59a99",
+            "message": "feat(checks): add support for subcommunity checks"
+          },
+          {
+            "commit": "e9bd78ae9e25d210cae162bad8b627b09e4afe1f",
+            "message": "feat(checks): add member check component"
+          },
+          {
+            "commit": "0deb91f2578b66bdc814893862c581324d78b309",
+            "message": "refactor(checks): add sync and target_type"
+          },
+          {
+            "commit": "b843e09495c92a0b08c8d8042c8e65c78e0d5429",
+            "message": "refactor(checks): pass kwargs to run checks"
+          },
+          {
+            "commit": "e79c7c8038427fe047b5d295554943893db5d65b",
+            "message": "refactor(ui): display one icon per check type"
+          },
+          {
+            "commit": "bbe8d225df2c0ddd29fbb73eb00916afa9cf7b1e",
+            "message": "feat(checks): refactored and integrated async checks workflow"
+          },
+          {
+            "commit": "a762b42079139745f8128c1ab2d6e969071c651f",
+            "message": "refactor(checks): refactor async checks"
+          },
+          {
+            "commit": "862e49d22ed5bc41aadd12db97e3dd7bfe44c387",
+            "message": "feat(checks): allowing reruning of checks based on flag"
+          },
+          {
+            "commit": "8e7bf767eb66184681b6e1ae1b798cfd91415d51",
+            "message": "fix(requests): pass community_id to get_runs"
+          },
+          {
+            "commit": "aab714777cea7fb6b39550e9ea0b5c4304d44f98",
+            "message": "fix(checks): improve async check execution reliability"
+          },
+          {
+            "commit": "61d7e6d7db423a0a06dc72c425ac79de2208b6b6",
+            "message": "fix(ui): handle async error status on checks ui"
+          },
+          {
+            "commit": "97e4bec41abedb6fb4ccaac6caa84b7295c865e6",
+            "message": "fix(checks): refactored can rerun permission check to class"
+          },
+          {
+            "commit": "632debc46c2f39e1453565a22a8845c9cfa40e49",
+            "message": "fix(entrypoint): register invenio checks task"
+          },
+          {
+            "commit": "4c190ab8d818da17c0d2d70348a50b7702b1ca98",
+            "message": "fix(models): make `is_draft` NOT NULL and remove default for `target_type`"
+          },
+          {
+            "commit": "99f54df60411e6fe047f569ee5ea77ff91032a2f",
+            "message": "refactor(checks): move skip-rerun logic into checks"
+          },
+          {
+            "commit": "72a95acadb3f36fff339f0b520f63caa4cf299a0",
+            "message": "fix(checks): implement CheckTargets registry"
+          },
+          {
+            "commit": "f4be96164ad4408e8292f3344b4376c028a2aa25",
+            "message": "chore: add missing docstring"
+          },
+          {
+            "commit": "731e346af70f45bdcb0890e7a7d1458f5f445913",
+            "message": "fix(checks): handle concurrent check runs across publish and edit"
+          },
+          {
+            "commit": "ab963f00db2e1f70de75cc8c708cdd04065fc03f",
+            "message": "feat(rules): allow skipping rules"
+          },
+          {
+            "commit": "5c54c2e71c67c2306a19a46d484de55319cad6aa",
+            "message": "feat(checks): add hide_parent_checks to Check"
+          },
+          {
+            "commit": "8bf86b96c903d99a0f0accf467c99f3c56ba8ea1",
+            "message": "refactor(checks): extract severity icon logic"
+          },
+          {
+            "commit": "8a674708dee7250fdd4839bb8a95162066aab105",
+            "message": "refactor(checks): filter visible checks in template"
+          },
+          {
+            "commit": "a2bbc0eea7614445d8a120547e588b020e1eb5ac",
+            "message": "release: v11.0.2"
+          },
+          {
+            "commit": "5682363749eef727ea630a9aa00bcb0e1d54cc68",
+            "message": "ci: enable CI for feature branches"
+          },
+          {
+            "commit": "2d03cb3574ed65ac85e23a6ec8da6d45bb3cee84",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "509eeac5f8192c6d167e540b9227f1d19aad239a",
+            "message": "release: v11.0.1"
+          },
+          {
+            "commit": "eb5b1490c642b1e97b33b9f7dcbc99b997d7475b",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "faa2d04dfb8d039d24c063872ab98af45e28e0cc",
+            "message": "I18n add translation support for invenio-checks (#49)"
+          },
+          {
+            "commit": "77576ad27701fb5b6eacf1d9f2dc6bdbdba8cd7d",
+            "message": "chore(git-blame): ignore the SPDX license header commit"
+          },
+          {
+            "commit": "2021242ef21d87f83b8c5c82f605f0fb77a77559",
+            "message": "chore(licenses): fix some SPDX license headers"
+          },
+          {
+            "commit": "4d349520afb18981a175f3cc7b95b555696742a2",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "6b78f185fef5e1319916cda7517aedce57c28105",
+            "message": "release: v11.0.0"
+          }
+        ],
+        "previous_version": "10.2.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-checks/compare/v10.2.1...v13.0.0"
+      },
+      "invenio-collections": {
+        "version": "11.0.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "ec2126375d507352d14aec250fd695974cec2f8d",
+            "message": "feat: upgrade to react 18"
+          },
+          {
+            "commit": "1919542d8f62e7b4fa88003ec613b8b279c3f044",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "b24f4e11f2780a5847d24db7f36325a39bd2f9c8",
+            "message": "release: v11.0.0"
+          },
+          {
+            "commit": "0a5394a8d60c7dddaa65dcc8b88f900a98855d16",
+            "message": "fix: LegacyAPIWarning"
+          },
+          {
+            "commit": "7da8c4835f188786ea2a2f1046fb71b182d52f94",
+            "message": "release: v10.0.3"
+          },
+          {
+            "commit": "b9d4014cef0e65539d467fa747d053afce6766d4",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "8700c9175f74989fdfc925e324c96ef90be7bdbc",
+            "message": "release: v10.0.2"
+          },
+          {
+            "commit": "6012c2801fe105e08288e03790e27c8a5f681565",
+            "message": "fix(babel): initialize a first translations message catalog"
+          },
+          {
+            "commit": "69a5cf8eab6443054f4510167f032bbd30b4173f",
+            "message": "release: v10.0.1"
+          },
+          {
+            "commit": "86777037eba173e2195b650722ab5f5c480942cf",
+            "message": "fix(ci): update publish for backend i18n (#137)"
+          },
+          {
+            "commit": "90e5337a0b3c7e62c4acb6b4e21137a5e37691a7",
+            "message": "fix(i18n): update Transifex config"
+          },
+          {
+            "commit": "28237af682a0cfdff29e3850dd07148b713ccec6",
+            "message": "i18n: fix outdated transifex config for UI"
+          },
+          {
+            "commit": "d3cfd9e53c0308f89b4fef2ede4685351c2b7b7f",
+            "message": "i18n: update string format to use %()s instead"
+          },
+          {
+            "commit": "230acd09b2df1593d3da3c7d47aa239559ffece2",
+            "message": "fix(i18n): support pyproject extraction"
+          },
+          {
+            "commit": "06372c78950365a0ae049534b4058fc4d78a8d0a",
+            "message": "chore(git-blame): ignore the SPDX license header commit"
+          },
+          {
+            "commit": "4b5dd76e7b6acd3f6f05dadaca3c20a49de3c6f0",
+            "message": "chore(licenses): fix some SPDX license headers"
+          },
+          {
+            "commit": "a4ca62ee73ad267193853b8ed0424f39a6f09354",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "4b0bebaa935f3067ffda9da2d3d327fd25a038ea",
+            "message": "release: v10.0.0"
+          }
+        ],
+        "previous_version": "9.1.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-collections/compare/v9.1.1...v11.0.0"
+      },
+      "invenio-communities": {
+        "version": "30.0.2+oarepo.1.m2y2ze2t3bihytbz",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "f7ca20aa99ba2381a6e0d4c4d6dccbd5bf0e8f18",
+            "message": "release: v30.0.2"
+          },
+          {
+            "commit": "1f85485fa003cb86dbff204060033dd3ebf88363",
+            "message": "fix: semantic ui regressions"
+          },
+          {
+            "commit": "b54ee6b01e3679fed62b616d30d1715cb67e6084",
+            "message": "release: v30.0.1"
+          },
+          {
+            "commit": "e69794897b0b81155dad0b7018e7e23d33af48e5",
+            "message": "fix: react 18 render issue on admin details view"
+          },
+          {
+            "commit": "be4534292387d23b97b601b14d108700eac6073e",
+            "message": "fix: delete community modal focus issue"
+          },
+          {
+            "commit": "91c66a50960d31b8797a8d82e28c971b30bc3833",
+            "message": "feat: upgrade to react 18"
+          },
+          {
+            "commit": "1571d0ee4fa7c829d353591ed95b219d9abac398",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "b7006be42ede02d139fbc1b9b439fff7a9a7c855",
+            "message": "release: v30.0.0"
+          },
+          {
+            "commit": "97b66ca954a609690242fe0ca2cba84ca86aa2e8",
+            "message": "fix(translations): add no results message to select fields explicitly"
+          },
+          {
+            "commit": "95369f40b806d5a8fe7b9a1412abeae32ad6df80",
+            "message": "members: make membership-request role configurable"
+          },
+          {
+            "commit": "c8d62318f8e0406c1b1fcc9a603d7ea6364e21ea",
+            "message": "release: v29.3.0"
+          },
+          {
+            "commit": "9d6df19343dea4def968ac3f24fe4df02c71a952",
+            "message": "service: add members_html link and use it in invitations groups modal"
+          },
+          {
+            "commit": "0b2154b43970c29afcb96393e26e60eb868fc329",
+            "message": "dependencies: remove react-router-dom"
+          },
+          {
+            "commit": "2a46d32b454e77d0d2552ff26f59b8e76eebd2d6",
+            "message": "fix: fix is_current_user potentially frozen [+]"
+          },
+          {
+            "commit": "d4b5487c6f16f6946a99a33af841bd755a92b734",
+            "message": "fix: prevent 500 on degenerate community parent field input"
+          },
+          {
+            "commit": "8224da8076a28b873a511f05cbe5ca8a43592be6",
+            "message": "release: v29.2.0"
+          },
+          {
+            "commit": "24b3a36af118d462e4fb44c32529e2ffdab83447",
+            "message": "refactor(schema): align community schemas with custom-fields"
+          },
+          {
+            "commit": "8bfdf5715216cd9de6934e79407e221daf17eb03",
+            "message": "perf(cache): flush identities with batched scan and unlink"
+          },
+          {
+            "commit": "a414a7ffe3a2f3a0cb2e57e5ff617b5e0ba496a7",
+            "message": "fix: handle missing logo files"
+          },
+          {
+            "commit": "aeb44be0415c6661d50924f00073e2895945e18e",
+            "message": "fix: make comunity header title link use self_html"
+          },
+          {
+            "commit": "1f39b64ba70156443a5cd87599a08ccfc153b44b",
+            "message": "release: v29.1.1"
+          },
+          {
+            "commit": "cfaadf6ec7041f3bc456abb9be40426d4b3ae885",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "6e9b675e1ab88d711a1eab20770dd27cb962fe47",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "9914d282eb3308477a5c9c6cecbfcbdec23d617a",
+            "message": "\ud83d\udce6 release: v29.1.0"
+          },
+          {
+            "commit": "84755e0a71f0d9006026bc65699f58389eaed887",
+            "message": "fix(awards): drop organizations from funding award relation"
+          },
+          {
+            "commit": "d14ca20f7a9ff843eda63a83a7af624b46430d04",
+            "message": "fix(alembic): alter index safely"
+          },
+          {
+            "commit": "3c2097de797271b683f2128c67c98e43eb4d0c8f",
+            "message": "release: v29.0.2"
+          },
+          {
+            "commit": "a982a17d63ab620d11520cea73f04c4fb7b2a76c",
+            "message": "fix(errors): add error handler for StorageError exceptions"
+          },
+          {
+            "commit": "7d78bdb7416358ca8b8c468f14524fc2835eeb38",
+            "message": "\ud83d\udce6 release: v29.0.1"
+          },
+          {
+            "commit": "68e15a5c299dd755c1f775972fa89d3a3c28b5b2",
+            "message": "fix(members): debounce user/group search in invitation and share modals"
+          },
+          {
+            "commit": "7533d21ac629ca71e112886d3b268705e91cfce6",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "933274b1100d3aa466b4d9b5c5efe491cbb8ce8c",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "3bb620ac7aa35464f858ed03388d5ced74558d98",
+            "message": "release: v29.0.0"
+          }
+        ],
+        "previous_version": "28.3.0+oarepo.1.oitvifb6streehxk",
+        "github_url": "https://github.com/inveniosoftware/invenio-communities/compare/v28.3.0...v30.0.2"
+      },
+      "invenio-config": {
+        "version": "1.1.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.1.1"
+      },
+      "invenio-db": {
+        "version": "2.7.0+oarepo.1.dlg32qv7l545cy2f",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "bdb0ef5b3ccd505081dc8cf9d8eb5883486b5420",
+            "message": "\ud83d\udce6 release: v2.7.0"
+          },
+          {
+            "commit": "cb72bcd515498b7d95cfda605548f66cc326a243",
+            "message": "fix(docs): broken Flask-Alembic link"
+          },
+          {
+            "commit": "fac3e569a8cada66e924965578814484e77724f5",
+            "message": "feat(session): allow configuring session bind behavior"
+          }
+        ],
+        "previous_version": "2.6.1+oarepo.1.f54jyfg3hwk4rqlw",
+        "github_url": "https://github.com/inveniosoftware/invenio-db/compare/v2.6.1...v2.7.0"
+      },
+      "invenio-drafts-resources": {
+        "version": "12.0.0+oarepo.1.e3v6d67mzlwuve5v",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "6a70d9557909163b5b1965c341d781abb4ffb723",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "48c639218cf63752c0e76ad9c166b2c000f940fa",
+            "message": "release: v12.0.0"
+          },
+          {
+            "commit": "9309b1e91b2e2e971e6e76b82006cb75a2fee2a7",
+            "message": "\ud83d\udce6 release: v11.0.4"
+          },
+          {
+            "commit": "62074ed156170c6c2658f9ea9e540b380e33695f",
+            "message": "fix(cleanup): batch draft hard-deletion to bound memory"
+          },
+          {
+            "commit": "cbce42243f7ab2b70edf2347b8e116a89443ea6b",
+            "message": "release: v11.0.3"
+          },
+          {
+            "commit": "1ad44fed732743dd06bcf104d18a9493c9e4aa43",
+            "message": "fix(versions): fix versioning when older drafts are hard-deleted"
+          },
+          {
+            "commit": "ec094ff9c1043399301664fd0fab0d0222a79643",
+            "message": "release: v11.0.2"
+          },
+          {
+            "commit": "3e72d7c27c193a7bd7fbece881682b111de13a97",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "b57ff5ba17e14658e73a58daf64a7adcd7df851b",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "36fe82ea91bffdc65560b4a9f44e78320d4d0410",
+            "message": "release: v11.0."
+          },
+          {
+            "commit": "93a435fde5102687f97625181bff4f9f532f1e18",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "79f3ba75f8932c5ced66bf21ae7d7797713b7b05",
+            "message": "chore(git-blame): ignore the SPDX license header commit"
+          },
+          {
+            "commit": "a02a690a7336c416dbed4139bdb886dd23ee5858",
+            "message": "chore(license): update license headers to use SPDX"
+          },
+          {
+            "commit": "a12f233e55d1b7144217e3253c6f11e8f11dca04",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "8e8e9522966d2ed786f70cfc1b8148a5a5710c47",
+            "message": "release: v11.0.0"
+          }
+        ],
+        "previous_version": "10.1.1+oarepo.1.foxf5iwzq4gl6sye",
+        "github_url": "https://github.com/inveniosoftware/invenio-drafts-resources/compare/v10.1.1...v12.0.0"
+      },
+      "invenio-files-rest": {
+        "version": "6.2.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "79433dcaa50d78a6a5de896af9501fa8db1c6da7",
+            "message": "release: v6.2.0"
+          },
+          {
+            "commit": "510a1c4d90fa49d29ecbba824995ed72122e8cf4",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "140ef50fef4dea028d6ceb53cb51254eb5b6b355",
+            "message": "release: v6.1.0"
+          },
+          {
+            "commit": "7e6fa2361e195e3d694a1ecdba6dc120946ee7dd",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "26ae5a7200eda49a5d878a9d27f468d097a797be",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "99f2a742b9a9e31bd143b5b4a16d2eef040ea563",
+            "message": "helpers: add no_cache cache-control for restricted files"
+          },
+          {
+            "commit": "7f6190b97236182f00aa8fe732758e26805129c5",
+            "message": "release: v6.0.1"
+          },
+          {
+            "commit": "549a6a57e8ae6bb44d3c58d9cd058ecd686cbad6",
+            "message": "fix(errors): fix construction of StorageError instances"
+          },
+          {
+            "commit": "4419b76581bf1a798fd7ba0d1b46c469b6758f52",
+            "message": "fix(errors): handle FileNotFoundError to avoid leaking details"
+          },
+          {
+            "commit": "8df3bbb69a0821c72006adf48e284765a33cb75a",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "7ba20ed39cdf34971bf1eec7be861569469519f1",
+            "message": "chore(cleanup): remove outdated and unnecessary files"
+          },
+          {
+            "commit": "1a788660cd7b28481d669a448da145117d79d36e",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "968959a29f81d53ff846a8261c7190a439a07187",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "2adc17a90d650f884244d71b4c108917acde6e4f",
+            "message": "release: v6.0.0"
+          }
+        ],
+        "previous_version": "5.1.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-files-rest/compare/v5.1.1...v6.2.0"
+      },
+      "invenio-formatter": {
+        "version": "5.0.3",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "b2a56a4897144fd2e61c6a01cc3c8b14d6edada6",
+            "message": "\ud83d\udce6 release: v5.0.3"
+          },
+          {
+            "commit": "2bb9dd85333daab6ccec9fb4ca992f5e7811fb07",
+            "message": "fix(badges): use the basic text layout engine"
+          },
+          {
+            "commit": "b5f76b263f5a6614a2fa4c4360840b8af0b877f0",
+            "message": "release: v5.0.2"
+          },
+          {
+            "commit": "333cbfa94784cefecc560d09b8856f06301e25be",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "9500efcd87fdce81bafb59227972e47d0bc29f6a",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "668d3068af4569bf0c0b51e289ccded096345e1c",
+            "message": "release: v5.0.1"
+          },
+          {
+            "commit": "31258da82167b1cb10145b458ae7a92f13765759",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "0195e7eda9f36640d39484d84df05ff103e2238d",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "37c36c1c4b5f1466c0145a3d662b6d32b4f978df",
+            "message": "release: v5.0.0"
+          }
+        ],
+        "previous_version": "4.1.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-formatter/compare/v4.1.0...v5.0.3"
+      },
+      "invenio-i18n": {
+        "version": "4.0.3",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "bd7740369856b160f237573f946c4820c6eef24c",
+            "message": "release: v4.0.3"
+          },
+          {
+            "commit": "13df4d49b1dbd587a09d76899b59fbf256c40381",
+            "message": "chore(tests): replace pytz.timezone usage by zoneinfo.ZoneInfo"
+          },
+          {
+            "commit": "0d9a7d090b6841c3b415b1d994f29369ed6a9736",
+            "message": "chore(deps): remove pytz upper-pin"
+          },
+          {
+            "commit": "ad1922a695ab008d0a3f4e7e0a6f830d51f06899",
+            "message": "fix(ci): correct CHANGES.rst formatting"
+          },
+          {
+            "commit": "9825e7554cd882d126dd7142432adfb0f196f0ca",
+            "message": "release: v4.0.2"
+          },
+          {
+            "commit": "dfb69292ac53f831517c09552c2821154eebc00b",
+            "message": "fix(i18n): include *.mo files in distribution"
+          },
+          {
+            "commit": "b9be13f5fbef6e4626a8a4d609d9c1e53b5bb6f3",
+            "message": "release: v4.0.1"
+          },
+          {
+            "commit": "980e2e12b8265a84c7ee5a16b91cdfebf1294507",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "53b0084097a92b0193fd6074d912294da1770d05",
+            "message": "fix(ci): bump node, python, action versions (#173)"
+          },
+          {
+            "commit": "08e70f6d7ea62de433cabef3da5702a8f2ff10e3",
+            "message": "fix(i18n): support pyproject packages"
+          },
+          {
+            "commit": "b0a57fed6a25d56986223a83dbb1440f72b4534b",
+            "message": "release: v4.0.0"
+          }
+        ],
+        "previous_version": "3.6.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-i18n/compare/v3.6.0...v4.0.3"
+      },
+      "invenio-indexer": {
+        "version": "6.0.2",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "4cd9f238ae1b439bdff77ea97df3147e7245426e",
+            "message": "release: v6.0.2"
+          },
+          {
+            "commit": "0a77b88d630ea5534d189ac3432541ff74a2cf93",
+            "message": "chore(deps): remove redundant unused pytz"
+          },
+          {
+            "commit": "d535d6737eff6a3912cd63ad084cfd6795c1c4f4",
+            "message": "release: v6.0.1"
+          },
+          {
+            "commit": "fa5c2fc54f950f86756eaeb3e6781e197d70f064",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "3a5b9b70f4f3a3a00ed02eb0708a6a8a06d2b388",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "d9656df2f66ebe63006c600bd281b260557e637c",
+            "message": "release: v6.0.0"
+          }
+        ],
+        "previous_version": "5.0.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-indexer/compare/v5.0.1...v6.0.2"
+      },
+      "invenio-jobs": {
+        "version": "12.0.2",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "bffd17cd4d32c37c76b5cc6176f50bdd6f80d3d5",
+            "message": "release: v12.0.2"
+          },
+          {
+            "commit": "a301c871ed9b14a69fc086047f11fbd6a58cc3a0",
+            "message": "refactor(results): Don't fetch last_runs for list results"
+          },
+          {
+            "commit": "09af36608d21495f0646a94942f4ed80883b1b7f",
+            "message": "fix(tests): Check if last successful run is picked up"
+          },
+          {
+            "commit": "9e460ead0cb50e27b45657768b32ba8ec2bfd99b",
+            "message": "release: v12.0.1"
+          },
+          {
+            "commit": "3344f5cb2cbc461583ccf23e05af911a63d14daa",
+            "message": "fix(template): overwrite correct js bundles"
+          },
+          {
+            "commit": "011127e3ee7488356b14118c275976d81841db4f",
+            "message": "feat: upgrade to react 18"
+          },
+          {
+            "commit": "c51c4dc214438deba50c9ebd61ee8685a055d297",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "e58967373426b2a971a8767e590f0243422e6f40",
+            "message": "release: v12.0.0"
+          },
+          {
+            "commit": "eb16b758c2bca960256e38fb84da1ed653582556",
+            "message": "release: v11.1.0"
+          },
+          {
+            "commit": "371ccc7ac3da07fd739c1fabaf6aa82c16bbce86",
+            "message": "feat(performance): add index on jobs_run for job_id"
+          },
+          {
+            "commit": "4088e16288405a2daf6bbaa154d45a6318e44fe2",
+            "message": "fix(jobs): handle null args on job creation"
+          },
+          {
+            "commit": "254335a1cdf7853de04cfc71c21cba8f2353cc42",
+            "message": "release: v11.0.4"
+          },
+          {
+            "commit": "a201917f14fb76b2d78459550c918a3b871a6ced",
+            "message": "release: v11.0.3"
+          },
+          {
+            "commit": "45a8c8a79b6504df72982e8c818197dd364ffd5e",
+            "message": "fix: subtasks_closed db-side default"
+          },
+          {
+            "commit": "f2f0bf74a09713d0af6d0fdced000cefbe77ff55",
+            "message": "release: v11.0.2"
+          },
+          {
+            "commit": "69ac6b583f1abd48061d79082c45d21104845a07",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "3b74023d707bcc8d5d6de05a4cc0b85f3b0ead71",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "c544e23b68ee321c13112c5406c01e12a7843bd6",
+            "message": "release: v11.0.1"
+          },
+          {
+            "commit": "559965af704c548a01a88b60b84df4844afd81e3",
+            "message": "fix: preserve saved job arguments for edit and run"
+          },
+          {
+            "commit": "d5e4ac5e4e83b98d65c8dccbae5befa467d52d28",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "f08440feeda5e8f2fd90b8c8f5e946e8cede1b67",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "27f0295f53516e83c733084ed44c4e5a9d8a39ec",
+            "message": "release: v11.0.0"
+          }
+        ],
+        "previous_version": "10.1.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-jobs/compare/v10.1.2...v12.0.2"
+      },
+      "invenio-jsonschemas": {
+        "version": "2.1.1+oarepo.1.dcdcs7yhenkuvvwt",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.1.1+oarepo.1.dcdcs7yhenkuvvwt"
+      },
+      "invenio-logging": {
+        "version": "4.3.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.3.1"
+      },
+      "invenio-mail": {
+        "version": "2.3.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.3.2"
+      },
+      "invenio-notifications": {
+        "version": "2.0.2+oarepo.1.lb3pw6u67cohtvlj",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "4dbf9ee0448a40f26b0373504878f4721f892013",
+            "message": "release: v2.0.2"
+          },
+          {
+            "commit": "5262657ec71d78fcaad96f22253617f2c21c96b6",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "5aa128b2e12275552470a8a692e9cb6c096c9048",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "36d207538f37642eb877210782896bb15a8947b0",
+            "message": "release: v2.0.1"
+          },
+          {
+            "commit": "c68e86c928f3753332ddb05a6cdbaa113a6aa370",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "d8e7e32fcaa14cc183536d5275022fb4409f7ebf",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "fd972ee0a39b1be656297a380956234bfa349276",
+            "message": "release: v2.0.0"
+          }
+        ],
+        "previous_version": "1.4.0+oarepo.3.nchd5zfc7333twv4",
+        "github_url": "https://github.com/inveniosoftware/invenio-notifications/compare/v1.4.0...v2.0.2"
+      },
+      "invenio-oaipmh-scythe": {
+        "version": "0.13.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "0.13.0"
+      },
+      "invenio-oaiserver": {
+        "version": "6.0.3+oarepo.1.momq7enwmswvfzv3",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "1cc78000898027d180ee7457d2ee6c7817b1e5ac",
+            "message": "release: v6.0.3"
+          },
+          {
+            "commit": "1dffdee9bcffa03b6f9c3f259e0de75ae2ab805a",
+            "message": "chore: add test for verbs with included control characters"
+          },
+          {
+            "commit": "3eec0faac97dfe22aff58b7e840ec995fdb6d433",
+            "message": "fix: strip XML-incompatible characters from the response"
+          },
+          {
+            "commit": "7837559c3f2c042f07b64eac452e09cccb891417",
+            "message": "release: v6.0.2"
+          },
+          {
+            "commit": "f226d16bd3f351fe2a0e23ddf7a29b95f852397f",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "2051058ee93a7c199bc310685b2d643aef99687f",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "c3c43ba7ab3a43e2bcac67e752f2b2eb1364ff48",
+            "message": "release: v6.0.1"
+          },
+          {
+            "commit": "4ae1b7abf6790d440ef42bee3b2ff017b5cf5e76",
+            "message": "fix(setup): bump minimum required python version"
+          },
+          {
+            "commit": "8e13826cbb831a0e9c608957c20144a236462192",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "655081e54415da0e3a0867feab1ed4f0621635b9",
+            "message": "chore(git-blame): ignore the SPDX license header commit"
+          },
+          {
+            "commit": "788542d8109a9bdba5b861e830a54b5ad9e00ff7",
+            "message": "chore(licenses): fix some SPDX license headers"
+          },
+          {
+            "commit": "34095794015e1cff5ad782af97762d9917f112a1",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "903eb20c30586d3c76dc8913c63eb3a5cf8d552a",
+            "message": "release: v6.0.0"
+          }
+        ],
+        "previous_version": "5.1.2+oarepo.1.jcj22lcgefrmwuf6",
+        "github_url": "https://github.com/inveniosoftware/invenio-oaiserver/compare/v5.1.2...v6.0.3"
+      },
+      "invenio-oauth2server": {
+        "version": "6.2.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "55723e2af06a05cee00a9abb66a4487b0f0dc8b1",
+            "message": "release: v6.2.0"
+          },
+          {
+            "commit": "463d21b59047775da613d4d4c1ed37938f9f7175",
+            "message": "chore: removing six"
+          },
+          {
+            "commit": "47ce42eb7aed7bbded0bfea85048ae44d63088e7",
+            "message": "chore(cleanup): remove unnecessary string literal breaks"
+          },
+          {
+            "commit": "cb8b7e81a291695e8b450b98b3b9573326998beb",
+            "message": "chore(setup): remove importlib-metadata as dependency"
+          },
+          {
+            "commit": "bc2a257403d5363921d9f1d4789e0f94161ba9cd",
+            "message": "feat: configure authorize template"
+          },
+          {
+            "commit": "a37086da35139a60b72c5114f047c9a690b80bb8",
+            "message": "\ud83d\udce6 release: v6.1.0"
+          },
+          {
+            "commit": "bdbd64a6ce9610b7a17903fe1262de0df976f9fc",
+            "message": "release: v6.0.2"
+          },
+          {
+            "commit": "8c42a84c12a513781486ae87536f036e4eea2bb5",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "eee2c58633ff8b134f70038c79111b384a2088fd",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "f8675def7a995b04d589a6234fff0356fef5e6ca",
+            "message": "release: v6.0.1"
+          },
+          {
+            "commit": "d2fbf58800d9fe4e77dea39cc06a28df68b91a92",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "4471f4a211c6899c3744a4e3508821fe163566df",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "2bd2b61e2b858fd5f41741806bdf2b5cdc75e2be",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "897a361bfa14ad08877e86abbd6aaaff86a42990",
+            "message": "release: v6.0.0"
+          }
+        ],
+        "previous_version": "5.2.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-oauth2server/compare/v5.2.1...v6.2.0"
+      },
+      "invenio-oauthclient": {
+        "version": "9.3.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "abc3be9b78b4b0d838df22167c85ad60a23b7d2f",
+            "message": "release: v9.3.0"
+          },
+          {
+            "commit": "24cd25a23cc3561d219ed5c0877fdc272a83150f",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "3d673b260be2af9458af6e2cfaaa52b4b275cd4e",
+            "message": "release: v9.2.0"
+          },
+          {
+            "commit": "366633c9d5fa823ed22e871f9adc56c5f44e3b66",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "6357ab1756c345cde6b4c72e78b55851968f092d",
+            "message": "cleanup(tests): remove unused cache config"
+          },
+          {
+            "commit": "50930dd38b0a9387b7ab4ec79a104a106ff272d6",
+            "message": "fix(alembic): DeprecationWarning"
+          },
+          {
+            "commit": "2746a1c3318322a00a5f54da1d0dea67d7c16768",
+            "message": "fix(alembic): SADeprecationWarning"
+          },
+          {
+            "commit": "0ebd50be9d4ad6289ca8a94a250fc0364854c9f2",
+            "message": "release: v9.1.2"
+          },
+          {
+            "commit": "fb7fe4789ed075a227a4fade9c9ceadfefefeaf2",
+            "message": "fix(refresh): raise error if `access_token` is None"
+          },
+          {
+            "commit": "6e591286b3606cb37ecc0723c7b65f84e075c484",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "1b61bfd1dee7fc3021b885ddef153753e66262fa",
+            "message": "release: v9.1.1"
+          },
+          {
+            "commit": "d63215ef2ace63e40178ae84af2de6601101d3a0",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "adb6a3ac26f6a588a3c09b3248b85eacd91a8da3",
+            "message": "chore(format): settle disagreement between isort and black"
+          },
+          {
+            "commit": "66279b6073189409d620a1f7a484e1317e147c5b",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "e57a66af42a890238fe5650a332c85773d130ea8",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "ebc5e5f1ab3423d3fed778fd1e375fbbffa27235",
+            "message": "\ud83d\udce6 release: v9.1.0"
+          },
+          {
+            "commit": "352e8e58eba21346245921dacbf5d553d730f1a1",
+            "message": "feat(login): support provider logo images on sign-in buttons"
+          },
+          {
+            "commit": "e3d6bba292a38a98dfbdc98f6b42e61befde5db8",
+            "message": "chore(git-blame): ignore the SPDX license header commit"
+          },
+          {
+            "commit": "112aa990111f26d157b068fde831e21e87ba3fbd",
+            "message": "chore(licenses): fix some SPDX license headers"
+          },
+          {
+            "commit": "657855de93dc4efee5426d005e03597f41694a67",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "17f8ffe4b493f98cb1bebfd71fa3a6678fa5b538",
+            "message": "release: v9.0.0"
+          }
+        ],
+        "previous_version": "8.1.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-oauthclient/compare/v8.1.1...v9.3.0"
+      },
+      "invenio-pages": {
+        "version": "11.0.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "8929e412e4e1ceafe64053bdc7b273a02e0dfa6f",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "23704be7eafb93d44437e7d7c9c2d70028eebf6d",
+            "message": "release: v11.0.0"
+          },
+          {
+            "commit": "b138850d7824410a4a4483530db1f8b55b692814",
+            "message": "release: v10.0.3"
+          },
+          {
+            "commit": "e75ce3403d4edc4a1dda9647ce0c64d987b32029",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "2a3b8141fed5796effb19bbf374a55c00ce1c005",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "f713a3ddf33fb201da950a2a65aa39c35160504e",
+            "message": "fix(tests): create `Page` fixtures one by one to space out creation"
+          },
+          {
+            "commit": "77c3f0c40bb7b02a7b9b5b57eb2620a8b5771589",
+            "message": "release: v10.0.2"
+          },
+          {
+            "commit": "e3308232201f9ae1f693151b2eb7102f87b713dd",
+            "message": "fix: initialize jinja_env and app so dynamic pages render"
+          },
+          {
+            "commit": "0c736241ea03dee94427f31cdcce5b752fceed19",
+            "message": "release: v10.0.1"
+          },
+          {
+            "commit": "2e256992e428022bd1aa94b9b8ddf6a11ab16008",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "e847783e33f9d475f6fbb59856d385581da85150",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "4e33ec7532a5fee7bdca82086d833279f3f9293a",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "6a5b5bf07596b235f22e88d04d9cd7904d10d185",
+            "message": "release: v10.0.0"
+          }
+        ],
+        "previous_version": "9.1.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-pages/compare/v9.1.1...v11.0.0"
+      },
+      "invenio-pidstore": {
+        "version": "4.0.3",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "7f526113d1238c4a27289fccb85d99e2b3a24551",
+            "message": "release: v4.0.3"
+          },
+          {
+            "commit": "539e56f91e661975e05bd6678b5683b023a5079a",
+            "message": "chore: replace usage of `six` compatibility library"
+          },
+          {
+            "commit": "fe096b9d5e87a379115492f95d0402442859da19",
+            "message": "chore: apply ruff linter fixes"
+          },
+          {
+            "commit": "9a744029b38e8e51ead0ad62d56309adb370f067",
+            "message": "release: v4.0.2"
+          },
+          {
+            "commit": "e57d031a483158a9dad735c016c27cf0416b4b85",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "358d3cf0e53a383eff04e789f6a184741ddaed70",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "1d7f6e07789d7c3dc32b783d6f0a696543c5cb3e",
+            "message": "release: v4.0.1"
+          },
+          {
+            "commit": "733b19b020ce7fc61a0eceaf33547a1c1571a827",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "cbef3c40719c240680f107e64f2a2fe29d4163a8",
+            "message": "chore(docs): fix documented exception"
+          },
+          {
+            "commit": "1f1c1b9de1531637f0f8a2b96bb782fecab3239b",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "12b184e11309efdc8009f1041cfe056faabc77e0",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "b7a265cb77337e5e8d8bbd6344c11eb15339e03f",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "ebd35d3933060d27b890cbb041cbe1f409dbfc2e",
+            "message": "release: v4.0.0"
+          }
+        ],
+        "previous_version": "3.1.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-pidstore/compare/v3.1.1...v4.0.3"
+      },
+      "invenio-previewer": {
+        "version": "7.0.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "c3c09224318fbf45ba5a2401f16fc2123cb64d03",
+            "message": "release: v7.0.0"
+          },
+          {
+            "commit": "bafa950375fd39eab8111fabd9ba7b206e4c6306",
+            "message": "feat(pdfjs): bump pdfjs-dist to v6.x"
+          },
+          {
+            "commit": "c5972a60d04c35945e0f8ef242b81b7a8d99d279",
+            "message": "\ud83d\udce6 release: v6.2.1"
+          },
+          {
+            "commit": "e2c1e18df74aaff21743550fe524694265b929ad",
+            "message": "fix: enforce size limits for notebook and Markdown previews"
+          },
+          {
+            "commit": "71cfba6993880b2a653ba699c0a8c1a19d56c393",
+            "message": "release: v6.2.0"
+          },
+          {
+            "commit": "e6933a6147a7e6e743e70581d73ac48ad4a50a93",
+            "message": "fix(zip): do not preview archives with too many files (#277)"
+          },
+          {
+            "commit": "19d1ba6636a4c7ec1c6631773654ed7202d25a3c",
+            "message": "release: v6.1.2"
+          },
+          {
+            "commit": "a5faf817d02df6c05545a2bc1cf84277dbafb410",
+            "message": "Merge commit from fork"
+          },
+          {
+            "commit": "20c72c300d279429036dd31e4b8f6f57fea4d211",
+            "message": "\ud83d\udce6 release: v6.1.1"
+          },
+          {
+            "commit": "ed10a8905783087b3faeccb92b835f38216cca08",
+            "message": "markdown: fix default rendering in case of exceptions"
+          },
+          {
+            "commit": "f0a94569dd92158903dc223f33b9a144a338d86e",
+            "message": "\ud83d\udce6 release: v6.1.0"
+          },
+          {
+            "commit": "1c4100401717c90e3d89f55a0aae62502f5e812f",
+            "message": "markdown: enable plugins strikethrough, footnotes, table"
+          },
+          {
+            "commit": "ed248a88c1131f97f6916d193a50dad7c31a1bb6",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "bb9871ec37e0e5417f682a80f476d3310ccf7481",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "0375ea421f49260d0d726dafffb44cd0ff45e7bd",
+            "message": "release: v6.0.2"
+          },
+          {
+            "commit": "adaf30d6736087da36a90e189e2f6d1a30566642",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "97a0b80f3b432b95379a3e21cd833c24747c1a6b",
+            "message": "\ud83d\udce6 release: v6.0.1"
+          },
+          {
+            "commit": "cb71134c18b9e45ad69422095bbbde029aab1e97",
+            "message": "fix: GeoJSON check for JSON which is not an object"
+          },
+          {
+            "commit": "b36c908d20dcc48fd9da9172b7815c09a3151e5e",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "754bac721bc974922d4b3c2542ef2026b8b646f0",
+            "message": "release: v6.0.0"
+          }
+        ],
+        "previous_version": "5.2.3",
+        "github_url": "https://github.com/inveniosoftware/invenio-previewer/compare/v5.2.3...v7.0.0"
+      },
+      "invenio-queues": {
+        "version": "1.0.4",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.0.4"
+      },
+      "invenio-rdm-records": {
+        "version": "38.1.0+oarepo.1.mqwpk2itgzblzv76",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "3ed92d9d36bbd26181b25e92b141175f92a7578b",
+            "message": "release: v38.1.0"
+          },
+          {
+            "commit": "593f5029112c7fa426f19af2e40369399fa297bd",
+            "message": "feat: add support for additional file formats when importing authors and contributors"
+          },
+          {
+            "commit": "74fb65985a53cec954e16a077ab2dbf8e4bd63b1",
+            "message": "release: v38.0.0"
+          },
+          {
+            "commit": "c37737874193d847550b0211714137fb4c801c41",
+            "message": "Revert \"release: v37.1.0\""
+          },
+          {
+            "commit": "7dd3bbd187aa6936104c7ba110112e0893441c4a",
+            "message": "release: v37.1.0"
+          },
+          {
+            "commit": "91890b68a328fb972789bcece76fff92d8797218",
+            "message": "fix(setup): update module description"
+          },
+          {
+            "commit": "81f5088f1053856a086589adbfbfe5ccb0e54c33",
+            "message": "feature: add user-specific max_additional_quota"
+          },
+          {
+            "commit": "7d1ca3bda036ab13c66faed04e4f782e08bd0464",
+            "message": "fix(pids): free external DOI when removed on publish"
+          },
+          {
+            "commit": "1a5d3cc142b3b2d5ad06b0aff41251cbf557adc1",
+            "message": "release: v37.0.3"
+          },
+          {
+            "commit": "c291e44fffd3d3e010c2656219d1f35755042c64",
+            "message": "chore: replace pytz.utc usage by datetime.timezone.utc"
+          },
+          {
+            "commit": "c74b71ab8b962010adea29690a221eaec9310d02",
+            "message": "chore(deps): remove pytz"
+          },
+          {
+            "commit": "b3b378738caf1dc61e81ade173df9c4336045662",
+            "message": "release: v37.0.2"
+          },
+          {
+            "commit": "69010522d561a3266ba92e3db198f1d1f20382ec",
+            "message": "fix: enforce per-user quota cap on increase"
+          },
+          {
+            "commit": "71b264bd2081aa23b3cda6eeedb6cdbd8f93fca7",
+            "message": "feat(deposit-ui): pass icon to deserialized errors"
+          },
+          {
+            "commit": "80f98473ef556f2d9321325ab15163941c28a923",
+            "message": "release: v37.0.1"
+          },
+          {
+            "commit": "7b9158597c41905c8d6894336ecd0c2608e8e1d8",
+            "message": "fix(languages): update title for lang `uig`"
+          },
+          {
+            "commit": "0db746b366cdb19201251c5b250cf1b874868274",
+            "message": "fix: flatten transparent pdf page on white to prevent black JPEG output"
+          },
+          {
+            "commit": "ce9de2449f70bae6b03dc47bd24ea3c6dc0c3d69",
+            "message": "docs: remove docs directory and switch to md formatting"
+          },
+          {
+            "commit": "2c2fdaae1ef3834c1927de0b8aee4c1a79b79520",
+            "message": "feat(deposit-ui): allow overriding file items"
+          },
+          {
+            "commit": "f4f327fa07d10adcd8db25d0e3c99807b554ea9f",
+            "message": "feat: upgrade to react 18"
+          },
+          {
+            "commit": "871b985c29b2bc57a9c432df436e371aec8832b8",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "a99a37c112a0a55364226c813189ba1a211b574f",
+            "message": "release: v37.0.0"
+          },
+          {
+            "commit": "cae7f3c79a04739f67578005c4ea58be162da535",
+            "message": "chore(deps): remove redundant unused nameparser"
+          },
+          {
+            "commit": "6582bf5e8211e385890af5a676552b96f6d67422",
+            "message": "fix: deposit a record's files with its Crossref metadata"
+          },
+          {
+            "commit": "e57456055dee617e832e78dfcbe23c4df8294157",
+            "message": "fix: let CROSSREF_TEST_MODE choose the deposit endpoint"
+          },
+          {
+            "commit": "3698d32247f30347fe4e31e3cf55098f5a1dfd72",
+            "message": "fix: default Crossref deposits to the test system"
+          },
+          {
+            "commit": "72b3541a89a861a1377012f1ceaaa811dcd4a541",
+            "message": "fix(crossref): report invalid DOIs on pids.doi"
+          },
+          {
+            "commit": "ca454c7caf1e3d67fb1c27271f4c3e66032ed585",
+            "message": "fix: call super.validate in CrossrefPIDProvider.validate method"
+          },
+          {
+            "commit": "f14226bce223d81e9475fccb4f25f445252e125f",
+            "message": "fix(serializers): get correctly translated rights"
+          },
+          {
+            "commit": "54f6d18597223b6f5bf97a36044bf2e25e7db0e5",
+            "message": "release: v36.0.0"
+          },
+          {
+            "commit": "ebb46473be29b780c32eaa3fe848b4bb7deebf24",
+            "message": "fix(iiif): reduce memory consumption for PDFs"
+          },
+          {
+            "commit": "fc3cd3fc88175f1845b40176763c551f984e0232",
+            "message": "fix: strip html from thesis not only sanitize unicode"
+          },
+          {
+            "commit": "6556044657752ee53e4b87ec1c85ddf68a54aa6a",
+            "message": "fix: InsecureKeyLengthWarning"
+          },
+          {
+            "commit": "dcea5ce2cf2993ef1729310b3f6a60c2b811c5ef",
+            "message": "fix: PyparsingDeprecationWarning:"
+          },
+          {
+            "commit": "451c8ebf901fe5409eb79a2747be1f178623e8b6",
+            "message": "chore: remove deprecated code"
+          },
+          {
+            "commit": "bba001697bc36b1600b2dd6428e76f0b5ab36e81",
+            "message": "fix(tests): missing os-v2 mapping"
+          },
+          {
+            "commit": "ddade525c087ca19c8e54947c7802a933c1a6f78",
+            "message": "fix: DeprecationWarning"
+          },
+          {
+            "commit": "78ac52c70b84d1050baff6197165d4a61cdf2359",
+            "message": "fix: DeprecationWarning"
+          },
+          {
+            "commit": "eb613fcbcdc0aa502b4344979c408f99854d3394",
+            "message": "fix(alembic): SADeprecationWarning"
+          },
+          {
+            "commit": "6e9f868c3bc29241cfedf01c070042cec7c817fa",
+            "message": "fix(translations): add missing German translations to fixtures"
+          },
+          {
+            "commit": "7b651c71fd4b6bd80697ced12d8c86beca3269dc",
+            "message": "fix(translations): add no results message to select fields explicitly"
+          },
+          {
+            "commit": "7556e77271655482180a3b043ba53b15642702b9",
+            "message": "release: v35.2.0"
+          },
+          {
+            "commit": "bf323caabe666cce90a1c38999614e9c0010a827",
+            "message": "fix: switch to simple_deepcopy in search dumper"
+          },
+          {
+            "commit": "21c9ddeeac9857101078dbb8983ce02819cd8539",
+            "message": "fix(iiif): handle DelegateError for unsupported file types"
+          },
+          {
+            "commit": "fdad7ddc2888ea849f4d3251e0933dac3dd9838a",
+            "message": "fix(errors): fix incorrect constructor call"
+          },
+          {
+            "commit": "a5fe668ce1ae5be3ea61010dd320d49e7e0a67dc",
+            "message": "fix(changes): fix docutils bullet points indentation error"
+          },
+          {
+            "commit": "4f4bec97a9d91e3ae69c008169ae32f12f9baca5",
+            "message": "release: v35.1.0"
+          },
+          {
+            "commit": "0d63e48a05b7d541068f0430e7bfbea28e0d11dc",
+            "message": "fix(github): resolve badge DOI in 1 query"
+          },
+          {
+            "commit": "3148544672af45c7484f83fd23afd4d1a4390804",
+            "message": "refactor(schema): optimize RDM record schemas for reusability"
+          },
+          {
+            "commit": "7cf78b308e9545ac1df981ed9ef1944453c64349",
+            "message": "refactor(schemas): initialize schemas in the service constructors"
+          },
+          {
+            "commit": "72f33bea5ebd671c38a84a937fe56f36998d8408",
+            "message": "feat(utils): add simplified deepcopy implementations to utils"
+          },
+          {
+            "commit": "c73269cfd5f478255ffd88ddf080a960fa041281",
+            "message": "fix(performance): use a less deep copy for record metadata {de,en}coding"
+          },
+          {
+            "commit": "c56cb8ad15ca5b71a9ad92451a9481cc571a8468",
+            "message": "fix(tombstone): avoid side effects from shallow copies in removal reason"
+          },
+          {
+            "commit": "9e44c50c462c6130de8a924747a0ed13dde4fcad",
+            "message": "fix(performance): replace deepcopy in search dumper with a simpler copy"
+          },
+          {
+            "commit": "592cd502bed4c03e442a66c266c7660b63e10391",
+            "message": "fix(performance): replace `deepcopy()` in UI serialization"
+          },
+          {
+            "commit": "d305eb67a3b1db67e0ad94d26884a6657da7a5a2",
+            "message": "deposit: update the text of disabled new version btn"
+          },
+          {
+            "commit": "711b0926c9ddb9dbbe6f607d5bb00a2e440dd882",
+            "message": "fix(version): text for disabled version depends on flag"
+          },
+          {
+            "commit": "14e58177e9d1fda98c3f52a090140dabd1995137",
+            "message": "fix(signposting): fix custom licenses links percent-encoding (#2435)"
+          },
+          {
+            "commit": "5bcdacab08feefe4b0bfbbc0c0c28471cf5f589d",
+            "message": "feat(notifications): add NOTIFICATIONS_SHOW_EMOJIS config option"
+          },
+          {
+            "commit": "6dbe15c7efd2884b16388238c8ccd9ad192fa064",
+            "message": "fix: don't leak if restricted record drafts exists"
+          },
+          {
+            "commit": "0dd10274e4d5cfdfe6069444bdbfa239ef4f4c22",
+            "message": "chore: replace pipenv by uv"
+          },
+          {
+            "commit": "825de02e02d5854bee6b1a179fa666069994384f",
+            "message": "fix(custom-fields): add correct landing page search attribute"
+          },
+          {
+            "commit": "3cbe48b901fc4b09f359649e09fd9c7438d78fb2",
+            "message": "fix(quota): hide labels in narrow bars"
+          },
+          {
+            "commit": "235b543716f599c0cff20e846c879fe72f4e84dd",
+            "message": "feat(quota): refactor quota management logic"
+          },
+          {
+            "commit": "653f7a5d1b377875c781d09b816de018f3d3e5cf",
+            "message": "fix(access): retain expiry on link updates"
+          },
+          {
+            "commit": "fb25009c4a8b3aabb57d946a32da7a49d028b827",
+            "message": "feat(translations): add Swedish translations for date, relation, and resource types"
+          },
+          {
+            "commit": "8703a7e7b4689336b384140b207c3b54943e5e96",
+            "message": "change(components): preserve internal note"
+          },
+          {
+            "commit": "706bf6495ca9ae42d5063a7218c91e0ffcd34b06",
+            "message": "release: v35.0.2"
+          },
+          {
+            "commit": "f2fc19e51b8fef040b30fd34115f060d8732cb71",
+            "message": "release: v35.0.1"
+          },
+          {
+            "commit": "356864d6e19fdf1cd8cc313c1e5df97cff5f83f0",
+            "message": "feat(record_community_service): rely on request permission to return community requests"
+          },
+          {
+            "commit": "36ab3076540c311132be430ea8e493fed0a05180",
+            "message": "fix: update crossref serializer fixture"
+          },
+          {
+            "commit": "78b139ec7c8425a11580be7a87d54e4592362c93",
+            "message": "\ud83d\udce6 release: v35.0.0"
+          },
+          {
+            "commit": "2ad1dece790863fd17865e80ed535c566ad96f9e",
+            "message": "fix(checks): explicitly add target_type"
+          },
+          {
+            "commit": "ab45dab69b62efe123cbb87476e4b23fc288f5f3",
+            "message": "fix(checks): Define CheckTarget for record"
+          },
+          {
+            "commit": "2da23d53343db0ceb2f9c6ff17e7b080fb52aad8",
+            "message": "chore(deps): bump invenio-checks to v12.x"
+          },
+          {
+            "commit": "3e77c09463620c7d02105310030e083290d5700d",
+            "message": "\ud83d\udce6 release: v34.1.0"
+          },
+          {
+            "commit": "0381642404450455fa709fac569e669764d9ced6",
+            "message": "fix(files): extract metadata after draft publication"
+          },
+          {
+            "commit": "d0b1b46c84d2ad836c59874fc2f060a0c8ed183b",
+            "message": "tests: update citation for bug fixes in citeproc-py 0.10.7"
+          },
+          {
+            "commit": "1f23bb9e5b651d6d181ee8019d63bdffe3457161",
+            "message": "fix(file-modification): handle validation errors"
+          },
+          {
+            "commit": "2ed08b03085b684188d01b52c90dbaee9d7670c4",
+            "message": "release: v34.0.1"
+          },
+          {
+            "commit": "b7cf965279956350acf3a325cc1acfb586e779be",
+            "message": "feat(quota): implement policy evaluation for allowing users"
+          },
+          {
+            "commit": "fb9855674535472cbcab632aea084f19b05ce6e8",
+            "message": "fix(quota): don't cast record id to int"
+          },
+          {
+            "commit": "304a0d4c6eeff2b70cf0eb372a5e123b02d63eaa",
+            "message": "fix(deposit-ui): enforce file count and storage quotas in Uppy uploader"
+          },
+          {
+            "commit": "351110d4675790065c42f061ddafc8c87c38cccc",
+            "message": "fix(uppy): keep failed uploads in dashboard on complete"
+          },
+          {
+            "commit": "5b30f1260436a3a193a4b41e9918b09c2d980b5a",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "b07313719fbf9cbf94a80fd93a2485ae24a7c756",
+            "message": "fix: add IsVersionOf relations to concept doi in crossref serializer"
+          },
+          {
+            "commit": "572bee9a48842b1e2dc32b8677136b4156cec799",
+            "message": "add test"
+          },
+          {
+            "commit": "3c89e3742873675d8b20e73318e660b471e0bab8",
+            "message": "bump commonmeta version"
+          },
+          {
+            "commit": "ebdb315890f0f1397076d68315352da2e6f95a51",
+            "message": "mappings: disable draft geometry doc values"
+          },
+          {
+            "commit": "925bad391c5e3fd5c38f66282b61c6c9860133cf",
+            "message": "fix(awards): drop organizations from funding award relation"
+          },
+          {
+            "commit": "1e8b9ac6b7e708a6070803c51959aa37f68c7d74",
+            "message": "fix(creatibutors): only accept txt files"
+          },
+          {
+            "commit": "0ee8ffb90c9d725a4edb9b0b585a4fe5eeebf502",
+            "message": "feat(Creatibutors): add inline scrolling and file importing in deposit"
+          },
+          {
+            "commit": "ebd2114304ad305b64f039f6d812e61fab019156",
+            "message": "fix(CreatibutorsInlinePanel): Optimize re-render condition"
+          },
+          {
+            "commit": "47c783eb9fbb7e774471e385a992a08e37a0f800",
+            "message": "fix(CreatibutorsFileModal): Simplify components and CSS rendering"
+          },
+          {
+            "commit": "7c0898f2b2f4e2c9b011837776d94bd6a05bad54",
+            "message": "fix(CreatibutorsInlinePanel): Move props to CreatibutorsItemContext"
+          },
+          {
+            "commit": "89a0289b85894e1e8b0ed7fbc0fab432a0543398",
+            "message": "fix(CreatibutorsFieldItem): Trigger update via context"
+          },
+          {
+            "commit": "7caf8e8722d2bb31955afa0eecb594248b9d2013",
+            "message": "release: v34.0.0"
+          },
+          {
+            "commit": "44813dbbbb802da77fab37925dc1ecd2aca0bb52",
+            "message": "fix: fixed isParentAlreadyPublished not working on /new"
+          },
+          {
+            "commit": "30e0237afffae509c80fbfd9a33128f254530204",
+            "message": "fix(alembic): alter index safely"
+          },
+          {
+            "commit": "fb953b29f231725c70dd42b15c8e961e6127ea1e",
+            "message": "release: v33.3.0"
+          },
+          {
+            "commit": "295f5f195e5edb7758f1e94d8de7eaf14fd93139",
+            "message": "feat: add support for crossref schema 5.5 via commonmeta-py"
+          },
+          {
+            "commit": "f44206a19374017f59d9b8997531e4e72b6a5531",
+            "message": "fix(iiif): add handlers for more possible IIIF errors"
+          },
+          {
+            "commit": "1ebca19a0de69f11a860c756cabeb40ca908e418",
+            "message": "fix(tests): add tests for invalid identifiers in IIIF endpoints"
+          },
+          {
+            "commit": "50f9aa391885019838725bca2914c4894b5998ca",
+            "message": "fix(iiif): validate expected shape of identifiers"
+          },
+          {
+            "commit": "69166b71332063418e03d898124395c998d694f6",
+            "message": "feat(ui): make NewVersionButton overridable"
+          },
+          {
+            "commit": "916319f97d3a1df57967151085465fcee1cd0e04",
+            "message": "release: v33.2.0"
+          },
+          {
+            "commit": "93ef5382b9db8b34e85065ca309c432df84c120b",
+            "message": "tests: update citation string for csl 1.0.2"
+          },
+          {
+            "commit": "04cd3161821069b4de5e6fffcf36bd1866f749ae",
+            "message": "fix(citation): use harvard-cite-them-right and setup _extras in tests"
+          },
+          {
+            "commit": "994313e7bacbf1d5151473615165be5d6b36b036",
+            "message": "fix(entity_resolvers): Fix ghost_record for drafts on submission"
+          },
+          {
+            "commit": "d1cb249d645e07a87137b5a228521a59eb41fe6f",
+            "message": "fix(checks): Removed redundant check"
+          },
+          {
+            "commit": "fa06369deb50b62e9b701b72fef831cfb286dde0",
+            "message": "fix(checks): resolve section labels"
+          },
+          {
+            "commit": "f7239d1162b67b63941cbed78fce20c2630aeed7",
+            "message": "release: v33.1.0"
+          },
+          {
+            "commit": "e9df0b6bfc9bb6eefa64eeaf53eb512847b6967e",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "ceabc4c18706063492d6fc9b9a44dff3859a27fa",
+            "message": "chore(cleanup): remove outdated and unnecessary files"
+          },
+          {
+            "commit": "87075d4acf5507c21a5ee572f86c946f4d72cce2",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "201bdaeb61ead81d6ccf1f8e5d5f191d7a61eaf1",
+            "message": "iiif: fix: logging without reserved filename key"
+          },
+          {
+            "commit": "290ecc4505e784b527b2492190c11bea3719e36a",
+            "message": "fix(ui): use SECURITY_LOGIN_URL in restricted files login link"
+          },
+          {
+            "commit": "be6cd2c8e03aec7eb4a77260354b4285c00dc034",
+            "message": "fix(requests): expose record version in expanded topic"
+          },
+          {
+            "commit": "fb060cc1aad06570e371811eb351ffa9c3906130",
+            "message": "feat(auditlog): Add audit logs for file create/delete"
+          },
+          {
+            "commit": "b41597b9bf79040e497f7b15d296dcb4ac46bbff",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "2a7e52be9b38d7574158f651890d5cbadafc9671",
+            "message": "release: v33.0.0"
+          }
+        ],
+        "previous_version": "32.2.2+oarepo.2.2ku2tdkrmh5hrbf7",
+        "github_url": "https://github.com/inveniosoftware/invenio-rdm-records/compare/v32.2.2...v38.1.0"
+      },
+      "invenio-records": {
+        "version": "6.2.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "da36b3d267f31b8cbb878510044ae3ef5376afd0",
+            "message": "release: v6.2.0"
+          },
+          {
+            "commit": "84f8e7b0e264d3920658b9429f368f5448a9cbc0",
+            "message": "feat(dictutils): add default parameter to dict_lookup"
+          },
+          {
+            "commit": "ed89fd8997e5a398c88dd869da926a0fadb2e879",
+            "message": "release: v6.1.0"
+          },
+          {
+            "commit": "c12b03a58b36943175c2f637d355008afec3fc7b",
+            "message": "feat(dumper): allow subclasses to override record copy behavior"
+          },
+          {
+            "commit": "5f9c1c274ddc21dc1ed0c3246f70fd82a9ad72fe",
+            "message": "feat(dumper): let dumper decide on the copy mechanism before load"
+          },
+          {
+            "commit": "9cecc5528f16f12de569a8ac3a069b6f187dd0a3",
+            "message": "chore(deprecation)!: remove deprecated code paths requiring inspect"
+          },
+          {
+            "commit": "a237b0750fadca6f580d86c4f29c3fda8dae0553",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "35baf055259fc7056faa7a44bba231e127d7f75d",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "db742e161e4e25b914285a599b79f832b2d1606c",
+            "message": "release: v6.0.1"
+          },
+          {
+            "commit": "02f4457fc179e0ae57316525209f03b5e6c30160",
+            "message": "chore(cleanup): remove outdated and unnecessary files"
+          },
+          {
+            "commit": "ac7a58ff1f075a76c7adfb002a07f0bd06075357",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "625c4ea69425fd746f9214d14de837e0e874d667",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "ccdc73d9242e2c992affe6b9d0f8375ee53aab68",
+            "message": "release: v6.0.0"
+          }
+        ],
+        "previous_version": "5.1.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-records/compare/v5.1.0...v6.2.0"
+      },
+      "invenio-records-files": {
+        "version": "4.0.1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "256718c3e289d1c5cd83731ad83dd16c7fdefc94",
+            "message": "release: v4.0.1"
+          },
+          {
+            "commit": "11664b98f1a0a3980e38cc3ce0ff634afaf51024",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "fea4544bf866caefe2deabcf393d034f96c9f85b",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "b4ae3a1c674e4689237a1d05bb4b4c9ba3240e4f",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "0d2bf049cd9d7c06653cead517d41822114aabdb",
+            "message": "release: v4.0.0"
+          }
+        ],
+        "previous_version": "3.0.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-records-files/compare/v3.0.2...v4.0.1"
+      },
+      "invenio-records-permissions": {
+        "version": "4.1.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "33ee0d415dae10f4af9ca169e5edb7cd6f111886",
+            "message": "release: v4.1.0"
+          },
+          {
+            "commit": "8171af81eaa8fc585e9a847919412795d918e26c",
+            "message": "chore: remove six"
+          },
+          {
+            "commit": "a3cba967623d458f027e0fb5fa7bb314e6cad138",
+            "message": "release: v4.0.1"
+          },
+          {
+            "commit": "aaf1624b378299f9e0d9231d51df7c8b566ad963",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "696c9bb13cb9d8fca67e2369526855b2bc4ec20e",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "88ad9ae704829d15965b807a45a0f913dde8008d",
+            "message": "release: v4.0.0"
+          }
+        ],
+        "previous_version": "3.0.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-records-permissions/compare/v3.0.2...v4.1.0"
+      },
+      "invenio-records-resources": {
+        "version": "11.2.0+oarepo.1.l2qp2l4cjkjoxyvd",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "9e01994d2f6654595e3ce22cd889ac8c01c18716",
+            "message": "release: v11.2.0"
+          },
+          {
+            "commit": "3e75039e2c930779678a79dadbe681868b037cea",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "ae4c014a58757f9e30e5a045e621d25a93f35fa8",
+            "message": "fix(ci): correct CHANGES.rst formatting"
+          },
+          {
+            "commit": "a628c6dd8f41f545fa4853084b0f13a41c0a3324",
+            "message": "\ud83d\udce6 release: v11.1.3"
+          },
+          {
+            "commit": "8fb523cee7fd9ce7a7ed1fa4d589ec57f6bdcab8",
+            "message": "chore: replace pytz.utc usage by datetime.timezone.utc"
+          },
+          {
+            "commit": "0dce916bdbccc60443465d0cdc5cbdcc0b5a7da4",
+            "message": "fix(files): persist malformed zip errors"
+          },
+          {
+            "commit": "340d6f0e0011c7824b3d60370796d48499b06652",
+            "message": "\ud83d\udce6 release: v11.1.2"
+          },
+          {
+            "commit": "6963060c7032ea7f1358f64bbec17b1d8173eb53",
+            "message": "test(files): cover staged uploads to a separate files bucket"
+          },
+          {
+            "commit": "6cbf4ad515397f2a233a3dfc664d57d420be5890",
+            "message": "fix(files): use the files manager's bucket for staged uploads"
+          },
+          {
+            "commit": "3afc25887baf7e2e48067326425e652b8661511b",
+            "message": "\ud83d\udce6 release: v11.1.1"
+          },
+          {
+            "commit": "7acf1964c58bd9d6e224e477177dd602c051e627",
+            "message": "fix(files): retry metadata extraction on StaleDataError"
+          },
+          {
+            "commit": "962fca868a87e300a35a4181d7c8acf000d6a921",
+            "message": "\ud83d\udce6 release: v11.1.0"
+          },
+          {
+            "commit": "d612eacaab19ec6ff9cefd5ffa5bc3d3b3e30713",
+            "message": "feat(files): release DB connections during uploads"
+          },
+          {
+            "commit": "9935ceec2d262a96732ba3ea70218cf39c3bad74",
+            "message": "fix(files): correct staged upload cleanup and connection handling"
+          },
+          {
+            "commit": "80c8bc75207c65c50079d662bc7c012b6c72963d",
+            "message": "fix: file cleanup"
+          },
+          {
+            "commit": "c477c3d31f1087c19b3216ffd93f9a5c3b929cfa",
+            "message": "fix: import files in new version"
+          },
+          {
+            "commit": "f32cc266bfa0a3629455a5ccd0574aaf2e917c20",
+            "message": "fix: instantiate fileupload object in service & clanker fixed test + errors"
+          },
+          {
+            "commit": "931f39d46093dd43cfb9fc8f3df91395a298462d",
+            "message": "fix(schemas): get service via a context var instead of from the object"
+          },
+          {
+            "commit": "f99a086ce8ae56b1219b2e3def1ded8b5dbdef46",
+            "message": "refactor(schemas): initialize schema immediately in the service wrapper"
+          },
+          {
+            "commit": "d718c24f98f6379f3e3cb898fb44c33553a6d1be",
+            "message": "refactor(schemas): instantiate schemas in the service constructors"
+          },
+          {
+            "commit": "f41711ef0d6e9740c6f3a668d2593f3850ec445d",
+            "message": "fix(files): set default_preview/order after copying files"
+          },
+          {
+            "commit": "63dfec9a553451bc33298696ad855dd7950708e2",
+            "message": "\ud83d\udce6 release: v11.0.4"
+          },
+          {
+            "commit": "06c89480631f12bc810df2cf757f67a90168c234",
+            "message": "fix(tests): changed minio to rustfs"
+          },
+          {
+            "commit": "e18696d0057ef4158da38c1fbd41f717b59c2afa",
+            "message": "i18n: update string formatting"
+          },
+          {
+            "commit": "9cc7539ad96f9948bde5c3e324d0ca87e5cd4fce",
+            "message": "\ud83d\udce6 release: v11.0.3"
+          },
+          {
+            "commit": "249f87686fec47766a2bb010c398f6ed69d94f93",
+            "message": "fix(files): retry metadata extraction after publication"
+          },
+          {
+            "commit": "5e9f4d56bf56ac04ef64a19fb39c104a971751a0",
+            "message": "release: v11.0.2"
+          },
+          {
+            "commit": "d2761821778703e1c4541380bf4fbfd062ae3e47",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "0eed640e5518bfb0e92b2cd3cde01cf96e713286",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "3b5b0288a7eaab116077208681fb5fcad7810345",
+            "message": "release: v11.0.1"
+          },
+          {
+            "commit": "69334f78def4bafc521f75eb601c4369b2d2edfb",
+            "message": "fix: retry multipart checksum computation"
+          },
+          {
+            "commit": "6ce2981374f5db9209e887b6b0391fa96613a281",
+            "message": "chore(cleanup): remove outdated and unnecessary files"
+          },
+          {
+            "commit": "f0afdb1c4968f620c77f3b0420ea8e6f6b168b73",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "24d73206989f5b106227b37baf5f6b0b47158998",
+            "message": "fix(performance): replace deepcopy with shallow copy for link expansion"
+          },
+          {
+            "commit": "c40a74acb7afed64876bd58597496c3a772de94d",
+            "message": "chore(git-blame): ignore the SPDX license header commit"
+          },
+          {
+            "commit": "9b8c6662416db90bb8df68c1f69a6eb7a6f4367f",
+            "message": "chore(licenses): update license headers to use SPDX"
+          },
+          {
+            "commit": "e171c35eb76ceff77e1bd39389fa4c3788135efa",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "dd198c9d203175a98011a85713fed647a953b69a",
+            "message": "release: v11.0.0"
+          }
+        ],
+        "previous_version": "10.2.4+oarepo.1.qzhcziwljxt4qcp4",
+        "github_url": "https://github.com/inveniosoftware/invenio-records-resources/compare/v10.2.4...v11.2.0"
+      },
+      "invenio-records-rest": {
+        "version": "6.0.2",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "ae85b9c4002e26ec2877cc8fde8cc65183c95ae7",
+            "message": "release: v6.0.2"
+          },
+          {
+            "commit": "b7c031740c44186ef09cd2952131d1ed3010c7b7",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "08c00f7144df3df7a756d46dd7b44e281247cbf2",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "7b0db79de42b26c7aca96cca150fb4fd4e78889d",
+            "message": "fix(views): accept weak ETags in If-Match for nginx+gzip compatibility"
+          },
+          {
+            "commit": "e60bc0ed9a20ff3fcad24cf6ded1232ae2104dfb",
+            "message": "fix(views): pass_record swallows StaleDataError as PIDResolveRESTError"
+          },
+          {
+            "commit": "703b7de07ddbcdd315c9aedd996d9ef1c9eeadf3",
+            "message": "release: v6.0.1"
+          },
+          {
+            "commit": "cdb581edd01d8d95e9d854020dd789a3d0c18aee",
+            "message": "tests: improved title case in csl 1.0.2"
+          },
+          {
+            "commit": "a2235bbd55f4534adf03a74faf5ffdfc5032d78a",
+            "message": "citeproc: update default citation style to 'harvard-cite-them-right'"
+          },
+          {
+            "commit": "5baa8aa951a6414016a9da738f3ece52c4b772dc",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "67240a7366f0de79ac918e032d9ccab8b272f9cc",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "a534aaa4a53db55e03a7ad1ba6700c5c0e67e185",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "ece1a46b111f372356f1658b9e78bafd94e400e2",
+            "message": "chore(licenses): update license headers to use SPDX"
+          },
+          {
+            "commit": "2c5ea4ade87f6245b3a493627d06df1b7ea5d10e",
+            "message": "chore(git-blame): ignore SPDX license header commit"
+          },
+          {
+            "commit": "ef67065ab9c9e01e3a9571b2923900bc52f50e92",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "ce4d388d4b35e628b4cbdd6532ae295a7ba8ca9e",
+            "message": "release: v6.0.0"
+          }
+        ],
+        "previous_version": "5.1.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-records-rest/compare/v5.1.2...v6.0.2"
+      },
+      "invenio-records-ui": {
+        "version": "5.0.3",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "b0f3db48acd40243da7718ae50f0c3c7550985aa",
+            "message": "release: v5.0.3"
+          },
+          {
+            "commit": "ba5773ed7560c779a041548da8bb95250a64eda4",
+            "message": "chore: remove compatibility layer with python 2 via `six`"
+          },
+          {
+            "commit": "3982fde22ebc5996a5b56c019c5d97ff80cac590",
+            "message": "chore: apply ruff linter fixes"
+          },
+          {
+            "commit": "ac2ac13ca7cab53a9c0c8e8bc219fa06c453d937",
+            "message": "release: v5.0.2"
+          },
+          {
+            "commit": "ea989a450dafd54a60ffbaac5a8de48c4b4e7a0d",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "67b8447bdfd66ccf3edf1007cb6b05926b086a61",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "4f4828378299c57cb998a0bc1d9df8d0ed3c542e",
+            "message": "release: v5.0.1"
+          },
+          {
+            "commit": "7e8251c73e2389d0d0f1eae7e2e69a4fbc086950",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "112b60e289fdfbdad0d27f499cd6358eb674b9a4",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "ca165f83ec48ab01e4c3a4b05c2ec947e2320c25",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "fc6efaf8df71e88f25d3512e397a5df7faa49955",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "7707143557c3f4f8e0e919ce4997cca6756c0a57",
+            "message": "release: v5.0.0"
+          }
+        ],
+        "previous_version": "4.1.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-records-ui/compare/v4.1.2...v5.0.3"
+      },
+      "invenio-requests": {
+        "version": "16.1.0+oarepo.1.54aayv5s6ydrai2k",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "4bd486f7a5b38acae9cc111e146ce75734eba0ed",
+            "message": "release: v16.1.0"
+          },
+          {
+            "commit": "35e3279fd706de19020d98b38bbcdb51e9c88a45",
+            "message": "feat(reviewers): add help text for clarification"
+          },
+          {
+            "commit": "a84c9f200b3c8bffdc19648ce2fc26851c78f2f8",
+            "message": "feat: upgrade to react 18"
+          },
+          {
+            "commit": "519582a058345e3b1491b4bb99e13e6d6b6ba3f2",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "f494f1035fd313501c0200ab4f3699ebbdba6de4",
+            "message": "release: v16.0.0"
+          },
+          {
+            "commit": "0216f2d5e92eeadf78fc83ab5963934d4de77bda",
+            "message": "release: v15.2.3"
+          },
+          {
+            "commit": "dd5cdab88d33b5c862da271cec52bff5d15d0ec2",
+            "message": "fix(mathjax): ignore bare LaTeX environments in comments"
+          },
+          {
+            "commit": "361bfe53789a54e809c9fffb2c7ac6c23817400f",
+            "message": "chore: add test if `str(exception)` returns a string"
+          },
+          {
+            "commit": "c635a255197bf6129fd31567d0e86d1aa8ca1bdc",
+            "message": "fix(types): ensure that the result of `str()` is actually a string"
+          },
+          {
+            "commit": "5481df1f979691e3a35ffef796a656a45f615c91",
+            "message": "fix: remove trailing '/' from requests.search route [+]"
+          },
+          {
+            "commit": "c854f22bbf5c7cb4525d0d78caf8900e0cfbf2b9",
+            "message": "\ud83d\udce6 release: v15.2.2"
+          },
+          {
+            "commit": "6ac5db48e57f9f3264d72cd07e0bf540724a7330",
+            "message": "fix(notifications): refresh replies before resolving participants"
+          },
+          {
+            "commit": "32670baa323cef580aca8598137139fee2c575c1",
+            "message": "fix(tests): SyntaxWarning"
+          },
+          {
+            "commit": "60be60dc641f93cfac14faf175f184642cdbe2fd",
+            "message": "fix(tests): DeprecationWarning"
+          },
+          {
+            "commit": "f9920c1da387040535f32b758f4e43d2d3b2301c",
+            "message": "release: v15.2.1"
+          },
+          {
+            "commit": "f348b0f29508ad136a70b3fa588231cfa100a336",
+            "message": "fix(permissions): allow receivers to update finalized requests"
+          },
+          {
+            "commit": "72dda7e78ba3605427ed952d5971179f313d1978",
+            "message": "release: v15.2.0"
+          },
+          {
+            "commit": "6863295a2c3870b0480314a76620eafa598eadb2",
+            "message": "fix(timeline): avoid throwing error on request abort during auto refresh"
+          },
+          {
+            "commit": "b354d1d59cd2b40ef5c751f27853ffdccbb05019",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "a14e9aafcf8cfc6ab6a05e04e07d15c82e7bf0ea",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "5a0e015395cf8f236c39b5c6fe3e92c8a91d2a83",
+            "message": "config: add config flag for timeline refresh interval"
+          },
+          {
+            "commit": "f78492db5b532f6355ad2145ad10c505577ee0de",
+            "message": "fix(comments): resolve collisions in allowed tags configuration"
+          },
+          {
+            "commit": "50fd35db88cf89d45fcd7aa6e48818db00d4957d",
+            "message": "release: v15.1.1"
+          },
+          {
+            "commit": "3fb0e348fc9637e87626e22abf34d8b8f1aaac1e",
+            "message": "fix(i18n): update variable naming in  translations (#621)"
+          },
+          {
+            "commit": "7fd808af2743aa563443d24b5cb99eed99da71be",
+            "message": "i18n: Static request actions (#598)"
+          },
+          {
+            "commit": "84c35baf3f48fe07a610d60b72041608024e909e",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "29080b70cbd8341765666a53b9a5d4fbd5940693",
+            "message": "feat(requests): add role grant to shared with me param"
+          },
+          {
+            "commit": "b64bd5f61e4e5ad08e20b19dc916f0beb6810be1",
+            "message": "release: v15.1.0"
+          },
+          {
+            "commit": "4fcc140bc4f17c05caa6275dabbcf90badee771a",
+            "message": "chore(licenses): fix some SPDX license headers"
+          },
+          {
+            "commit": "8d2e7da57ba160128ad70c9bfa76087509328bf5",
+            "message": "fix(requests-ui): show record version in submission Record link"
+          },
+          {
+            "commit": "041145b4d5a9070e227550005d3fb0fcaa9ca6d5",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "8099550b53343242f4bbdd32ca6556c446fd1837",
+            "message": "release: v15.0.0"
+          }
+        ],
+        "previous_version": "14.1.1+oarepo.1.aq2tlye7mxzugo2d",
+        "github_url": "https://github.com/inveniosoftware/invenio-requests/compare/v14.1.1...v16.1.0"
+      },
+      "invenio-rest": {
+        "version": "4.0.2",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "6073c37a7d84e31bf20b3bc59fa9cd3f8dbaf1ba",
+            "message": "chore: remove deprecation warning"
+          },
+          {
+            "commit": "db63e63550fd27268da18f77eabdb4a1bedff82d",
+            "message": "chore: remove the warning about CSRF default value"
+          },
+          {
+            "commit": "12cab443c0982e9b5798838244c45566e669a006",
+            "message": "release: v4.0.2"
+          },
+          {
+            "commit": "b09acfb3eacea78a493148e4db7ffb014bc02d0c",
+            "message": "release: v4.0.1"
+          },
+          {
+            "commit": "e9f282cb8c3587104d9db68152a79e03ed14566c",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "e1be495fc036f7e0e0f41f0bfa5649d08fdb26f7",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "e7d6a0330f282d0c0d64377962d403c7810d8e6f",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "bf00bf749cbdcd5e0acf6d8dfcae3e2d0d737ffb",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "1aadbaf7d52e5647b959424d581e4cdf440d0e32",
+            "message": "release: v4.0.0"
+          }
+        ],
+        "previous_version": "3.0.3",
+        "github_url": "https://github.com/inveniosoftware/invenio-rest/compare/v3.0.3...v4.0.2"
+      },
+      "invenio-s3": {
+        "version": "6.1.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "5710e331daa34a383121e3009ea21682866bc887",
+            "message": "release: v6.1.0"
+          },
+          {
+            "commit": "0dfc5c18b7a0f2aaf0e103dcbf8eac58b5477e8f",
+            "message": "feat: add cli to create S3 buckets and cert bundle config"
+          },
+          {
+            "commit": "a6a0feede1ac7ff1474e7ce8e47ae2dfff3a5527",
+            "message": "\ud83d\udce6 release: v6.0.3"
+          },
+          {
+            "commit": "f1c69c38fc9e46e65741f9115cb83c120112d45f",
+            "message": "fix(tests): changed minio to rustfs"
+          },
+          {
+            "commit": "8b36e714007342d5878aafdb070e904a544f3cda",
+            "message": "release: v6.0.2"
+          },
+          {
+            "commit": "64fbad301720ae3a5847b61a1915d1da86ff375f",
+            "message": "fix: add cache-control for s3 presigned urls"
+          },
+          {
+            "commit": "a3c75aac729a9e0fd1ba3ec497ecb802e1851254",
+            "message": "fix(cache): mark restricted files as no-cache for cache-control"
+          },
+          {
+            "commit": "942b3773ca55e33e6d05db234a02e9cccd450adf",
+            "message": "release: v6.0.1"
+          },
+          {
+            "commit": "9d1fa583d4506a5958c1d2a7a62d384004bfcaab",
+            "message": "fix: handle NoSuchUpload gracefully when aborting multipart upload"
+          },
+          {
+            "commit": "0e9b54c09296abfb296376ae5c37ad67c2a855b5",
+            "message": "revert: removed multipart_upload_exists"
+          },
+          {
+            "commit": "f443e26acebd20eaccbf64a54fa78aa93fc076be",
+            "message": "tests: added duplicated multipart abort test"
+          },
+          {
+            "commit": "a3780c8bbbdd644fb273e160c86c49d17e916f5c",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "592009b4a9248501d113db66f43dd35478a0fe26",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "d2fe55c73c2c6c6b417bae742e2a6d5875514064",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "586812bc029ad0bb70c1e206103d8cf7c9b4b361",
+            "message": "release: v6.0.0"
+          }
+        ],
+        "previous_version": "5.1.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-s3/compare/v5.1.1...v6.1.0"
+      },
+      "invenio-search": {
+        "version": "3.1.3+oarepo.2.ju5trmidvmah5tjo",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "3.1.3+oarepo.2.ju5trmidvmah5tjo"
+      },
+      "invenio-search-ui": {
+        "version": "6.0.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "5b641974df92fc444562fd91161798e13e062c61",
+            "message": "feat: react 18 upgrade"
+          },
+          {
+            "commit": "df103f9dad2078345bf249675a712c15b4026bcc",
+            "message": "release: v6.0.0"
+          },
+          {
+            "commit": "c49f18371c098d188c8d2dc2187b36562d840056",
+            "message": "release: v5.0.3"
+          },
+          {
+            "commit": "8522378d6041f76f54200714624555f48e9945fc",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "a3b49a645aae9de48af2f5f5f27d81706f92ad25",
+            "message": "release: v5.0.2"
+          },
+          {
+            "commit": "ad72d9e0a7989456172ec4d13755f6ed78352321",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "c8277566e3481c8e3e80bd3957a0ccf340beed57",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "bc960e01b67fed698dc96818a80683c4467f6332",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "e0fe742a599af01f4680a2cb2b7c089e3805278a",
+            "message": "release: v5.0.1"
+          },
+          {
+            "commit": "fcb14884db13bccccfe0d0d4c2f3e3386767773f",
+            "message": "chore(spdx): fix missing start of comment for SPDX headers in HTML"
+          },
+          {
+            "commit": "1bb78f5d1a9b181319492854113301c34c93a1c9",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "d25967b5f1f9a20976cf5a655dfa676e570283c7",
+            "message": "release: v5.0.0"
+          }
+        ],
+        "previous_version": "4.3.1",
+        "github_url": "https://github.com/inveniosoftware/invenio-search-ui/compare/v4.3.1...v6.0.0"
+      },
+      "invenio-sitemap": {
+        "version": "1.0.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.0.1"
+      },
+      "invenio-stats": {
+        "version": "7.0.2",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "5901517ac06c501adfe0e9ab0aa64c058d483a6e",
+            "message": "release: v7.0.2"
+          },
+          {
+            "commit": "915e2279f5d548847db4f4f26da917ab7c27aaec",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "0478a316ee455ebd621a8e68c1afe00a92ef99b3",
+            "message": "release: v7.0.1"
+          },
+          {
+            "commit": "f4859e9b4446f6d8aa7cd341847eb5603ec26e2a",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "7f788a123a2fd4cf4d9dbb21b56b32d3d0d5fa1b",
+            "message": "chore(cleanup): remove outdated and unnecessary file"
+          },
+          {
+            "commit": "985c25dd8e2a2ac6427e23e00d43e0e710f958fd",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "c3d82229e2c8c667880b8e450598e0d646bb3c74",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "7253094f52218f13dfaa5a1e06691b32f7f7811f",
+            "message": "release: v7.0.0"
+          }
+        ],
+        "previous_version": "6.2.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-stats/compare/v6.2.0...v7.0.2"
+      },
+      "invenio-theme": {
+        "version": "5.0.3",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "e9d4ff69278d472e04d4c78d078919112cb26be6",
+            "message": "release: v5.0.3"
+          },
+          {
+            "commit": "e385133ed1d54f79a909be444ecf1c52c4e5cc19",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "d5fbd9899d0cee52758740033a3a2a6577c6630f",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "d681c412ca8f98dab932b5f4c77786ba9b74c3d3",
+            "message": "fix(publish): use the right translation step in the publication workflow"
+          },
+          {
+            "commit": "792c1e8030096b49367dd09ac696e5c85d0c710c",
+            "message": "release: v5.0.2"
+          },
+          {
+            "commit": "3372b9e3c7964edee05ec10a3765322abf06418a",
+            "message": "release: v5.0.1"
+          },
+          {
+            "commit": "47eef71c0691f1f28795ce60de308ee488237bff",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "aa1f56fb1e3cee752a2387ad913197c3e211a7d7",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "fe2617f369517be3ee63397fd7b78a1a7f1a9243",
+            "message": "release: v5.0.0"
+          }
+        ],
+        "previous_version": "4.9.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-theme/compare/v4.9.0...v5.0.3"
+      },
+      "invenio-userprofiles": {
+        "version": "7.1.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "79cfa4240d70aa123dabda67d8f728d04165f1bf",
+            "message": "release: v7.1.0"
+          },
+          {
+            "commit": "aeb707442c6623c6f6819469f9489b64a5455f78",
+            "message": "fix(alembic): bind the values when moving the user profiles"
+          },
+          {
+            "commit": "e0698f54394de4a1d4a308ac7076a49f2fdf8015",
+            "message": "\ud83d\udce6 release: v7.0.4"
+          },
+          {
+            "commit": "9f848b4054c607f992d40ad30149aebfb6c29afc",
+            "message": "fix(tests): allow sanitized full names in user profiles"
+          },
+          {
+            "commit": "3b0ed5ce3062f9e58c166a3886c2336424d9afc7",
+            "message": "\ud83d\udce6 release: v7.0.3"
+          },
+          {
+            "commit": "4338b025951674292f5ad0c69fb9132a5f12abb1",
+            "message": "fix(forms): pass locale choices as strings"
+          },
+          {
+            "commit": "20a7093ea23638b882460bff336a931304a987f3",
+            "message": "release: v7.0.2"
+          },
+          {
+            "commit": "8b3f9a80ae4b45e879ef3d834c06a62b68ec3fce",
+            "message": "fix(ci): run tests on maint-*"
+          },
+          {
+            "commit": "322b0aea880deadfe027cf717070ab8d890bd015",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "3ab3e80ccecbb2de64275fea7bc7d3c9c10b5e87",
+            "message": "release: v7.0.1"
+          },
+          {
+            "commit": "6a4e61caef2cf45e2f4e3c0d4e3673fc39ca1522",
+            "message": "chore(cleanup): remove outdated and unnecessary files"
+          },
+          {
+            "commit": "c159ef86514b84c380f904c82a10b64587d8ded9",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "588aaa114bd6c20cf4e1668059af6d2c4343e799",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "565ab8e63a766c1479e840e817987b0cfbd7212d",
+            "message": "release: v7.0.0"
+          }
+        ],
+        "previous_version": "6.1.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-userprofiles/compare/v6.1.2...v7.1.0"
+      },
+      "invenio-users-resources": {
+        "version": "14.1.0",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "5a85506e5806a97d29028e6bc9b0c0d809ee581c",
+            "message": "release: v14.1.0"
+          },
+          {
+            "commit": "25a5bd74eb016301bc799a2d65aa7d55b4f19e31",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "a63dcfaa41514c43f02b01e0275dc14e0025f2d0",
+            "message": "release: v14.0.1"
+          },
+          {
+            "commit": "7bce81783e3952126e35c66f3d22df4ca45c86ca",
+            "message": "fix(users): restrict search to public fields and match partial emails"
+          },
+          {
+            "commit": "5ca914fdf4f310906c5b4198f583ab0ee4d238c1",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "e734bcba15b7166bc7a2c0cc3fc731851c75ccf4",
+            "message": "release: v14.0.0"
+          },
+          {
+            "commit": "fc311f70794df310deb5cfad9b9fb523f8489000",
+            "message": "fix(resources): add type converters to the resource endpoints"
+          },
+          {
+            "commit": "89ee6e11d8dc0b0d44a428970ee6591a1bd313ed",
+            "message": "\ud83d\udce6 release: v13.2.1"
+          },
+          {
+            "commit": "1727fbd263df0ec59cf96b5e919a447157407a6b",
+            "message": "fix: avatar etag hash to avoid header errors"
+          },
+          {
+            "commit": "034bebec89164ac76d6a3ebe74e87b052566cb74",
+            "message": "feat(users): allow UsersService.read to resolve by email"
+          },
+          {
+            "commit": "59ea8b96d952d74e0d9744db8211f839b82640d7",
+            "message": "release: v13.2.0"
+          },
+          {
+            "commit": "d0d56514e039766628f7fd711234349cb40ccf14",
+            "message": "release: v13.1.1"
+          },
+          {
+            "commit": "b1053fed12fa4a6914827995fa66041ed72977a4",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "28a805499f329ab03d3ac4a07961bd2bd92debc8",
+            "message": "\ud83d\udce6 release: v13.1.0"
+          },
+          {
+            "commit": "7cf001c86f49745e36b0f300a98c079293758d7d",
+            "message": "fix(users): rank exact username matches first in user search"
+          },
+          {
+            "commit": "a248ffc737c8704e0246e920f2c429828b59dce7",
+            "message": "release: v13.0.1"
+          },
+          {
+            "commit": "cd52f61edcc8848547ed3d9c5e656043cfd596dd",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "70efde2e70ae75a2cdae84a7b3d21f9768dbc75b",
+            "message": "fix(groups): include group check in create permissions"
+          },
+          {
+            "commit": "87a368d295b370f5e00d8827a239d592fe841209",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "96544e6b5f8500aa5130d02c07beb4cfb3674967",
+            "message": "release: v13.0.0"
+          }
+        ],
+        "previous_version": "12.1.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-users-resources/compare/v12.1.2...v14.1.0"
+      },
+      "invenio-vocabularies": {
+        "version": "15.0.1+oarepo.1.ymkvah3apnzdbggw",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "c2e08332376d6225d81282956c97b4f81f894ee9",
+            "message": "fix(orcid): update lambda file S3 bucket name"
+          },
+          {
+            "commit": "d84e0f9568096ca81e7bc0317303925e0261d83f",
+            "message": "release: v15.0.1"
+          },
+          {
+            "commit": "9403fac4aa98a541ddf98e6f6c31875178720255",
+            "message": "feat: upgrade to react 18"
+          },
+          {
+            "commit": "dde8ed7d79c66981439890be36b2d7cf06911aed",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "f3579655ce6af89df1b9e8b22b65fc32e66984cf",
+            "message": "release: v15.0.0"
+          },
+          {
+            "commit": "cb19139c8cdeaf196c8985eb70e63a27d37fbd68",
+            "message": "release: v14.6.0"
+          },
+          {
+            "commit": "06f86d54d73b2acc7b95bdc49b3875aa74c85f92",
+            "message": "feat(datastreams): support configurable filter functions"
+          },
+          {
+            "commit": "5b175958330fdcb832f95d35a5f5f60281403158",
+            "message": "feat(awards): configurable CORDIS insert/update"
+          },
+          {
+            "commit": "5df99ed3e9635d3df834f3758bb1e049dd32b2a3",
+            "message": "Update ORCID summaries bucket name"
+          },
+          {
+            "commit": "62c3a14792d65cb11c1fbc74ab221b1c2d155d73",
+            "message": "fix(datastreams): raise IncompleteReadError for partial reads"
+          },
+          {
+            "commit": "c48b1bc9892fea74efc50ab478850b23b498e3de",
+            "message": "release: v14.5.0"
+          },
+          {
+            "commit": "1ce931418e86aa96dea96a887814f6abf5848aed",
+            "message": "fix(translations): add no results message to select fields explicitly"
+          },
+          {
+            "commit": "25815eecf1c962bbbb89db5f79d5cddcd4ea58f5",
+            "message": "\ud83d\udce6 release: v14.4.0"
+          },
+          {
+            "commit": "2a2a40a3176d3c9697818b5655608d1671f2dea3",
+            "message": "refactor(schema): Use reusable IdentifierSchema instances instead of partial calls"
+          },
+          {
+            "commit": "aefca122473d2ee9adfb33a752b968b934ea59eb",
+            "message": "\ud83d\udce6 release: v14.3.2"
+          },
+          {
+            "commit": "5d6f78d2cda971b6a2ffada4e793248d7a1c69c1",
+            "message": "fix(awards): make `funder` required"
+          },
+          {
+            "commit": "3e38824db8e108eb0c38027a606d66bf59d50cc2",
+            "message": "\ud83d\udce6 release: v14.3.1"
+          },
+          {
+            "commit": "f49bb44bf3036f3399f54805f328e31b6db8182c",
+            "message": "\ud83d\udce6 release: v14.3.0"
+          },
+          {
+            "commit": "ccf31908cffa0be02f16262baee40e21e7e48b87",
+            "message": "feat(awards): add website field populated from CORDIS"
+          },
+          {
+            "commit": "f500c1026f9d959455bc4550b56aafeb3b763f82",
+            "message": "fix(contrib): display all funders api search results"
+          },
+          {
+            "commit": "ac00a08421fe0a8fe52c36ffd7ec99429e2846f9",
+            "message": "\ud83d\udce6 release: v14.2.1"
+          },
+          {
+            "commit": "3b83b56a97e32e41b55a7ffb308868403b070e6a",
+            "message": "fix(datastreams): log write_entry failures with a stack trace"
+          },
+          {
+            "commit": "6c798c65581c417cadc9a28de4ee9b4e97640461",
+            "message": "fix(ror): drop invalid string default for domains"
+          },
+          {
+            "commit": "1bd32449311196077675a70931ea19870c3eb7c3",
+            "message": "fix(datastreams): allow overriding writer defaults"
+          },
+          {
+            "commit": "7078e4a0fed5b8d39a6c661f2b96b7ce509955e8",
+            "message": "fix(build): include mo files"
+          },
+          {
+            "commit": "98023ea8527ca15f53191cbb686c37b33ee1126c",
+            "message": "cli: document import and update command difference"
+          },
+          {
+            "commit": "026d02c98abd9b92d873cb062cb55462ad1063c7",
+            "message": "\ud83d\udce6 release: v14.2.0"
+          },
+          {
+            "commit": "bdb8ba9499ef16eb7e57641b6843ff2ea20127cc",
+            "message": "feat(awards): add short description in cordis datastream"
+          },
+          {
+            "commit": "a5f087a7a2644926721d7e3e31370f4b3a8b308c",
+            "message": "feat(awards): dereference organizations against affiliations vocabulary"
+          },
+          {
+            "commit": "a9a6a1f50ecc781e6721b8374810450717292b4d",
+            "message": "refactor(common): extract DOI signposting helper"
+          },
+          {
+            "commit": "e32cc4b310ffc98c1eeecee5a1e203b645b13cdc",
+            "message": "feat(awards): resolve CORDIS PICs to ROR ids on import"
+          },
+          {
+            "commit": "85c9c5f2bfb203c85dd33ba5d1934c523acb9dd0",
+            "message": "feat(awards): accept name as organizations free-text label"
+          },
+          {
+            "commit": "acf21970eaa6c4092aef104aa1a813bd7accfd34",
+            "message": "feat(awards): default PIC mapping source to published Zenodo DOI"
+          },
+          {
+            "commit": "0447592c3845362ffcceb3f0e1cd33307712c4b7",
+            "message": "feat(awards): add all awards fields in cordis datastream"
+          },
+          {
+            "commit": "a255ffd5637d73088566c94551204af6759a4e88",
+            "message": "feat(awards): add grant DOI identifier in cordis datastream"
+          },
+          {
+            "commit": "b42e8a18a982e3a6546e903e4473a65f6213518d",
+            "message": "feat(ror): updated datastream & mappings to include website & domains"
+          },
+          {
+            "commit": "fdae2f5daf74e6b0d84f670aa7d503c4e023e962",
+            "message": "fix(datastreams): OpenAIREHTTPReader allowing to match several tar filenames"
+          },
+          {
+            "commit": "7bb26b52eea3920c781a0fd7c9a392af81ac6ce5",
+            "message": "release: v14.1.0"
+          },
+          {
+            "commit": "bdd2ac511b08e0b762ef230a54ded6890b8dbde1",
+            "message": "fix(datastreams): omit entry payload from skipped-entry logs"
+          },
+          {
+            "commit": "0ec7ccb26d5e23d281d1ede1fcdcb28959350268",
+            "message": "fix(contrib): adding custom funders"
+          },
+          {
+            "commit": "90eb911de4f3e187db8f4f864a25a9fc840f8035",
+            "message": "chore(format): reformat with black"
+          },
+          {
+            "commit": "94d44095e6d55f107b89752194165ba1a14cce99",
+            "message": "chore(setup): migrate from setuptools to hatchling"
+          },
+          {
+            "commit": "0b0c143243ff341e686b0b6c7cc8a89b4e154d8f",
+            "message": "jobs: configured job for inserting EDMO affiliations"
+          },
+          {
+            "commit": "c1ac9e2f1dd910fc5760446912c03cf078381242",
+            "message": "chore(setup): bump dependencies"
+          },
+          {
+            "commit": "59f051a0620e28c603758e97064ab48d9eaf4692",
+            "message": "release: v14.0.0"
+          }
+        ],
+        "previous_version": "13.1.2+oarepo.1.uaitwmxazuv62xk3",
+        "github_url": "https://github.com/inveniosoftware/invenio-vocabularies/compare/v13.1.2...v15.0.1"
+      },
+      "oarepo-antivirus": {
+        "version": "2.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "f579ade7000b081c8b4a5068b60f00db43c79dec",
+            "message": "Merge pull request #6 from oarepo/oarepo-15-dep-update"
+          },
+          {
+            "commit": "feee378c4c3793ea4af05e0e4537d43a76e57fdc",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "fcd74a3c22bec3abf0fa2cddca07f6f34df9e32d",
+            "message": "Merge pull request #5 from oarepo/rdm-15"
+          },
+          {
+            "commit": "e6450f628cc5201a278307655fe461ab214aa59b",
+            "message": "Bump version from 1.x to 2.0.0a1"
+          },
+          {
+            "commit": "ee6af3c58c6f850a81effc45066cea79e20dd4d4",
+            "message": "[skip ci] Bump version to v1.0.1"
+          }
+        ],
+        "previous_version": "1.0.1",
+        "github_url": "https://github.com/oarepo/oarepo-antivirus/compare/v1.0.1...v2.0.0a1"
+      },
+      "oarepo-app": {
+        "version": "9.0.0rc1",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "4aa576ae2b8c78feae351dbd6c59ba468a2bd5a6",
+            "message": "Fix package versions"
+          },
+          {
+            "commit": "8a31edcba6897196b2f319d9ceaf255559d6a7c0",
+            "message": "removed obsoleted stuff"
+          },
+          {
+            "commit": "52f60cb66964c7c6809c864d979615220490165b",
+            "message": "added pytest-oarepo"
+          },
+          {
+            "commit": "b7da3fe57d2ec6be479f6b243d17e218934cf5d8",
+            "message": "Update oarepo dependencies to version 15.0.0a1"
+          }
+        ],
+        "previous_version": "8.3.0",
+        "github_url": "https://github.com/oarepo/oarepo-app/compare/v8.3.0...v9.0.0rc1"
+      },
+      "oarepo-ark": {
+        "version": "2.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "62142950f532ef3fd056a58465a190185d5a6e4c",
+            "message": "Upgrade to oarepo 15"
+          },
+          {
+            "commit": "5da3d16f411be772614390976c78f0d33a35efe7",
+            "message": "Update pyproject.toml (#1)"
+          }
+        ],
+        "previous_version": "1.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-ark/compare/v1.0.0...v2.0.0a1"
+      },
+      "oarepo-checks": {
+        "version": "4.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "c45fbbb4505e95f3073c7f8c3f073ea1823e8745",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "9405d846063ea046f69c33094f487b7f1a0834d4",
+            "message": "removed ty.toml and local deps"
+          },
+          {
+            "commit": "6d09b8c72afee6756f0855ba499d4339e55f14a4",
+            "message": "Bump version from 3.x to 4.0.0a1"
+          }
+        ],
+        "previous_version": "3.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-checks/compare/v3.0.0...v4.0.0a1"
+      },
+      "oarepo-communities": {
+        "version": "15.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "c18c976c1cba5343489e4efd2f753e25a04495f7",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "8aa11ef90af6c56b494bc59e45dfb20932ccf869",
+            "message": "removed local sources"
+          },
+          {
+            "commit": "afa8699e863703dc283464e112ca1bb20c4eb7e1",
+            "message": "Bump version from 14.x to 15.0.0a1"
+          }
+        ],
+        "previous_version": "14.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-communities/compare/v14.0.0...v15.0.0a1"
+      },
+      "oarepo-config": {
+        "version": "4.0.0a2",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "cba7c5386b6ed3d5d970fea8b64ee0a13de68112",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "1b9fb944568097283e5556f9ebd715ab3de4c294",
+            "message": "feat: CESiD login configuration"
+          },
+          {
+            "commit": "956a8f5561ae18adec5346ea836d4c4ccf0b3bed",
+            "message": "Bump version from 3.x to 4.0.0a1"
+          }
+        ],
+        "previous_version": "3.1.0",
+        "github_url": "https://github.com/oarepo/oarepo-config/compare/v3.1.0...v4.0.0a2"
+      },
+      "oarepo-dashboard": {
+        "version": "10.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "816da19ed41b56684d9d3ca918e5c00364d7e7c5",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "078d06be7e87eb1c83557e1b9ee3bffd2475a1e9",
+            "message": "Bump version from 9.x to 10.0.0a1"
+          }
+        ],
+        "previous_version": "9.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-dashboard/compare/v9.0.0...v10.0.0a1"
+      },
+      "oarepo-doi": {
+        "version": "9.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "a125887f1658049714117cbd8531438a67682616",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "ddf88421e8f249a16c58e43c4d0274d714021afa",
+            "message": "Bump version from 8.x to 9.0.0a1"
+          }
+        ],
+        "previous_version": "8.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-doi/compare/v8.0.0...v9.0.0a1"
+      },
+      "oarepo-formats": {
+        "version": "2.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "4755fb13c0d3189b9fc7ba20ce6be86263a69545",
+            "message": "Oarepo 15 dep update (#6)"
+          },
+          {
+            "commit": "a39d7b276f47e2534cc143889c4d70c812bae6bc",
+            "message": "Bump version from 1.x to 2.0.0a1 (#5)"
+          },
+          {
+            "commit": "3422b2f1b1aba236d2a3e2518946081aed99ad8b",
+            "message": "[skip ci] Bump version to v1.1.0"
+          }
+        ],
+        "previous_version": "1.1.0",
+        "github_url": "https://github.com/oarepo/oarepo-formats/compare/v1.1.0...v2.0.0a1"
+      },
+      "oarepo-glitchtip": {
+        "version": "2.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "20a962594ee613df0c4b62f2e08fba43e7419e6d",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "248bbf84aa78f8b8e2d159621c72c0cff1a4cc1c",
+            "message": "Bump version from 1.x to 2.0.0a1"
+          },
+          {
+            "commit": "880f9cf5b7c228237a9efe6402b8cbb12023177d",
+            "message": "[skip ci] Bump version to v1.3.1"
+          }
+        ],
+        "previous_version": "1.3.1",
+        "github_url": "https://github.com/oarepo/oarepo-glitchtip/compare/v1.3.1...v2.0.0a1"
+      },
+      "oarepo-invenio-typing-stubs": {
+        "version": "0.1.47",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "0.1.47"
+      },
+      "oarepo-kerberos": {
+        "version": "1.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "9d6d748122ec15bc348caa8eb268b01559b445e8",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "484e78be3b6a90c6d95e834aeb8090df673503b5",
+            "message": "Bump version from 0.x to 1.0.0a1"
+          },
+          {
+            "commit": "19acdc4ff6ca25d8567a5c46b35614fd700ffecb",
+            "message": "[skip ci] Bump version to v0.2.0"
+          }
+        ],
+        "previous_version": "0.2.0",
+        "github_url": "https://github.com/oarepo/oarepo-kerberos/compare/v0.2.0...v1.0.0a1"
+      },
+      "oarepo-model": {
+        "version": "8.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "adf2e7c3a9a1b85dfec375bd009fdfbedd0f3440",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "0cf29e358f665a0e77e0aca677e63d43d14d07b2",
+            "message": "Bump version from 7.0.0 to 8.0.0a1"
+          }
+        ],
+        "previous_version": "7.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-model/compare/v7.0.0...v8.0.0a1"
+      },
+      "oarepo-oai-pmh-harvester": {
+        "version": "10.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "ea2f88e7a6ebd9aeb948e7ccd4bc1f7acf864e33",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "cb6863071a785b3dcaed59913a4bfd06102603da",
+            "message": "Bump version from 9.x to 10.0.0a1"
+          },
+          {
+            "commit": "154530cbe2c42ac66f575b254266c53cefbac197",
+            "message": "[skip ci] Bump version to v9.6.1"
+          }
+        ],
+        "previous_version": "9.6.1",
+        "github_url": "https://github.com/oarepo/oarepo-oai-pmh-harvester/compare/v9.6.1...v10.0.0a1"
+      },
+      "oarepo-oidc-einfra": {
+        "version": "10.0.0a2",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "814d13e7dec90babca9af8d174628b61a2d0a34c",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "c4b247e4b39830c1df6819f0b5ecf047250a9251",
+            "message": "removed erroneously commited local deps"
+          },
+          {
+            "commit": "bbda41beaa35f05b723751ede90821c9fa57d526",
+            "message": "feat: Parsing and validating entitlement suffixes"
+          },
+          {
+            "commit": "76f957dedfc7198e60962c7dc5c2054f7d8470f2",
+            "message": "suffix -> issuer"
+          },
+          {
+            "commit": "da7b140a9ddba815a9f66da12691f9086021e83f",
+            "message": "fix: suffix -> issuer"
+          },
+          {
+            "commit": "dcd88f79aedee7861ed4a5b1d6ca301ba99b6953",
+            "message": "Bump version from 9.0.0 to 10.0.0a1"
+          }
+        ],
+        "previous_version": "9.1.0",
+        "github_url": "https://github.com/oarepo/oarepo-oidc-einfra/compare/v9.1.0...v10.0.0a2"
+      },
+      "oarepo-previewer": {
+        "version": "2.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "412f0f906e631acee6abf7c81f10976b881dbb6c",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "7d667433dc8a48b85c5898c57ab806900d368e96",
+            "message": "Bump version from 1.0.0 to 2.0.0a1"
+          },
+          {
+            "commit": "ec9303e1064011da6e08a9dfc648cffeaf6849e2",
+            "message": "[skip ci] Bump version to v1.0.2"
+          }
+        ],
+        "previous_version": "1.0.2",
+        "github_url": "https://github.com/oarepo/oarepo-previewer/compare/v1.0.2...v2.0.0a1"
+      },
+      "oarepo-rdm": {
+        "version": "11.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "66f3bd2d6b37b238c88f175688fd8987d070bc62",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "e081719ee738a8ca6c7ae6ff1f1a973fbad1e259",
+            "message": "removed local dependencies"
+          },
+          {
+            "commit": "92d5c15e6973267daaf678ead21dc439339ae170",
+            "message": "removed local dependencies"
+          },
+          {
+            "commit": "c60afcd001b1cbfce230325efce4673312c24c3b",
+            "message": "Bump version from 10.0.0 to 11.0.0a1"
+          }
+        ],
+        "previous_version": "10.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-rdm/compare/v10.0.0...v11.0.0a1"
+      },
+      "oarepo-related-resources": {
+        "version": "8.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "371f18688e75a3e30deec3827962e43d80141c68",
+            "message": "updated dependencies for oarepo 15 (#24)"
+          },
+          {
+            "commit": "0eac45a3a819b82772ee1b01b36627ff463ff705",
+            "message": "Bump version from 7.0.0 to 8.0.0a1 (#22)"
+          }
+        ],
+        "previous_version": "7.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-related-resources/compare/v7.0.0...v8.0.0a1"
+      },
+      "oarepo-requests": {
+        "version": "12.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "1e33b3e63d1b5a8e320f81cdf38b79d7e6f1577e",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "5e90434fb4fea1ca3ef12f376b658326cdbe442f",
+            "message": "removed local deps"
+          },
+          {
+            "commit": "9713f5f4c1d3c2aad2bc94086fc9147f941687b0",
+            "message": "lint temporarily skipped"
+          },
+          {
+            "commit": "23e987c94d7a553ad308ed155139f97ce533f12a",
+            "message": "Bump version from 11.0.0 to 12.0.0a1"
+          }
+        ],
+        "previous_version": "11.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-requests/compare/v11.0.0...v12.0.0a1"
+      },
+      "oarepo-runtime": {
+        "version": "9.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "892ac2c4cdc92edd84ca94290d7835efaeb1ee3e",
+            "message": "dependencies update and test change reflecting upstream"
+          },
+          {
+            "commit": "be3f71a3e9b720eb94157ecb6957ffdfdc6b905f",
+            "message": "Bump version from 8.0.0 to 9.0.0a1"
+          }
+        ],
+        "previous_version": "8.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-runtime/compare/v8.0.0...v9.0.0a1"
+      },
+      "oarepo-theme": {
+        "version": "8.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "ac154217c1e7d318ed47a5591b9248d2ea024e16",
+            "message": "updated dependencies for oarepo-15"
+          },
+          {
+            "commit": "1c75b1ad42cbcf8e2a0e5284fe72194c898ef9e3",
+            "message": "Bump version from 7.0.0 to 8.0.0a1"
+          }
+        ],
+        "previous_version": "7.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-theme/compare/v7.0.0...v8.0.0a1"
+      },
+      "oarepo-ui": {
+        "version": "15.0.0a3",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "4626ba49a678477a972b1dfe8053dd67ebd5838d",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "f5218a46c453ba8e073fa5106cd082472ff222df",
+            "message": "[skip ci] Bump version to v15.0.0a2"
+          },
+          {
+            "commit": "96b1434910f0f84c276fa350e2b875ae48bc14bc",
+            "message": "feat(forms): type EDTF dates into the date pickers"
+          },
+          {
+            "commit": "9497ce7874d49d37ee8ca9385f44408be4fb6068",
+            "message": "fix(forms): review fixes for typed EDTF dates"
+          },
+          {
+            "commit": "11994e739828ee63f3c5391f091d6b122d726862",
+            "message": "feat: add default validation error handler for UI resources"
+          },
+          {
+            "commit": "9dcc3301ad228db62544541c9afea741d008024f",
+            "message": "feat: move auto scroll list from ccmm_invenio"
+          },
+          {
+            "commit": "764e94a53d8750689ae106c8b9ada3bf5296e134",
+            "message": "Bump version from 14.0.0 to 15.0.0a1"
+          }
+        ],
+        "previous_version": "14.2.0",
+        "github_url": "https://github.com/oarepo/oarepo-ui/compare/v14.2.0...v15.0.0a3"
+      },
+      "oarepo-vocabularies": {
+        "version": "12.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "4a81f5c87313a883b832354d712b30f4ac4edec9",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "2a4cdc7fc24cada7854a220fe1dd9e3881ebe55d",
+            "message": "removed local dependency"
+          },
+          {
+            "commit": "544938befdb6fb01ad03dbcf05487453e06a5c58",
+            "message": "linter fixes"
+          },
+          {
+            "commit": "9d685b448ee41cbba6e1154c926e99b4f3e5637f",
+            "message": "Bump version from 11.0.0 to 12.0.0a1"
+          }
+        ],
+        "previous_version": "11.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-vocabularies/compare/v11.0.0...v12.0.0a1"
+      },
+      "oarepo-workflows": {
+        "version": "10.0.0a1",
+        "breaking": true,
+        "changes": [
+          {
+            "commit": "44d25b715647f4134429ac9eb9216719d8f33bb8",
+            "message": "auto_request_need removed"
+          },
+          {
+            "commit": "6923efa21da0928b2e77330248b4cd55adf119af",
+            "message": "format"
+          },
+          {
+            "commit": "99f773cd517892b16f8be31fa7ae3e088dbb89c6",
+            "message": "updated dependencies for oarepo 15"
+          },
+          {
+            "commit": "09370cdbdb57aa82c53da82da9a8458a2239aba0",
+            "message": "Bump version from 9.0.0 to 10.0.0a1"
+          }
+        ],
+        "previous_version": "9.0.0",
+        "github_url": "https://github.com/oarepo/oarepo-workflows/compare/v9.0.0...v10.0.0a1"
+      }
+    },
+    "created": "2026-12-04T13:25:13.055539+00:00"
+  },
+  {
     "version": "8.3.0",
     "breaking": false,
     "packages": {
