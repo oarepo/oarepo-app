@@ -1,6 +1,6 @@
 [project]
 name = "oarepo-app"
-version = "9.0.0rc1"
+version = "9.0.0rc2"
 description = "Add your description here"
 readme = "README.md"
 authors = [
@@ -58,12 +58,6 @@ tests = [
     "oarepo[tests]>=15.0.0b10.dev0,<16.0.0",
     "pytest-oarepo>=8.0.1a1,<9.0.0",
 ]
-ark = [
-    "oarepo-ark==2.0.0a1"
-]
-antivirus = [
-    "oarepo-antivirus==2.0.0a1"
-]
 production = [
     "oarepo[s3]==15.0.0b10.dev0+2.rdm.15.0.0b10.dev0",
     "marshmallow-i18n-messages==0.4.1",
@@ -96,6 +90,12 @@ oaipmh-harvester = [
 ]
 llm = [
     "oarepo-checks==4.0.0a1",
+]
+ark = [
+    "oarepo-ark==2.0.0a1",
+]
+antivirus = [
+    "oarepo-antivirus==2.0.0a1",
 ]
 
 [project.entry-points."invenio_config.module"]

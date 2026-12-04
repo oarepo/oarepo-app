@@ -2,11 +2,24 @@
 
 ## Contents
 
+- [9.0.0rc2](#900rc2)
 - [9.0.0rc1](#900rc1)
 - [8.3.0](#830)
 - [8.2.0](#820)
 - [8.1.0](#810)
-- [8.0.1](#801)
+
+---
+
+## 9.0.0rc2
+
+Released: **December 4, 2026 at 13:36 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 9.0.0rc2
+[9.0.0rc1 → 9.0.0rc2](https://github.com/oarepo/oarepo-app/compare/v9.0.0rc1...v9.0.0rc2)
+
+- [`95eb7887`](https://github.com/oarepo/oarepo-app/commit/95eb7887d746a7f60d5733e2bdb1f18c355e7517) fix: release notes limit
 
 ---
 
