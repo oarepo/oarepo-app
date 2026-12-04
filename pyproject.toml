@@ -55,7 +55,8 @@ development = [
     "oarepo-kerberos>=1.0.0a1,<2.0.0",
 ]
 tests = [
-    "oarepo[tests]>=15.0.0a1,<16.0.0"
+    "oarepo[tests]>=15.0.0a1,<16.0.0",
+    "pytest-oarepo>=8.0.0a1,<9.0.0",
 ]
 ark = [
 ]
