@@ -26,6 +26,8 @@ SECTION_MAPPING_TABLE = {
     "ccmm-development": "ccmm",
     "oaipmh-harvester-development": "oaipmh-harvester",
     "llm-development": "llm",
+    "ark-development": "ark",
+    "antivirus-development": "antivirus",
 }
 
 
