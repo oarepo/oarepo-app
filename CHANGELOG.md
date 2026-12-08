@@ -2,11 +2,61 @@
 
 ## Contents
 
+- [8.3.1](#831)
 - [8.3.0](#830)
 - [8.2.0](#820)
 - [8.1.0](#810)
 - [8.0.1](#801)
-- [8.0.0](#800)
+
+---
+
+## 8.3.1
+
+Released: **December 8, 2026 at 16:12 UTC**
+
+### Updated packages
+
+#### `ccmm-invenio` 2.6.4
+[2.6.3 → 2.6.4](https://github.com/nrp-cz/ccmm-invenio/compare/v2.6.3...v2.6.4)
+
+- [`01da9823`](https://github.com/nrp-cz/ccmm-invenio/commit/01da98231fba0db2744ba582d4fd40a9edff51dc) fix: add props to all agent roles (#116)
+- [`959b4e78`](https://github.com/nrp-cz/ccmm-invenio/commit/959b4e788d43a955ce8d88c6270b472e9ea3a306) Revert "fix: add props to all agent roles"
+- [`515150a8`](https://github.com/nrp-cz/ccmm-invenio/commit/515150a8880d129e2e00f1794c67b59b0594df92) fix: add props to all agent roles
+- [`679e84ce`](https://github.com/nrp-cz/ccmm-invenio/commit/679e84ce37525cac3cea0580a02aa92f407a63f1) [skip ci] Bump version to v2.6.3
+
+#### `oarepo-app` 8.3.1
+[8.3.0 → 8.3.1](https://github.com/oarepo/oarepo-app/compare/v8.3.0...v8.3.1)
+
+
+#### `oarepo-doi` 8.0.1
+[8.0.0 → 8.0.1](https://github.com/oarepo/oarepo-doi/compare/v8.0.0...v8.0.1)
+
+- [`d5b587a8`](https://github.com/oarepo/oarepo-doi/commit/d5b587a88baa73e597fe2250bc54922f29799e4e) fix: dont look up the * community when update
+- [`d241a6fa`](https://github.com/oarepo/oarepo-doi/commit/d241a6fa3276dacb10817ed35f89428348278eda) fix: dont allow changing slug during update
+- [`43502b75`](https://github.com/oarepo/oarepo-doi/commit/43502b754863381e5a8fd624866bcc760a0774a3) fix: tests
+- [`14015087`](https://github.com/oarepo/oarepo-doi/commit/140150870a3c2db0b946253ee2e921cc5d1c3b24) codecov: add tests
+- [`165b6dc0`](https://github.com/oarepo/oarepo-doi/commit/165b6dc0806ae18b6597ee4beb104b69ba098ab4) codecov: test api
+- [`68bc7936`](https://github.com/oarepo/oarepo-doi/commit/68bc7936a4097a63ab0d24ad65dbf3d10d588612) fix: test
+- [`74827f6c`](https://github.com/oarepo/oarepo-doi/commit/74827f6c841f2920ebcad7d5bdb09afdf601ba21) fix: lint
+- [`75d8e486`](https://github.com/oarepo/oarepo-doi/commit/75d8e4864eb6a102e6a965b1d425374858c4f2f2) docs: add community doi record desrciption
+
+#### `oarepo-oai-pmh-harvester` 9.6.2
+[9.6.1 → 9.6.2](https://github.com/oarepo/oarepo-oai-pmh-harvester/compare/v9.6.1...v9.6.2)
+
+- [`83135926`](https://github.com/oarepo/oarepo-oai-pmh-harvester/commit/83135926b07d2de46c75cb89cfbe5b41f023be36) feat: preserve harvest managers when loading fixtures
+- [`154530cb`](https://github.com/oarepo/oarepo-oai-pmh-harvester/commit/154530cbe2c42ac66f575b254266c53cefbac197) [skip ci] Bump version to v9.6.1
+
+#### `oarepo-runtime` 8.0.2
+[8.0.0 → 8.0.2](https://github.com/oarepo/oarepo-runtime/compare/v8.0.0...v8.0.2)
+
+- [`c80446f2`](https://github.com/oarepo/oarepo-runtime/commit/c80446f292e630a9e34464b15c260a229f552ab5) fix: extra fields dropped in post process
+- [`bad040b6`](https://github.com/oarepo/oarepo-runtime/commit/bad040b6250127eb45b50b72a1a3e68c6af80748) [skip ci] Bump version to v8.0.1
+
+#### `oarepo-ui` 14.2.1
+[14.2.0 → 14.2.1](https://github.com/oarepo/oarepo-ui/compare/v14.2.0...v14.2.1)
+
+- [`bc766f80`](https://github.com/oarepo/oarepo-ui/commit/bc766f808e005c7cf7d613e5e02c5b6d64f878c6) fix: publish was prevented on warnings from invenio-checks
+- [`c87e2ba2`](https://github.com/oarepo/oarepo-ui/commit/c87e2ba24f777e444fb7e72bcb7f63055da78cbe) [skip ci] Bump version to v14.2.0
 
 ---
 
