@@ -1,6 +1,6 @@
 [project]
 name = "oarepo-app"
-version = "8.3.0"
+version = "8.3.1"
 description = "Add your description here"
 readme = "README.md"
 authors = [
@@ -19,7 +19,7 @@ ccmm-development = [
     "ccmm-invenio>=2.0.0,<3.0.0",
 ]
 oaipmh-harvester-development = [
-    "oarepo-oai-pmh-harvester>=9.6.1,<10.0.0",
+    "oarepo-oai-pmh-harvester>=9.6.2,<10.0.0",
 ]
 llm-development = [
     "oarepo-checks>=3.0.0,<4.0.0",
@@ -42,12 +42,12 @@ development = [
     "oarepo-oidc-einfra>=9.1.0,<10.0.0",
     "oarepo-rdm>=10.0.0,<11.0.0",
     "oarepo-requests>=11.0.0,<12.0.0",
-    "oarepo-runtime>=8.0.0,<9.0.0",
+    "oarepo-runtime>=8.0.2,<9.0.0",
     "oarepo-theme>=7.0.0,<8.0.0",
-    "oarepo-ui>=14.2.0,<15.0.0",
+    "oarepo-ui>=14.2.1,<15.0.0",
     "oarepo-vocabularies>=11.0.0,<12.0.0",
     "oarepo-workflows>=9.0.0,<10.0.0",
-    "oarepo-doi>=8.0.0,<9.0.0",
+    "oarepo-doi>=8.0.1,<9.0.0",
     "oarepo-related-resources>=7.0.0,<8.0.0",
     "oarepo-previewer>=1.0.2,<2.0.0",
     "oarepo-formats>=1.1.0,<2.0.0",
@@ -79,12 +79,12 @@ production = [
     "oarepo-oidc-einfra==9.1.0",
     "oarepo-rdm==10.0.0",
     "oarepo-requests==11.0.0",
-    "oarepo-runtime==8.0.0",
+    "oarepo-runtime==8.0.2",
     "oarepo-theme==7.0.0",
-    "oarepo-ui==14.2.0",
+    "oarepo-ui==14.2.1",
     "oarepo-vocabularies==11.0.0",
     "oarepo-workflows==9.0.0",
-    "oarepo-doi==8.0.0",
+    "oarepo-doi==8.0.1",
     "oarepo-related-resources==7.0.0",
     "oarepo-previewer==1.0.2",
     "oarepo-formats==1.1.0",
@@ -92,10 +92,10 @@ production = [
     "oarepo-kerberos==0.2.0",
 ]
 ccmm = [
-    "ccmm-invenio==2.6.3",
+    "ccmm-invenio==2.6.4",
 ]
 oaipmh-harvester = [
-    "oarepo-oai-pmh-harvester==9.6.1",
+    "oarepo-oai-pmh-harvester==9.6.2",
 ]
 llm = [
     "oarepo-checks==3.0.0",
