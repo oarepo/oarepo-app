@@ -2,11 +2,36 @@
 
 ## Contents
 
+- [8.3.2](#832)
 - [8.3.1](#831)
 - [8.3.0](#830)
 - [8.2.0](#820)
 - [8.1.0](#810)
-- [8.0.1](#801)
+
+---
+
+## 8.3.2
+
+Released: **December 10, 2026 at 09:28 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 8.3.2
+[8.3.1 → 8.3.2](https://github.com/oarepo/oarepo-app/compare/v8.3.1...v8.3.2)
+
+- [`f6bdc549`](https://github.com/oarepo/oarepo-app/commit/f6bdc54979339faa0507a95b47a62e2f41dc2b38) fix: using correct ref name instead of the default branch
+
+#### `oarepo-config` 3.1.1
+[3.1.0 → 3.1.1](https://github.com/oarepo/oarepo-config/compare/v3.1.0...v3.1.1)
+
+- [`52793e8b`](https://github.com/oarepo/oarepo-config/commit/52793e8b678c85f412a2c3c7cf547641b0313c4a) fix: default jobs logging level
+- [`49f36cf3`](https://github.com/oarepo/oarepo-config/commit/49f36cf33cb54f6a65e939edfa954b6a7b695e42) [skip ci] Bump version to v3.1.0
+
+#### `oarepo-runtime` 8.0.3
+[8.0.2 → 8.0.3](https://github.com/oarepo/oarepo-runtime/compare/v8.0.2...v8.0.3)
+
+- [`8288c7d2`](https://github.com/oarepo/oarepo-runtime/commit/8288c7d24d9128b99c1b34722cadd8cd4acae0f0) fix: removed pkg_resources
+- [`08385dd7`](https://github.com/oarepo/oarepo-runtime/commit/08385dd7b68f5a21816c9bdec0ff20eeead5faa0) [skip ci] Bump version to v8.0.2
 
 ---
 
