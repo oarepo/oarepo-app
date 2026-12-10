@@ -2,11 +2,60 @@
 
 ## Contents
 
+- [9.0.0rc3](#900rc3)
 - [9.0.0rc2](#900rc2)
 - [9.0.0rc1](#900rc1)
 - [8.3.0](#830)
 - [8.2.0](#820)
-- [8.1.0](#810)
+
+---
+
+## 9.0.0rc3
+
+Released: **December 10, 2026 at 09:21 UTC**
+
+### Updated packages
+
+#### `ccmm-invenio` 3.0.0a2
+[3.0.0a1 → 3.0.0a2](https://github.com/nrp-cz/ccmm-invenio/compare/v3.0.0a1...v3.0.0a2)
+
+- [`debf7523`](https://github.com/nrp-cz/ccmm-invenio/commit/debf75239488bb6d4ba0a31a7a9c7dca3a0d2eb1) fix: use drag-ghost class instead of hidden for dragged related resource (#114)
+- [`7c9e3ff7`](https://github.com/nrp-cz/ccmm-invenio/commit/7c9e3ff7920143901e1ec05506d1e1eea2d5ea9e) removed react ref (#113)
+
+#### `oarepo-app` 9.0.0rc3
+[9.0.0rc2 → 9.0.0rc3](https://github.com/oarepo/oarepo-app/compare/v9.0.0rc2...v9.0.0rc3)
+
+- [`f7a1641e`](https://github.com/oarepo/oarepo-app/commit/f7a1641e928609f08d8985e6a1b59307d7fc02cc) fix: using correct ref name instead of the default branch
+
+#### `oarepo-config` 4.0.0a3
+[4.0.0a2 → 4.0.0a3](https://github.com/oarepo/oarepo-config/compare/v4.0.0a2...v4.0.0a3)
+
+- [`f43bf167`](https://github.com/oarepo/oarepo-config/commit/f43bf167c7193ec91c15298251aca948e7d7933a) fix: default jobs logging level
+- [`c7bbfdba`](https://github.com/oarepo/oarepo-config/commit/c7bbfdba7dd388de3e245b6faa95b46c5dd0e069) [skip ci] Bump version to v4.0.0a2
+
+#### `oarepo-runtime` 9.0.0a3
+[9.0.0a1 → 9.0.0a3](https://github.com/oarepo/oarepo-runtime/compare/v9.0.0a1...v9.0.0a3)
+
+- [`e20d0992`](https://github.com/oarepo/oarepo-runtime/commit/e20d099220f1b502665652a642d1ce705f2fb349) fix: removed pkg_resources
+- [`f57abcc0`](https://github.com/oarepo/oarepo-runtime/commit/f57abcc08796fc63eb437108995f340fe145294e) [skip ci] Bump version to v9.0.0a2
+- [`d9c11a5c`](https://github.com/oarepo/oarepo-runtime/commit/d9c11a5cd7de97774e06f705cef3eaea78d41c1b) fix: extra fields dropped in post process
+
+#### `oarepo-ui` 15.0.0a5
+[15.0.0a3 → 15.0.0a5](https://github.com/oarepo/oarepo-ui/compare/v15.0.0a3...v15.0.0a5)
+
+- [`8986fb1e`](https://github.com/oarepo/oarepo-ui/commit/8986fb1ecba1a765cd573fd4b38101f43409dec0) fix: use drag-ghost class instead of hidden on dragged creatibutor item
+- [`a7a161fd`](https://github.com/oarepo/oarepo-ui/commit/a7a161fd8e5948500bd21bd6c0698f1d45f2ad89) Removed react ref
+- [`d2ad5dc6`](https://github.com/oarepo/oarepo-ui/commit/d2ad5dc640d2d32704ddcdc03b717917c9159b95) [skip ci] Bump version to v15.0.0a4
+- [`0157855b`](https://github.com/oarepo/oarepo-ui/commit/0157855b8b300375ec0881494b08df6443ab09cc) fix: publish was prevented on warnings from invenio-checks
+- [`e1af48f7`](https://github.com/oarepo/oarepo-ui/commit/e1af48f7b3eeccb7b534980b2690c2cc0c9607fd) feat: implement show more/less jinjax component
+- [`9853382e`](https://github.com/oarepo/oarepo-ui/commit/9853382e7e68f3a128d0da2063beaa0ec06cc9e0) fix: remove group
+- [`c584108d`](https://github.com/oarepo/oarepo-ui/commit/c584108df97a4baf561e525231dd071c64a3116e) feat: simplify usage by accepting only value property which can be either text or list of values
+- [`44cea29c`](https://github.com/oarepo/oarepo-ui/commit/44cea29c156333134438805d62d2e261f6987e52) [skip ci] Bump version to v15.0.0a3
+
+#### `oarepo-vocabularies` 12.0.0a2
+[12.0.0a1 → 12.0.0a2](https://github.com/oarepo/oarepo-vocabularies/compare/v12.0.0a1...v12.0.0a2)
+
+- [`ff3fe4f1`](https://github.com/oarepo/oarepo-vocabularies/commit/ff3fe4f1f467e104b79e6eeef5cc5dab7cc37af2) Removed react ref
 
 ---
 
