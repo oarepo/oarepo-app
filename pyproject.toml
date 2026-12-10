@@ -1,6 +1,6 @@
 [project]
 name = "oarepo-app"
-version = "9.0.0rc2"
+version = "9.0.0rc3"
 description = "Add your description here"
 readme = "README.md"
 authors = [
@@ -33,7 +33,7 @@ antivirus-development = [
 development = [
     "oarepo[s3]>=15.0.0b10.dev0,<16.0.0",
     "marshmallow-i18n-messages>=0.1.0,<1.0.0",
-    "oarepo-config>=4.0.0a2,<5.0.0",
+    "oarepo-config>=4.0.0a3,<5.0.0",
     "oarepo-communities>=15.0.0a1,<16.0.0",
     "oarepo-dashboard>=10.0.0a1,<11.0.0",
     "oarepo-glitchtip>=2.0.0a1,<3.0.0",
@@ -42,10 +42,10 @@ development = [
     "oarepo-oidc-einfra>=10.0.0a2,<11.0.0",
     "oarepo-rdm>=11.0.0a1,<12.0.0",
     "oarepo-requests>=12.0.0a1,<13.0.0",
-    "oarepo-runtime>=9.0.0a1,<10.0.0",
+    "oarepo-runtime>=9.0.0a3,<10.0.0",
     "oarepo-theme>=8.0.0a1,<9.0.0",
-    "oarepo-ui>=15.0.0a3,<16.0.0",
-    "oarepo-vocabularies>=12.0.0a1,<13.0.0",
+    "oarepo-ui>=15.0.0a5,<16.0.0",
+    "oarepo-vocabularies>=12.0.0a2,<13.0.0",
     "oarepo-workflows>=10.0.0a1,<11.0.0",
     "oarepo-doi>=9.0.0a1,<10.0.0",
     "oarepo-related-resources>=8.0.0a1,<9.0.0",
@@ -61,7 +61,7 @@ tests = [
 production = [
     "oarepo[s3]==15.0.0b10.dev0+2.rdm.15.0.0b10.dev0",
     "marshmallow-i18n-messages==0.4.1",
-    "oarepo-config==4.0.0a2",
+    "oarepo-config==4.0.0a3",
     "oarepo-communities==15.0.0a1",
     "oarepo-dashboard==10.0.0a1",
     "oarepo-glitchtip==2.0.0a1",
@@ -70,10 +70,10 @@ production = [
     "oarepo-oidc-einfra==10.0.0a2",
     "oarepo-rdm==11.0.0a1",
     "oarepo-requests==12.0.0a1",
-    "oarepo-runtime==9.0.0a1",
+    "oarepo-runtime==9.0.0a3",
     "oarepo-theme==8.0.0a1",
-    "oarepo-ui==15.0.0a3",
-    "oarepo-vocabularies==12.0.0a1",
+    "oarepo-ui==15.0.0a5",
+    "oarepo-vocabularies==12.0.0a2",
     "oarepo-workflows==10.0.0a1",
     "oarepo-doi==9.0.0a1",
     "oarepo-related-resources==8.0.0a1",
@@ -83,7 +83,7 @@ production = [
     "oarepo-kerberos==1.0.0a1",
 ]
 ccmm = [
-    "ccmm-invenio==3.0.0a1",
+    "ccmm-invenio==3.0.0a2",
 ]
 oaipmh-harvester = [
     "oarepo-oai-pmh-harvester==10.0.0a1",

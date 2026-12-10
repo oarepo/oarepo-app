@@ -1,5 +1,554 @@
 [
   {
+    "version": "9.0.0rc3",
+    "breaking": false,
+    "packages": {
+      "ccmm-invenio": {
+        "version": "3.0.0a2",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "debf75239488bb6d4ba0a31a7a9c7dca3a0d2eb1",
+            "message": "fix: use drag-ghost class instead of hidden for dragged related resource (#114)"
+          },
+          {
+            "commit": "7c9e3ff7920143901e1ec05506d1e1eea2d5ea9e",
+            "message": "removed react ref (#113)"
+          }
+        ],
+        "previous_version": "3.0.0a1",
+        "github_url": "https://github.com/nrp-cz/ccmm-invenio/compare/v3.0.0a1...v3.0.0a2"
+      },
+      "invenio-access": {
+        "version": "7.2.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "7.2.0"
+      },
+      "invenio-accounts": {
+        "version": "10.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "10.0.0"
+      },
+      "invenio-administration": {
+        "version": "8.1.0+oarepo.1.ul54jkzk5m46usbe",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "8.1.0+oarepo.1.ul54jkzk5m46usbe"
+      },
+      "invenio-app": {
+        "version": "3.2.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "3.2.1"
+      },
+      "invenio-app-rdm": {
+        "version": "15.0.0b10.dev0+oarepo.1.664d5wwmzjib3qzg",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "15.0.0b10.dev0+oarepo.1.664d5wwmzjib3qzg"
+      },
+      "invenio-assets": {
+        "version": "4.2.9",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.2.9"
+      },
+      "invenio-audit-logs": {
+        "version": "5.2.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "5.2.0"
+      },
+      "invenio-banners": {
+        "version": "9.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "9.0.0"
+      },
+      "invenio-base": {
+        "version": "2.4.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.4.1"
+      },
+      "invenio-cache": {
+        "version": "3.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "3.0.2"
+      },
+      "invenio-celery": {
+        "version": "2.2.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.2.1"
+      },
+      "invenio-checks": {
+        "version": "13.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "13.0.0"
+      },
+      "invenio-collections": {
+        "version": "11.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "11.0.0"
+      },
+      "invenio-communities": {
+        "version": "30.0.2+oarepo.1.m2y2ze2t3bihytbz",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "30.0.2+oarepo.1.m2y2ze2t3bihytbz"
+      },
+      "invenio-config": {
+        "version": "1.1.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.1.1"
+      },
+      "invenio-db": {
+        "version": "2.7.0+oarepo.1.dlg32qv7l545cy2f",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.7.0+oarepo.1.dlg32qv7l545cy2f"
+      },
+      "invenio-drafts-resources": {
+        "version": "12.0.0+oarepo.1.e3v6d67mzlwuve5v",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "12.0.0+oarepo.1.e3v6d67mzlwuve5v"
+      },
+      "invenio-files-rest": {
+        "version": "6.2.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.2.0"
+      },
+      "invenio-formatter": {
+        "version": "5.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "5.0.3"
+      },
+      "invenio-i18n": {
+        "version": "4.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.3"
+      },
+      "invenio-indexer": {
+        "version": "6.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.0.2"
+      },
+      "invenio-jobs": {
+        "version": "12.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "12.0.2"
+      },
+      "invenio-jsonschemas": {
+        "version": "2.1.1+oarepo.1.dcdcs7yhenkuvvwt",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.1.1+oarepo.1.dcdcs7yhenkuvvwt"
+      },
+      "invenio-logging": {
+        "version": "4.3.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.3.1"
+      },
+      "invenio-mail": {
+        "version": "2.3.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.3.2"
+      },
+      "invenio-notifications": {
+        "version": "2.0.2+oarepo.1.lb3pw6u67cohtvlj",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.2+oarepo.1.lb3pw6u67cohtvlj"
+      },
+      "invenio-oaipmh-scythe": {
+        "version": "0.13.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "0.13.0"
+      },
+      "invenio-oaiserver": {
+        "version": "6.0.3+oarepo.1.momq7enwmswvfzv3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.0.3+oarepo.1.momq7enwmswvfzv3"
+      },
+      "invenio-oauth2server": {
+        "version": "6.2.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.2.0"
+      },
+      "invenio-oauthclient": {
+        "version": "9.3.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "9.3.0"
+      },
+      "invenio-pages": {
+        "version": "11.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "11.0.0"
+      },
+      "invenio-pidstore": {
+        "version": "4.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.3"
+      },
+      "invenio-previewer": {
+        "version": "7.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "7.0.0"
+      },
+      "invenio-queues": {
+        "version": "1.0.4",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.0.4"
+      },
+      "invenio-rdm-records": {
+        "version": "38.1.0+oarepo.1.mqwpk2itgzblzv76",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "38.1.0+oarepo.1.mqwpk2itgzblzv76"
+      },
+      "invenio-records": {
+        "version": "6.2.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.2.0"
+      },
+      "invenio-records-files": {
+        "version": "4.0.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.1"
+      },
+      "invenio-records-permissions": {
+        "version": "4.1.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.1.0"
+      },
+      "invenio-records-resources": {
+        "version": "11.2.0+oarepo.1.l2qp2l4cjkjoxyvd",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "11.2.0+oarepo.1.l2qp2l4cjkjoxyvd"
+      },
+      "invenio-records-rest": {
+        "version": "6.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.0.2"
+      },
+      "invenio-records-ui": {
+        "version": "5.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "5.0.3"
+      },
+      "invenio-requests": {
+        "version": "16.1.0+oarepo.1.54aayv5s6ydrai2k",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "16.1.0+oarepo.1.54aayv5s6ydrai2k"
+      },
+      "invenio-rest": {
+        "version": "4.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.2"
+      },
+      "invenio-s3": {
+        "version": "6.1.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.1.0"
+      },
+      "invenio-search": {
+        "version": "3.1.3+oarepo.2.ju5trmidvmah5tjo",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "3.1.3+oarepo.2.ju5trmidvmah5tjo"
+      },
+      "invenio-search-ui": {
+        "version": "6.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.0.0"
+      },
+      "invenio-sitemap": {
+        "version": "1.0.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.0.1"
+      },
+      "invenio-stats": {
+        "version": "7.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "7.0.2"
+      },
+      "invenio-theme": {
+        "version": "5.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "5.0.3"
+      },
+      "invenio-userprofiles": {
+        "version": "7.1.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "7.1.0"
+      },
+      "invenio-users-resources": {
+        "version": "14.1.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "14.1.0"
+      },
+      "invenio-vocabularies": {
+        "version": "15.0.1+oarepo.1.ymkvah3apnzdbggw",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "15.0.1+oarepo.1.ymkvah3apnzdbggw"
+      },
+      "oarepo-antivirus": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-app": {
+        "version": "9.0.0rc3",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "f7a1641e928609f08d8985e6a1b59307d7fc02cc",
+            "message": "fix: using correct ref name instead of the default branch"
+          }
+        ],
+        "previous_version": "9.0.0rc2",
+        "github_url": "https://github.com/oarepo/oarepo-app/compare/v9.0.0rc2...v9.0.0rc3"
+      },
+      "oarepo-ark": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-checks": {
+        "version": "4.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.0a1"
+      },
+      "oarepo-communities": {
+        "version": "15.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "15.0.0a1"
+      },
+      "oarepo-config": {
+        "version": "4.0.0a3",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "f43bf167c7193ec91c15298251aca948e7d7933a",
+            "message": "fix: default jobs logging level"
+          },
+          {
+            "commit": "c7bbfdba7dd388de3e245b6faa95b46c5dd0e069",
+            "message": "[skip ci] Bump version to v4.0.0a2"
+          }
+        ],
+        "previous_version": "4.0.0a2",
+        "github_url": "https://github.com/oarepo/oarepo-config/compare/v4.0.0a2...v4.0.0a3"
+      },
+      "oarepo-dashboard": {
+        "version": "10.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "10.0.0a1"
+      },
+      "oarepo-doi": {
+        "version": "9.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "9.0.0a1"
+      },
+      "oarepo-formats": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-glitchtip": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-invenio-typing-stubs": {
+        "version": "0.1.47",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "0.1.47"
+      },
+      "oarepo-kerberos": {
+        "version": "1.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.0.0a1"
+      },
+      "oarepo-model": {
+        "version": "8.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "8.0.0a1"
+      },
+      "oarepo-oai-pmh-harvester": {
+        "version": "10.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "10.0.0a1"
+      },
+      "oarepo-oidc-einfra": {
+        "version": "10.0.0a2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "10.0.0a2"
+      },
+      "oarepo-previewer": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-rdm": {
+        "version": "11.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "11.0.0a1"
+      },
+      "oarepo-related-resources": {
+        "version": "8.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "8.0.0a1"
+      },
+      "oarepo-requests": {
+        "version": "12.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "12.0.0a1"
+      },
+      "oarepo-runtime": {
+        "version": "9.0.0a3",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "e20d099220f1b502665652a642d1ce705f2fb349",
+            "message": "fix: removed pkg_resources"
+          },
+          {
+            "commit": "f57abcc08796fc63eb437108995f340fe145294e",
+            "message": "[skip ci] Bump version to v9.0.0a2"
+          },
+          {
+            "commit": "d9c11a5cd7de97774e06f705cef3eaea78d41c1b",
+            "message": "fix: extra fields dropped in post process"
+          }
+        ],
+        "previous_version": "9.0.0a1",
+        "github_url": "https://github.com/oarepo/oarepo-runtime/compare/v9.0.0a1...v9.0.0a3"
+      },
+      "oarepo-theme": {
+        "version": "8.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "8.0.0a1"
+      },
+      "oarepo-ui": {
+        "version": "15.0.0a5",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "8986fb1ecba1a765cd573fd4b38101f43409dec0",
+            "message": "fix: use drag-ghost class instead of hidden on dragged creatibutor item"
+          },
+          {
+            "commit": "a7a161fd8e5948500bd21bd6c0698f1d45f2ad89",
+            "message": "Removed react ref"
+          },
+          {
+            "commit": "d2ad5dc640d2d32704ddcdc03b717917c9159b95",
+            "message": "[skip ci] Bump version to v15.0.0a4"
+          },
+          {
+            "commit": "0157855b8b300375ec0881494b08df6443ab09cc",
+            "message": "fix: publish was prevented on warnings from invenio-checks"
+          },
+          {
+            "commit": "e1af48f7b3eeccb7b534980b2690c2cc0c9607fd",
+            "message": "feat: implement show more/less jinjax component"
+          },
+          {
+            "commit": "9853382e7e68f3a128d0da2063beaa0ec06cc9e0",
+            "message": "fix: remove group"
+          },
+          {
+            "commit": "c584108df97a4baf561e525231dd071c64a3116e",
+            "message": "feat: simplify usage by accepting only value property which can be either text or list of values"
+          },
+          {
+            "commit": "44cea29c156333134438805d62d2e261f6987e52",
+            "message": "[skip ci] Bump version to v15.0.0a3"
+          }
+        ],
+        "previous_version": "15.0.0a3",
+        "github_url": "https://github.com/oarepo/oarepo-ui/compare/v15.0.0a3...v15.0.0a5"
+      },
+      "oarepo-vocabularies": {
+        "version": "12.0.0a2",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "ff3fe4f1f467e104b79e6eeef5cc5dab7cc37af2",
+            "message": "Removed react ref"
+          }
+        ],
+        "previous_version": "12.0.0a1",
+        "github_url": "https://github.com/oarepo/oarepo-vocabularies/compare/v12.0.0a1...v12.0.0a2"
+      },
+      "oarepo-workflows": {
+        "version": "10.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "10.0.0a1"
+      }
+    },
+    "created": "2026-12-10T09:21:18.657402+00:00"
+  },
+  {
     "version": "9.0.0rc2",
     "breaking": false,
     "packages": {
