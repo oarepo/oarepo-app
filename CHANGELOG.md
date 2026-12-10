@@ -3,10 +3,25 @@
 ## Contents
 
 - [8.3.2](#832)
+- [8.3.2](#832)
 - [8.3.1](#831)
 - [8.3.0](#830)
 - [8.2.0](#820)
-- [8.1.0](#810)
+
+---
+
+## 8.3.2
+
+Released: **December 10, 2026 at 09:35 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 8.3.2
+- `ea658c2a` fix: corrected release branch
+- `01ff6641` chore: update to InvenioRDM 14
+- `f6bdc549` fix: using correct ref name instead of the default branch
+- `e6db0411` Merge pull request #102 from oarepo/temporary-14.2.7-4.rdm.14.0.6
+- `34d5acbc` chore: update to InvenioRDM 14
 
 ---
 
