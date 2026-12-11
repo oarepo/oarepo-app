@@ -2,11 +2,94 @@
 
 ## Contents
 
+- [8.3.3](#833)
 - [8.3.2](#832)
 - [8.3.2](#832)
 - [8.3.1](#831)
 - [8.3.0](#830)
-- [8.2.0](#820)
+
+---
+
+## 8.3.3
+
+Released: **December 11, 2026 at 17:18 UTC**
+
+### Updated packages
+
+#### `invenio-app-rdm` 14.0.7+oarepo.1.adcnbv2l2apgaiwe
+[14.0.6+oarepo.1.qv7ageu44liis5cr → 14.0.7+oarepo.1.adcnbv2l2apgaiwe](https://github.com/inveniosoftware/invenio-app-rdm/compare/v14.0.6...v14.0.7)
+
+- [`2f392b4e`](https://github.com/inveniosoftware/invenio-app-rdm/commit/2f392b4e942d3a8d617a63001692dcfe9e111e38) deps: adjust rdm-records pin for v14.1 isolation
+- [`205250e2`](https://github.com/inveniosoftware/invenio-app-rdm/commit/205250e216d5feb7aa6f6f1711fe1846498a02f8) release: v14.0.7
+
+#### `invenio-assets` 4.2.10
+[4.2.9 → 4.2.10](https://github.com/inveniosoftware/invenio-assets/compare/v4.2.9...v4.2.10)
+
+- [`fc91b657`](https://github.com/inveniosoftware/invenio-assets/commit/fc91b657b53a37c566cef29063a2d2c6ecf39cff) release: v4.2.10
+- [`b3305d7b`](https://github.com/inveniosoftware/invenio-assets/commit/b3305d7b7d4cf219e1e8b90b3639e1dbfb2e730b) build: bump min required Python to 3.11
+- [`d71f56bc`](https://github.com/inveniosoftware/invenio-assets/commit/d71f56bce7208b3eb8aaf19f2b3cf381a66c7271) feat(version): add tests to ensure same version py/js
+- [`5abf2b32`](https://github.com/inveniosoftware/invenio-assets/commit/5abf2b32d6be831b396132563fcb3f6085e1303c) fix(version): in (rspack_)package.json files
+
+#### `invenio-db` 2.7.1+oarepo.1.qijrpvzxccdjww27
+[2.6.1+oarepo.1.f54jyfg3hwk4rqlw → 2.7.1+oarepo.1.qijrpvzxccdjww27](https://github.com/inveniosoftware/invenio-db/compare/v2.6.1...v2.7.1)
+
+- [`658d5e3b`](https://github.com/inveniosoftware/invenio-db/commit/658d5e3b165d6e11e8986d8b9d9f822b25503356) release: v2.7.1
+- [`f235b6b6`](https://github.com/inveniosoftware/invenio-db/commit/f235b6b6f957f7e2b31cf61a2e3d70740e8f6239) build: bump min required Python to 3.11
+- [`363767b3`](https://github.com/inveniosoftware/invenio-db/commit/363767b3161d419d4ebd43f3caae8730b7267ae2) Fix ChoiceType rendering in alembic migrations
+- [`bdb0ef5b`](https://github.com/inveniosoftware/invenio-db/commit/bdb0ef5b3ccd505081dc8cf9d8eb5883486b5420) 📦 release: v2.7.0
+- [`cb72bcd5`](https://github.com/inveniosoftware/invenio-db/commit/cb72bcd515498b7d95cfda605548f66cc326a243) fix(docs): broken Flask-Alembic link
+- [`fac3e569`](https://github.com/inveniosoftware/invenio-db/commit/fac3e569a8cada66e924965578814484e77724f5) feat(session): allow configuring session bind behavior
+
+#### `invenio-rdm-records` 32.3.3+oarepo.1.kvrfluopzdgqj7fd
+[32.2.2+oarepo.2.2ku2tdkrmh5hrbf7 → 32.3.3+oarepo.1.kvrfluopzdgqj7fd](https://github.com/inveniosoftware/invenio-rdm-records/compare/v32.2.2...v32.3.3)
+
+- [`8b43f7ef`](https://github.com/inveniosoftware/invenio-rdm-records/commit/8b43f7ef73a360188d2d828071bebcbf93526309) release: v32.3.3
+- [`e1a7500a`](https://github.com/inveniosoftware/invenio-rdm-records/commit/e1a7500a534e2fc3477435fb4057be3a74ab0954) fix: deposit a record's files with its Crossref metadata
+- [`120900af`](https://github.com/inveniosoftware/invenio-rdm-records/commit/120900afed66dc63d52e06927ad2cae4d36aedb4) fix: let CROSSREF_TEST_MODE choose the deposit endpoint
+- [`1c043d74`](https://github.com/inveniosoftware/invenio-rdm-records/commit/1c043d7454fd0999019b32c8bb3e7564b65c490b) fix: default Crossref deposits to the test system
+- [`8a448002`](https://github.com/inveniosoftware/invenio-rdm-records/commit/8a448002538cc2b71a1156d0858a8d608fffb228) fix(crossref): check for duplicate DOIs and report errors on pids.doi
+- [`8cfb4254`](https://github.com/inveniosoftware/invenio-rdm-records/commit/8cfb425492df541b4a2a1193563faf0ccb31dc90) fix(serializers): get correctly translated rights
+- [`d64c9d4d`](https://github.com/inveniosoftware/invenio-rdm-records/commit/d64c9d4ddea693a061cd41328eee7d42d224b4e2) fix(iiif): handle DelegateError for unsupported file types
+- [`fa64ce06`](https://github.com/inveniosoftware/invenio-rdm-records/commit/fa64ce063c0b35a8dcfad9dc5371b6ef8c66c328) fix(errors): fix incorrect constructor call
+- [`ba51e8f4`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ba51e8f4da1406e86b7e496b7ef07d295f94532b) release: v32.2.2
+- [`44c4fc43`](https://github.com/inveniosoftware/invenio-rdm-records/commit/44c4fc43b3c859b78bdccaf20a7b8d98688cf5c0) fix(signposting): fix custom licenses links percent-encoding (#2435)
+- [`a7f41595`](https://github.com/inveniosoftware/invenio-rdm-records/commit/a7f41595ce8c00ba4dd7e8b416563fe1d8e1d2e0) fix(custom-fields): add correct landing page search attribute
+- [`5dd38520`](https://github.com/inveniosoftware/invenio-rdm-records/commit/5dd38520f64ed93f758028ceadbe620d057251c9) 📦 release: v32.3.1
+- [`94f6dff5`](https://github.com/inveniosoftware/invenio-rdm-records/commit/94f6dff50440ea12d0799f8f843ffa6e2be7b837) fix(access): retain expiry on link updates
+- [`e6c92650`](https://github.com/inveniosoftware/invenio-rdm-records/commit/e6c92650e6130f7253d8d34dd735b9783d8a7643) feat(quota): refactor quota management logic
+- [`c1100d73`](https://github.com/inveniosoftware/invenio-rdm-records/commit/c1100d73a4aba0fd1bf3c444fb79a98b99daa26f) fix(quota): hide labels in narrow bars
+- [`3aebbca7`](https://github.com/inveniosoftware/invenio-rdm-records/commit/3aebbca70ed884d5723a72ef78c1d21aa2d90872) 📦 release: v32.3.0
+- [`ba831f88`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ba831f881c02cf2e1e399bd3e97716589b2c76ba) feat(translations): add Swedish translations for date, relation, and resource types
+
+#### `invenio-records-rest` 5.1.3
+[5.1.2 → 5.1.3](https://github.com/inveniosoftware/invenio-records-rest/compare/v5.1.2...v5.1.3)
+
+- [`24ddbe91`](https://github.com/inveniosoftware/invenio-records-rest/commit/24ddbe91bd2149384176408d87f58e96fe0d828b) release: v5.1.3
+- [`99265820`](https://github.com/inveniosoftware/invenio-records-rest/commit/992658207eefed599f1ae8dd090213c31f3f6eb4) fix: using `search_index_names` fixture
+- [`67d9278a`](https://github.com/inveniosoftware/invenio-records-rest/commit/67d9278a8565f3b9950004a6f0757c1a587e59e3) chore: required version of pytest-invenio
+- [`1769a502`](https://github.com/inveniosoftware/invenio-records-rest/commit/1769a502a8e0e139e0bfe9e249cbffefadd2e8b0) chore: use app fixture (and invenio-app) in the tests
+- [`b6fee52e`](https://github.com/inveniosoftware/invenio-records-rest/commit/b6fee52e34910663d28924025879e652cd578af2) fix(review): removed app_config copy
+
+#### `invenio-search` 3.1.4+oarepo.1.zrzylgs6ojaohn5r
+[3.1.3+oarepo.2.ju5trmidvmah5tjo → 3.1.4+oarepo.1.zrzylgs6ojaohn5r](https://github.com/inveniosoftware/invenio-search/compare/v3.1.3...v3.1.4)
+
+- [`4b7a8125`](https://github.com/inveniosoftware/invenio-search/commit/4b7a8125c970fec12181e7a4aa31d64f04907f86) release: v3.1.4
+- [`1d6e7981`](https://github.com/inveniosoftware/invenio-search/commit/1d6e7981bce8727407f3b1626a5286ec9f551a0d) build: bump min required Python to 3.11
+- [`e4c71205`](https://github.com/inveniosoftware/invenio-search/commit/e4c71205007360be36f26264484650fb375574e0) chore: make conftest.py pytest-invenio compatible
+- [`f73e1b84`](https://github.com/inveniosoftware/invenio-search/commit/f73e1b8442b5377e0e6ad8981bba6aedd74736c5) feat: add the new search_index_names
+- [`4d29c46b`](https://github.com/inveniosoftware/invenio-search/commit/4d29c46b251f69d773d6a3d9d2debb61d8126f2e) chore: required version of pytest-invenio
+- [`384a8da8`](https://github.com/inveniosoftware/invenio-search/commit/384a8da82734505b5eb08d0686c2adac04eba35e) fix: added invenio-app as a test dependency
+- [`9678572b`](https://github.com/inveniosoftware/invenio-search/commit/9678572ba78acdf9f330d9fdf0f10ddae807e9b2) fix: adding postgresql optional dependency
+
+#### `invenio-userprofiles` 6.1.3
+[6.1.2 → 6.1.3](https://github.com/inveniosoftware/invenio-userprofiles/compare/v6.1.2...v6.1.3)
+
+- [`79b51b09`](https://github.com/inveniosoftware/invenio-userprofiles/commit/79b51b09a1b1b3745ce6a1191df1a8a782fdd65f) release: v6.1.3
+- [`e3c9c95b`](https://github.com/inveniosoftware/invenio-userprofiles/commit/e3c9c95b26a819f516091f5098a0dcc6b2299c8b) fix(alembic): bind the values when moving the user profiles
+
+#### `oarepo-app` 8.3.3
+[8.3.2 → 8.3.3](https://github.com/oarepo/oarepo-app/compare/v8.3.2...v8.3.3)
+
 
 ---
 
