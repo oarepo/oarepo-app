@@ -2,11 +2,34 @@
 
 ## Contents
 
+- [9.0.0rc4](#900rc4)
 - [9.0.0rc3](#900rc3)
 - [9.0.0rc2](#900rc2)
 - [9.0.0rc1](#900rc1)
 - [8.3.0](#830)
-- [8.2.0](#820)
+
+---
+
+## 9.0.0rc4
+
+Released: **December 12, 2026 at 14:56 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 9.0.0rc4
+[9.0.0rc3 → 9.0.0rc4](https://github.com/oarepo/oarepo-app/compare/v9.0.0rc3...v9.0.0rc4)
+
+- [`d9de5b9a`](https://github.com/oarepo/oarepo-app/commit/d9de5b9abbfcb2d2d7686d65dd6166dd2924ac36) fix: default extras are list, not a comma separated string
+- [`0264466a`](https://github.com/oarepo/oarepo-app/commit/0264466a95eae9c5a7f2400deb3d645ad87261b5) fix: use v-tags as in other repositories
+- [`e1096ae3`](https://github.com/oarepo/oarepo-app/commit/e1096ae3a21d222c01fbef1c3ea1e52a955f1754) fix: corrected release branch
+
+#### `oarepo-kerberos` 1.0.0a2
+[1.0.0a1 → 1.0.0a2](https://github.com/oarepo/oarepo-kerberos/compare/v1.0.0a1...v1.0.0a2)
+
+- [`ea54bf4d`](https://github.com/oarepo/oarepo-kerberos/commit/ea54bf4d49684cd04da9bef65f2f850ad6f651e4) added info endpoint
+- [`991a2401`](https://github.com/oarepo/oarepo-kerberos/commit/991a24019fbbc341281a8d4d554f75a2c7475845) linter fix
+- [`7c459bb6`](https://github.com/oarepo/oarepo-kerberos/commit/7c459bb60f2aad8f870510f1cd4c1a5f37dfc9a5) self-review
+- [`3ced3350`](https://github.com/oarepo/oarepo-kerberos/commit/3ced335077b8e58454167cfb9f93bce0879fc197) changed "kerberos-realm" to "kerberos_realm" for consistency
 
 ---
 
