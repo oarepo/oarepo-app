@@ -118,7 +118,7 @@ include = [
 ]
 
 [tool.oarepo]
-default_extras = "development,tests,oarepo14"
+default_extras = ["development", "tests", "oarepo14"]
 
 [tool.oarepo.github.01-ccmm]
 org = "nrp-cz"
