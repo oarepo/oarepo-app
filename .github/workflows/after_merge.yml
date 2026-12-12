@@ -30,6 +30,7 @@ jobs:
           print(data['project']['version'])
           ")
           echo "value=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
 
       - name: Extract release notes from CHANGELOG.md
         run: |
@@ -38,11 +39,41 @@ jobs:
             found { print }
           ' CHANGELOG.md > release_notes.md
 
+      - name: Truncate release notes to GitHub's size limit
+        env:
+          VERSION: ${{ steps.version.outputs.value }}
+          CHANGELOG_URL: ${{ github.server_url }}/${{ github.repository }}/blob/${{ steps.version.outputs.tag }}/CHANGELOG.md
+        run: |
+          python3 - <<'EOF'
+          import os
+          from pathlib import Path
+
+          # GitHub rejects release bodies over 125000 characters; keep a margin for the footer.
+          LIMIT = 120_000
+          path = Path("release_notes.md")
+          notes = path.read_text()
+          if len(notes) > LIMIT:
+              cut = notes[:LIMIT]
+              # cut at the last package heading so no package section is left half-written
+              idx = cut.rfind("\n#### ")
+              if idx <= 0:
+                  idx = cut.rfind("\n")
+              notes = (
+                  cut[:idx].rstrip()
+                  + "\n\n---\n\n"
+                  + "> ✂️ Release notes truncated because they exceed GitHub's size limit. "
+                  + f"See the [full changelog]({os.environ['CHANGELOG_URL']}) for all changes in "
+                  + f"{os.environ['VERSION']}.\n"
+              )
+              path.write_text(notes)
+              print(f"Truncated release notes to {len(notes)} characters")
+          EOF
+
       - name: Create GitHub release
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
-          gh release create "${{ steps.version.outputs.value }}" \
+          gh release create "${{ steps.version.outputs.tag }}" \
             --target "${{ github.event.pull_request.merge_commit_sha }}" \
-            --title "v${{ steps.version.outputs.value }}" \
+            --title "${{ steps.version.outputs.tag }}" \
             --notes-file release_notes.md
