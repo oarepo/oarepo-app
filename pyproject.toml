@@ -1,6 +1,6 @@
 [project]
 name = "oarepo-app"
-version = "9.0.0rc3"
+version = "9.0.0rc4"
 description = "Add your description here"
 readme = "README.md"
 authors = [
@@ -52,7 +52,7 @@ development = [
     "oarepo-previewer>=2.0.0a1,<3.0.0",
     "oarepo-formats>=2.0.0a1,<3.0.0",
     "pygelf>=0.4.0,<1.0.0",
-    "oarepo-kerberos>=1.0.0a1,<2.0.0",
+    "oarepo-kerberos>=1.0.0a2,<2.0.0",
 ]
 tests = [
     "oarepo[tests]>=15.0.0b10.dev0,<16.0.0",
@@ -80,7 +80,7 @@ production = [
     "oarepo-previewer==2.0.0a1",
     "oarepo-formats==2.0.0a1",
     "pygelf==0.4.3",
-    "oarepo-kerberos==1.0.0a1",
+    "oarepo-kerberos==1.0.0a2",
 ]
 ccmm = [
     "ccmm-invenio==3.0.0a2",
@@ -118,7 +118,11 @@ include = [
 ]
 
 [tool.oarepo]
-default_extras = ["development", "tests", "oarepo14"]
+default_extras = [
+    "development",
+    "tests",
+    "oarepo14",
+]
 
 [tool.oarepo.github.01-ccmm]
 org = "nrp-cz"
