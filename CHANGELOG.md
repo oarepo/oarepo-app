@@ -2,11 +2,31 @@
 
 ## Contents
 
+- [8.3.4](#834)
 - [8.3.3](#833)
 - [8.3.2](#832)
 - [8.3.2](#832)
 - [8.3.1](#831)
-- [8.3.0](#830)
+
+---
+
+## 8.3.4
+
+Released: **December 12, 2026 at 15:32 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 8.3.4
+[8.3.3 → 8.3.4](https://github.com/oarepo/oarepo-app/compare/v8.3.3...v8.3.4)
+
+- [`ff0ff0dd`](https://github.com/oarepo/oarepo-app/commit/ff0ff0ddcb8d5a6f4cbd1d675012099db9785893) fix: default extras are list, not a comma separated string
+- [`bd4a221f`](https://github.com/oarepo/oarepo-app/commit/bd4a221f9511f03ffb8580d07212ea9ec482a04d) fix: use v-tags as in other repositories
+
+#### `oarepo-kerberos` 0.3.0
+[0.2.0 → 0.3.0](https://github.com/oarepo/oarepo-kerberos/compare/v0.2.0...v0.3.0)
+
+- [`e5712d79`](https://github.com/oarepo/oarepo-kerberos/commit/e5712d791760dc943ac61ff9ed2504879adffbcc) backport to 0 / added realm information into repository info endpoint (#12)
+- [`19acdc4f`](https://github.com/oarepo/oarepo-kerberos/commit/19acdc4ff6ca25d8567a5c46b35614fd700ffecb) [skip ci] Bump version to v0.2.0
 
 ---
 
