@@ -2,11 +2,24 @@
 
 ## Contents
 
+- [8.3.5](#835)
 - [8.3.4](#834)
 - [8.3.3](#833)
 - [8.3.2](#832)
 - [8.3.2](#832)
-- [8.3.1](#831)
+
+---
+
+## 8.3.5
+
+Released: **December 13, 2026 at 13:34 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 8.3.5
+[8.3.4 → 8.3.5](https://github.com/oarepo/oarepo-app/compare/v8.3.4...v8.3.5)
+
+- [`21ae59d6`](https://github.com/oarepo/oarepo-app/commit/21ae59d60324b3e20f4d2c636a47e06b58fd2007) switch to the new runner
 
 ---
 
