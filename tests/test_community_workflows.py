@@ -1,11 +1,6 @@
-#
-# Copyright (c) 2026 CESNET z.s.p.o.
-#
-# This file is a part of oarepo-app (see https://github.com/oarepo/oarepo-app).
-#
-# oarepo-app is free software; you can redistribute it and/or modify it
-# under the terms of the MIT License; see LICENSE file for more details.
-#
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 from __future__ import annotations
 
 import copy
@@ -131,15 +126,16 @@ def test_any_authenticated_user_can_create_in_open_community(
 # --- Group B: Review request initiation (community_curator_roles) ---
 
 
-def test_only_record_owner_can_request_review_by_default(
-    app, communities, users, location, vocabularies, simple_record
-):
-    """Assert that only the record owner may initiate a community-submission request.
+def test_plain_member_cannot_request_review_by_default(app, communities, users, location, vocabularies, simple_record):
+    """Assert that a plain community member may not initiate a community-submission request.
 
-    Tests the default workflow where community_curator_roles is empty.
+    With the default CommunityWorkflow, curators (and owners) manage community records
+    (``record_manage_community_roles``) and are listed in ``community_curator_roles``,
+    so they may submit someone else's draft. A plain member has neither, so only the
+    record owner (and curators) can initiate the review.
     """
     with restrict_workflows("default-community", individual="noone"):
-        _, curator, submitter, _ = users[:4]
+        _, _, submitter, member = users[:4]
         community = communities["default-community"]
 
         record = datasets_model.proxies.current_service.create(submitter.identity, data=copy.deepcopy(simple_record))
@@ -149,10 +145,10 @@ def test_only_record_owner_can_request_review_by_default(
             "type": "community-submission",
         }
 
-        # Curator is not the record owner and community_curator_roles is empty by default.
+        # Member is neither the record owner nor a curator.
         with pytest.raises(PermissionDeniedError):
             datasets_model.proxies.current_service.review.create(
-                curator.identity,
+                member.identity,
                 data=copy.deepcopy(submission_request_data),
                 record=record_from_result(record),
             )
@@ -174,9 +170,8 @@ def test_curator_roles_are_included_as_requesters_when_configured(app):
     from invenio_rdm_records.requests.community_submission import CommunitySubmission
     from invenio_rdm_records.services.generators import IfNewRecord
     from oarepo_communities.services.permissions.generators import PrimaryCommunityRole
+    from oarepo_config.workflows import CommunityWorkflow
     from oarepo_workflows.services.permissions import IfInState
-
-    from oarepo_app.config.workflows.community import CommunityWorkflow
 
     # Build a workflow with two curator roles and inspect the requesters.
     workflow = CommunityWorkflow(
@@ -203,31 +198,33 @@ def test_curator_roles_are_included_as_requesters_when_configured(app):
 
     flat_generators = _flatten(submission.requesters)
     primary_roles = [g for g in flat_generators if isinstance(g, PrimaryCommunityRole)]
-    present_roles = {g._role for g in primary_roles}  # noqa: SLF001
+    present_roles = {g._role for g in primary_roles}
     assert "curator" in present_roles, "'curator' should appear in requesters"
     assert "manager" in present_roles, "'manager' should appear in requesters"
 
 
-def test_no_community_roles_in_requesters_by_default(app):
-    """Assert that no PrimaryCommunityRole appears in requesters when community_curator_roles is empty (default)."""
+@pytest.mark.parametrize(
+    ("workflow_kwargs", "expected_roles"),
+    [
+        # default: community curators review the submissions
+        ({}, {"curator"}),
+        ({"community_curator_roles": ["curator", "manager"]}, {"curator", "manager"}),
+        # no curator roles -> nobody in the community receives the submission
+        ({"community_curator_roles": []}, set()),
+    ],
+)
+def test_community_curator_roles_are_submission_recipients(app, workflow_kwargs, expected_roles):
+    """Assert that the community-submission recipients are exactly the community_curator_roles."""
     from invenio_rdm_records.requests.community_submission import CommunitySubmission
     from oarepo_communities.services.permissions.generators import PrimaryCommunityRole
-    from oarepo_workflows.services.permissions import IfInState
+    from oarepo_config.workflows import CommunityWorkflow
 
-    from oarepo_app.config.workflows.community import CommunityWorkflow
-
-    workflow = CommunityWorkflow(code="test").build_workflow()
+    workflow = CommunityWorkflow(code="test", **workflow_kwargs).build_workflow()
     policy = workflow.request_policy_cls(workflow)
     submission = policy.requests_by_id[CommunitySubmission.type_id]
 
-    flat_generators = [
-        gen
-        for requester in submission.requesters
-        for gen in (requester.then_ if isinstance(requester, IfInState) else [requester])
-    ]
-    assert not any(isinstance(g, PrimaryCommunityRole) for g in flat_generators), (
-        "No PrimaryCommunityRole should appear in requesters with empty community_curator_roles"
-    )
+    assert all(isinstance(g, PrimaryCommunityRole) for g in submission.recipients)
+    assert {g._role for g in submission.recipients} == expected_roles
 
 
 # --- Group C: Decline & resubmit flow ---

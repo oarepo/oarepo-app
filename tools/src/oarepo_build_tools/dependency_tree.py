@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 """Build dependency tree of packages.
 
 Note: this command modifies the local repository!
@@ -131,7 +134,7 @@ def find_cycles(nodes: set, edges: list[tuple]) -> tuple[set[str], list[list[str
         ts = TopologicalSorter(graph)
         ts.prepare()
         # No cycles if this succeeds
-        return set(), []  # noqa: TRY300
+        return set(), []
     except Exception:  # noqa: BLE001, S110
         # Cycles exist, find them using DFS
         pass
@@ -234,7 +237,7 @@ def parse_version(version_str: str) -> tuple[int, int, int]:
     try:
         # Use packaging library to properly parse PEP 440 versions
         v = Version(version_str)
-        return (v.major, v.minor, v.micro)  # noqa: TRY300
+        return (v.major, v.minor, v.micro)
     except Exception:  # noqa: BLE001
         # Fallback to simple parsing if packaging fails
         # Strip local version identifier (anything after +)
@@ -267,7 +270,7 @@ def bump_major_version(version_str: str) -> str:
         # Preserve local version identifier if present
         if v.local:
             new_version += f"+{v.local}"
-        return new_version  # noqa: TRY300
+        return new_version
     except Exception:  # noqa: BLE001
         # Fallback to simple parsing
         major, _, _ = parse_version(version_str)

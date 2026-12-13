@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 """Helper script for extracting package dependencies.
 
 This script is called by dependency_tree.py to analyze package dependencies

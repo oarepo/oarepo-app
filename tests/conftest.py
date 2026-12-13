@@ -1,11 +1,6 @@
-#
-# Copyright (c) 2026 CESNET z.s.p.o.
-#
-# This file is a part of oarepo-app (see https://github.com/oarepo/oarepo-app).
-#
-# oarepo-app is free software; you can redistribute it and/or modify it
-# under the terms of the MIT License; see LICENSE file for more details.
-#
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 from __future__ import annotations
 
 from typing import TYPE_CHECKING
@@ -15,10 +10,8 @@ from flask import Blueprint
 from invenio_access.models import Role
 from invenio_i18n import lazy_gettext as _
 from oarepo_communities.services.permissions.policy import CommunityPermissionPolicy
+from oarepo_config.workflows import CommunityWorkflow, IndividualWorkflow
 from oarepo_requests.utils import system_identity
-
-from oarepo_app.config.config import IndividualWorkflow
-from oarepo_app.config.workflows.community import CommunityWorkflow
 
 if TYPE_CHECKING:
     from invenio_communities.communities.records.api import Community
