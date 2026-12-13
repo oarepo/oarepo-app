@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 """Report pinned dependencies in pyproject.toml that have a newer release on PyPI."""
 
 from __future__ import annotations
@@ -79,7 +82,7 @@ def get_latest_pypi_version(package_name: str) -> Version | None:
     """
     url = f"https://pypi.org/pypi/{package_name}/json"
     try:
-        with urllib.request.urlopen(url, timeout=10) as resp:  # noqa: S310
+        with urllib.request.urlopen(url, timeout=10) as resp:
             data = json.loads(resp.read())
         return Version(data["info"]["version"])
     except urllib.error.HTTPError as exc:

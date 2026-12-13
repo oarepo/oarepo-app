@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 """Mirror packages from official PyPI to the CESNET GitLab package registry.
 
 Compares the versions available on PyPI against those already present on the
@@ -44,7 +47,7 @@ def get_pypi_versions(package_name: str) -> dict[str, str]:
     """
     rich_print(f"📦 Fetching [bold]{package_name}[/bold] versions from PyPI …")
     url = f"https://pypi.org/pypi/{package_name}/json"
-    with urllib.request.urlopen(url) as resp:  # noqa: S310 - url is hardcoded https://pypi.org/
+    with urllib.request.urlopen(url) as resp:
         data = json.loads(resp.read())
 
     result: dict[str, str] = {}
@@ -67,7 +70,7 @@ def download_distributions(package_name: str, version: str, dest: Path) -> list[
     wheel (if present) and the source distribution (if present) are fetched.
     """
     url = f"https://pypi.org/pypi/{package_name}/{version}/json"
-    with urllib.request.urlopen(url) as resp:  # noqa: S310 - url is hardcoded https://pypi.org/
+    with urllib.request.urlopen(url) as resp:
         data = json.loads(resp.read())
 
     files: list[Path] = []
