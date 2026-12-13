@@ -1,6 +1,6 @@
 [project]
 name = "oarepo-app"
-version = "9.0.0rc4"
+version = "9.0.0rc5"
 description = "Add your description here"
 readme = "README.md"
 authors = [

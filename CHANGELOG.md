@@ -2,11 +2,24 @@
 
 ## Contents
 
+- [9.0.0rc5](#900rc5)
 - [9.0.0rc4](#900rc4)
 - [9.0.0rc3](#900rc3)
 - [9.0.0rc2](#900rc2)
 - [9.0.0rc1](#900rc1)
-- [8.3.0](#830)
+
+---
+
+## 9.0.0rc5
+
+Released: **December 13, 2026 at 13:57 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 9.0.0rc5
+[9.0.0rc4 → 9.0.0rc5](https://github.com/oarepo/oarepo-app/compare/v9.0.0rc4...v9.0.0rc5)
+
+- [`0d36fc1a`](https://github.com/oarepo/oarepo-app/commit/0d36fc1a49e326fe670c1789a18827b488a09c95) switch to the new runner
 
 ---
 
