@@ -1,11 +1,6 @@
-#
-# Copyright (c) 2026 CESNET z.s.p.o.
-#
-# This file is a part of oarepo-app (see https://github.com/oarepo/oarepo-app).
-#
-# oarepo-app is free software; you can redistribute it and/or modify it
-# under the terms of the MIT License; see LICENSE file for more details.
-#
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 """Tests for workflow builder utilities.
 
 Covers low-hanging-fruit gaps highlighted by the coverage report:
@@ -24,14 +19,11 @@ from __future__ import annotations
 import pytest
 from invenio_records_permissions.generators import AnyUser, AuthenticatedUser
 from invenio_records_permissions.policies.base import BasePermissionPolicy
+from oarepo_config.workflows import CommunityWorkflow, IndividualWorkflow, configure_workflows
+from oarepo_config.workflows.simplified import add_if_in_state
 from oarepo_workflows.requests.policy import WorkflowRequestPolicy
 from oarepo_workflows.services.permissions import IfInState
 from oarepo_workflows.services.permissions.composite import RequireAll
-
-from oarepo_app.config.workflows import configure_workflows
-from oarepo_app.config.workflows.base import add_if_in_state
-from oarepo_app.config.workflows.community import CommunityWorkflow
-from oarepo_app.config.workflows.individual import IndividualWorkflow
 
 # ---------------------------------------------------------------------------
 # add_if_in_state
@@ -183,7 +175,7 @@ def test_record_view_permissions_non_empty_builds_if_in_state(app, db):
         code="view-perms",
         record_view_permissions={"submitted": [gen]},
     )
-    result = settings._build_record_view_permissions()  # noqa: SLF001
+    result = settings._build_record_view_permissions()
     assert len(result) == 1
     assert isinstance(result[0], IfInState)
 
@@ -199,7 +191,7 @@ def test_publish_without_review_needs_produces_composite_generators(app, db):
         code="pub-needs",
         publish_without_review_needs=["publish-access"],
     )
-    generators = settings._build_record_publish_generators()  # noqa: SLF001
+    generators = settings._build_record_publish_generators()
     assert len(generators) == 1
     assert isinstance(generators[0], RequireAll)
 

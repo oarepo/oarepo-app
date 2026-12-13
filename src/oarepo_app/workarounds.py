@@ -1,11 +1,6 @@
-#
-# Copyright (c) 2026 CESNET z.s.p.o.
-#
-# This file is a part of oarepo-app (see https://github.com/oarepo/oarepo-app).
-#
-# oarepo-app is free software; you can redistribute it and/or modify it
-# under the terms of the MIT License; see LICENSE file for more details.
-#
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 """Workarounds for invenio/oarepo issues.
 
 These should be removed once the issues are fixed. This file is called as a part of
@@ -41,8 +36,10 @@ from sqlalchemy.exc import NoResultFound
 if TYPE_CHECKING:
     from collections.abc import Iterable
 
+    from flask import Flask
     from flask_principal import Identity
     from invenio_records_resources.services.records import RecordService
+    from werkzeug.local import LocalProxy
 
 
 def create_vocabulary_record(service: RecordService, data: dict, uow: UnitOfWork) -> str | None:
@@ -57,8 +54,8 @@ def create_vocabulary_record(service: RecordService, data: dict, uow: UnitOfWork
             pid = (data["type"], data["id"])
             try:
                 # If the entry hasn't been added, this will fail
-                record = Vocabulary.pid.resolve(pid)  # type: ignore[arg-type]
-                record = service.update(system_identity, pid, data=data, uow=uow)  # type: ignore[arg-type]
+                record = Vocabulary.pid.resolve(pid)  # ty: ignore[invalid-argument-type] - vocabulary pids are (type, id) tuples
+                record = service.update(system_identity, pid, data=data, uow=uow)  # ty: ignore[invalid-argument-type] - (type, id)
             except PersistentIdentifierError:
                 record = service.create(system_identity, data, uow=uow)
             return cast("str", record_from_result(record).id)
@@ -156,11 +153,11 @@ def parallel_load_vocabulary_entries(
 
     # Capture the app reference in the main thread; each worker must push its
     # own application context because Flask contexts are thread-local.
-    app = current_app._get_current_object()  # noqa: SLF001  # type: ignore[attr-defined]
+    app = cast("LocalProxy[Flask]", current_app)._get_current_object()  # noqa: SLF001
 
     def _load_in_ctx(entry: VocabularyEntry) -> list[str]:
         with app.app_context():
-            return entry.load(self._identity, ignore=ids, delay=False)  # type: ignore[no-any-return]
+            return entry.load(self._identity, ignore=ids, delay=False)  # ty: ignore[missing-attribute] - not in stubs
 
     loaded_data = list(self.read())
     thread_count = min(len(loaded_data), MAX_VOCABULARIES_PARALLEL_WORKERS)
