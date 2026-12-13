@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 """Helpers for querying Python package indices and managing dependency versions."""
 
 from __future__ import annotations
