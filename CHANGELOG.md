@@ -2,11 +2,116 @@
 
 ## Contents
 
+- [8.3.6](#836)
 - [8.3.5](#835)
 - [8.3.4](#834)
 - [8.3.3](#833)
 - [8.3.2](#832)
-- [8.3.2](#832)
+
+---
+
+## 8.3.6
+
+Released: **December 14, 2026 at 10:01 UTC**
+
+### Updated packages
+
+#### `ccmm-invenio` 2.6.5
+[2.6.4 → 2.6.5](https://github.com/nrp-cz/ccmm-invenio/compare/v2.6.4...v2.6.5)
+
+- [`e5bc60dc`](https://github.com/nrp-cz/ccmm-invenio/commit/e5bc60dc06052f85a6d0ff328b75e48dd2d5f7e0) fix: remove pytest from production package (#118)
+- [`98f512c2`](https://github.com/nrp-cz/ccmm-invenio/commit/98f512c2604289c8233d634bd13adb24fb6c5a1f) [skip ci] Bump version to v2.6.4
+
+#### `oarepo-app` 8.3.6
+[8.3.5 → 8.3.6](https://github.com/oarepo/oarepo-app/compare/v8.3.5...v8.3.6)
+
+
+#### `oarepo-checks` 3.0.1
+[3.0.0 → 3.0.1](https://github.com/oarepo/oarepo-checks/compare/v3.0.0...v3.0.1)
+
+- [`bb954ce1`](https://github.com/oarepo/oarepo-checks/commit/bb954ce1c78daf20adcde2d74075fb827a5c5740) fix: remove pytest from production package
+
+#### `oarepo-communities` 14.0.1
+[14.0.0 → 14.0.1](https://github.com/oarepo/oarepo-communities/compare/v14.0.0...v14.0.1)
+
+- [`381cc50a`](https://github.com/oarepo/oarepo-communities/commit/381cc50a9d4df88c260e41133c5c671ab28cd451) fix: remove pytest from production package
+
+#### `oarepo-config` 3.1.2
+[3.1.1 → 3.1.2](https://github.com/oarepo/oarepo-config/compare/v3.1.1...v3.1.2)
+
+- [`d414dea0`](https://github.com/oarepo/oarepo-config/commit/d414dea08ad0b40d767cee65030198ff92b15e1a) fix: remove pytest from production package
+- [`ef6276ab`](https://github.com/oarepo/oarepo-config/commit/ef6276ab877c33a63d3c39c38ece0392a3f0b345) [skip ci] Bump version to v3.1.1
+
+#### `oarepo-dashboard` 9.0.1
+[9.0.0 → 9.0.1](https://github.com/oarepo/oarepo-dashboard/compare/v9.0.0...v9.0.1)
+
+- [`cfce5c44`](https://github.com/oarepo/oarepo-dashboard/commit/cfce5c446d8231e3c584d8372c6a8571dead665f) fix: remove pytest from production package
+
+#### `oarepo-doi` 8.0.2
+[8.0.1 → 8.0.2](https://github.com/oarepo/oarepo-doi/compare/v8.0.1...v8.0.2)
+
+- [`0a9e3f82`](https://github.com/oarepo/oarepo-doi/commit/0a9e3f8241288a00f56ecac583bc55959113453f) fix: remove pytest from production package
+- [`5e91abe7`](https://github.com/oarepo/oarepo-doi/commit/5e91abe772ca75781646a4a609ba48ec9b2094bf) [skip ci] Bump version to v8.0.1
+
+#### `oarepo-glitchtip` 1.3.2
+[1.3.1 → 1.3.2](https://github.com/oarepo/oarepo-glitchtip/compare/v1.3.1...v1.3.2)
+
+- [`a8117032`](https://github.com/oarepo/oarepo-glitchtip/commit/a811703253f7a760a898a222704fc9dae323efc2) fix: remove pytest from production package
+- [`880f9cf5`](https://github.com/oarepo/oarepo-glitchtip/commit/880f9cf5b7c228237a9efe6402b8cbb12023177d) [skip ci] Bump version to v1.3.1
+
+#### `oarepo-model` 7.0.1
+[7.0.0 → 7.0.1](https://github.com/oarepo/oarepo-model/compare/v7.0.0...v7.0.1)
+
+- [`cf44743e`](https://github.com/oarepo/oarepo-model/commit/cf44743e8d4ceb1745aa43e62a1cda7d38e30d9f) fix: remove pytest from production package
+
+#### `oarepo-oidc-einfra` 9.1.1
+[9.1.0 → 9.1.1](https://github.com/oarepo/oarepo-oidc-einfra/compare/v9.1.0...v9.1.1)
+
+- [`c0de9464`](https://github.com/oarepo/oarepo-oidc-einfra/commit/c0de9464c08f58237fa566923ce0258094d3331c) fix: remove pytest from production package
+- [`a2c22b4a`](https://github.com/oarepo/oarepo-oidc-einfra/commit/a2c22b4a8cbbf3d819e4cba81bb3d0dabca9b7d1) [skip ci] Bump version to v9.1.0
+
+#### `oarepo-rdm` 10.0.2
+[10.0.0 → 10.0.2](https://github.com/oarepo/oarepo-rdm/compare/v10.0.0...v10.0.2)
+
+- [`78b671b6`](https://github.com/oarepo/oarepo-rdm/commit/78b671b6dba1712b929b0998fed0e52260b24cc1) fix: remove pytest from production package
+- [`4d3902be`](https://github.com/oarepo/oarepo-rdm/commit/4d3902be293b5956c50f95ad0442f825c49c2cb4) [skip ci] Bump version to v10.0.1
+- [`0bc35dd6`](https://github.com/oarepo/oarepo-rdm/commit/0bc35dd6806b200e40b0e2c4f9c298cede7a2910) Handle empty rights titles in DataCite serializer.
+
+#### `oarepo-requests` 11.0.1
+[11.0.0 → 11.0.1](https://github.com/oarepo/oarepo-requests/compare/v11.0.0...v11.0.1)
+
+- [`af15a728`](https://github.com/oarepo/oarepo-requests/commit/af15a728f305ff3fbb5469db79476adc50df26c3) fix: remove pytest from production package
+- [`4faf35a5`](https://github.com/oarepo/oarepo-requests/commit/4faf35a52ea8d468ab8908587869df2437980330) chore: lint
+
+#### `oarepo-runtime` 8.0.4
+[8.0.3 → 8.0.4](https://github.com/oarepo/oarepo-runtime/compare/v8.0.3...v8.0.4)
+
+- [`2c294f92`](https://github.com/oarepo/oarepo-runtime/commit/2c294f92cfb4d595ca82ac90d663aef1ffd984dc) fix: setuptools were pinned for pkg_resources, this pin has been removed as there are vulnerabilities it it
+- [`64e096ae`](https://github.com/oarepo/oarepo-runtime/commit/64e096ae4b558186090bbad842682fb10b229115) [skip ci] Bump version to v8.0.3
+
+#### `oarepo-theme` 7.0.1
+[7.0.0 → 7.0.1](https://github.com/oarepo/oarepo-theme/compare/v7.0.0...v7.0.1)
+
+- [`de45d945`](https://github.com/oarepo/oarepo-theme/commit/de45d94552e7adedddd33790c6682626a2e4d5c6) fix: remove pytest from production package
+
+#### `oarepo-ui` 14.2.2
+[14.2.1 → 14.2.2](https://github.com/oarepo/oarepo-ui/compare/v14.2.1...v14.2.2)
+
+- [`129d4356`](https://github.com/oarepo/oarepo-ui/commit/129d4356abaa42cb93cd72c05dc5f339b06e9de2) fix: remove pytest from production package
+- [`320d4aff`](https://github.com/oarepo/oarepo-ui/commit/320d4aff84838986912c677a2983691740883941) [skip ci] Bump version to v14.2.1
+
+#### `oarepo-vocabularies` 11.0.2
+[11.0.0 → 11.0.2](https://github.com/oarepo/oarepo-vocabularies/compare/v11.0.0...v11.0.2)
+
+- [`a06d3d82`](https://github.com/oarepo/oarepo-vocabularies/commit/a06d3d82ffb365a60d94a1d2bfb2f9c249a159f7) fix: remove pytest from production package
+- [`e558e066`](https://github.com/oarepo/oarepo-vocabularies/commit/e558e0666cf2b4d1c7d58171489afae58da56c8e) [skip ci] Bump version to v11.0.1
+- [`9c666b3f`](https://github.com/oarepo/oarepo-vocabularies/commit/9c666b3f3bb966fdae32574b5f8f43d48189a35d) fix: remove pytest from production package
+- [`d43ec143`](https://github.com/oarepo/oarepo-vocabularies/commit/d43ec1433c48d5e11f72e918dc75b3728ee34d16) chore: lint
+
+#### `oarepo-workflows` 9.0.1
+[9.0.0 → 9.0.1](https://github.com/oarepo/oarepo-workflows/compare/v9.0.0...v9.0.1)
+
+- [`089420b6`](https://github.com/oarepo/oarepo-workflows/commit/089420b6f3055a24ed8531bcc67ca725f31988f3) fix: remove pytest from production package
 
 ---
 
