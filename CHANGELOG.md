@@ -2,11 +2,192 @@
 
 ## Contents
 
+- [9.0.0rc6](#900rc6)
 - [9.0.0rc5](#900rc5)
 - [9.0.0rc4](#900rc4)
 - [9.0.0rc3](#900rc3)
 - [9.0.0rc2](#900rc2)
-- [9.0.0rc1](#900rc1)
+
+---
+
+## 9.0.0rc6
+
+Released: **December 15, 2026 at 12:23 UTC**
+
+### Updated packages
+
+#### `ccmm-invenio` 3.0.0a3
+[3.0.0a2 → 3.0.0a3](https://github.com/nrp-cz/ccmm-invenio/compare/v3.0.0a2...v3.0.0a3)
+
+- [`292760bf`](https://github.com/nrp-cz/ccmm-invenio/commit/292760bf8b90b2b4241a909f96503eebb2bfe7d0) Fix/agent role props main (#119)
+- [`c051c171`](https://github.com/nrp-cz/ccmm-invenio/commit/c051c171d7ce4f22138de9c2be3ec64f4114d93e) [skip ci] Bump version to v3.0.0a2
+
+#### `invenio-accounts` 10.1.0
+[10.0.0 → 10.1.0](https://github.com/inveniosoftware/invenio-accounts/compare/v10.0.0...v10.1.0)
+
+- [`14e2f26c`](https://github.com/inveniosoftware/invenio-accounts/commit/14e2f26c32b5e9f5c299b916da11b33b282ae79d) release: v10.1.0
+- [`e44cb401`](https://github.com/inveniosoftware/invenio-accounts/commit/e44cb401d4bdb3cae3c3d42534955eac06a9b34d) chore(deps): replace maxminddb-geolite2 with iptocc (#581)
+- [`5058ef03`](https://github.com/inveniosoftware/invenio-accounts/commit/5058ef03ed8d82ca61c9e3324215e5c419c034e6) build: bump min required Python to 3.11
+- [`2ad7eb3e`](https://github.com/inveniosoftware/invenio-accounts/commit/2ad7eb3eca122611d97e29edcfd37813f1430edd) release: v10.0.1
+- [`e782adeb`](https://github.com/inveniosoftware/invenio-accounts/commit/e782adeb8706c028d99fd2fb0acdd2343287b03b) fix(webpack): make altcha bundle theme-independent
+- [`41c5a768`](https://github.com/inveniosoftware/invenio-accounts/commit/41c5a768f1226e8cb04f687cc4d2f97d7b24fd8e) docs: switch to zensical and md format
+- [`6148bd8e`](https://github.com/inveniosoftware/invenio-accounts/commit/6148bd8e1ae4f2a2786467d318d5476d47e40766) tests: remove unused requests import
+- [`646dd33c`](https://github.com/inveniosoftware/invenio-accounts/commit/646dd33c38d502f772eac235c9d988636fafb4e8) tests: we're past 3.9
+
+#### `invenio-assets` 4.2.10
+[4.2.9 → 4.2.10](https://github.com/inveniosoftware/invenio-assets/compare/v4.2.9...v4.2.10)
+
+- [`fc91b657`](https://github.com/inveniosoftware/invenio-assets/commit/fc91b657b53a37c566cef29063a2d2c6ecf39cff) release: v4.2.10
+- [`b3305d7b`](https://github.com/inveniosoftware/invenio-assets/commit/b3305d7b7d4cf219e1e8b90b3639e1dbfb2e730b) build: bump min required Python to 3.11
+- [`d71f56bc`](https://github.com/inveniosoftware/invenio-assets/commit/d71f56bce7208b3eb8aaf19f2b3cf381a66c7271) feat(version): add tests to ensure same version py/js
+- [`5abf2b32`](https://github.com/inveniosoftware/invenio-assets/commit/5abf2b32d6be831b396132563fcb3f6085e1303c) fix(version): in (rspack_)package.json files
+
+#### `invenio-db` 2.7.1+oarepo.1.qijrpvzxccdjww27
+[2.7.0+oarepo.1.dlg32qv7l545cy2f → 2.7.1+oarepo.1.qijrpvzxccdjww27](https://github.com/inveniosoftware/invenio-db/compare/v2.7.0...v2.7.1)
+
+- [`658d5e3b`](https://github.com/inveniosoftware/invenio-db/commit/658d5e3b165d6e11e8986d8b9d9f822b25503356) release: v2.7.1
+- [`f235b6b6`](https://github.com/inveniosoftware/invenio-db/commit/f235b6b6f957f7e2b31cf61a2e3d70740e8f6239) build: bump min required Python to 3.11
+- [`363767b3`](https://github.com/inveniosoftware/invenio-db/commit/363767b3161d419d4ebd43f3caae8730b7267ae2) Fix ChoiceType rendering in alembic migrations
+
+#### `invenio-files-rest` 6.2.1
+[6.2.0 → 6.2.1](https://github.com/inveniosoftware/invenio-files-rest/compare/v6.2.0...v6.2.1)
+
+- [`2f3b1d75`](https://github.com/inveniosoftware/invenio-files-rest/commit/2f3b1d75a46a2f2aed34599b26c23598a94dedec) release: v6.2.1
+- [`d9bdec87`](https://github.com/inveniosoftware/invenio-files-rest/commit/d9bdec8776af9f36cff725265c0528a78f82bb45) fix(i18n): disable fuzzy compilation
+- [`799341c2`](https://github.com/inveniosoftware/invenio-files-rest/commit/799341c22ba64ca1cce27fee8fc62f3172b928f4) fix(i18n): clear fuzzy catalog headers
+- [`4d7b11bc`](https://github.com/inveniosoftware/invenio-files-rest/commit/4d7b11bc10d4b5cdbfe62c44eee3ba62191d9bd5) build: bump min required Python to 3.11
+- [`f5e30dee`](https://github.com/inveniosoftware/invenio-files-rest/commit/f5e30dee1f071a834f345f629400486c628b4c0c) fix(helpers): set filename for inline files
+
+#### `invenio-oauthclient` 9.4.0
+[9.3.0 → 9.4.0](https://github.com/inveniosoftware/invenio-oauthclient/compare/v9.3.0...v9.4.0)
+
+- [`a44f7836`](https://github.com/inveniosoftware/invenio-oauthclient/commit/a44f7836a9b63dcbed8612df16ddd63ae5883ab4) release: v9.4.0
+- [`dcf841a3`](https://github.com/inveniosoftware/invenio-oauthclient/commit/dcf841a3991c59d82e6a14604e34b5f685fae2d9) fix(signup): support ALTCHA captcha
+- [`3ff9f773`](https://github.com/inveniosoftware/invenio-oauthclient/commit/3ff9f77336d1908d567a52ba20626f76b80fd0ea) build: bump min required Python to 3.11
+
+#### `invenio-previewer` 7.0.1
+[7.0.0 → 7.0.1](https://github.com/inveniosoftware/invenio-previewer/compare/v7.0.0...v7.0.1)
+
+- [`bf715c48`](https://github.com/inveniosoftware/invenio-previewer/commit/bf715c48901545bc2ef81e2c5d431e8516b1493a) release: v7.0.1
+- [`cef617eb`](https://github.com/inveniosoftware/invenio-previewer/commit/cef617eb8e52c13cfd3d8654fb87fd2543460830) fix(zip): limit central directory size and warn on misaligned limits
+- [`645dd42f`](https://github.com/inveniosoftware/invenio-previewer/commit/645dd42ff97fc14d66cb86b070dc4c08a96c85ed) fix(webarchive): better doc security aspects
+- [`e1143418`](https://github.com/inveniosoftware/invenio-previewer/commit/e1143418f7ca8719c2ddf36d82943e19b16fd80c) fix(ipynb): disable image embedding
+
+#### `invenio-rdm-records` 38.2.0+oarepo.1.ktnrokb6bjtkog2m
+[38.1.0+oarepo.1.mqwpk2itgzblzv76 → 38.2.0+oarepo.1.ktnrokb6bjtkog2m](https://github.com/inveniosoftware/invenio-rdm-records/compare/v38.1.0...v38.2.0)
+
+- [`ec6a0308`](https://github.com/inveniosoftware/invenio-rdm-records/commit/ec6a0308302d12e0ab16e1edf5da1f35e2f2ea71) release: v38.2.0
+- [`e4ed221e`](https://github.com/inveniosoftware/invenio-rdm-records/commit/e4ed221e39dc298659f7fa666b4967ba66e7f5e8) refactor(serializers): replace pydash get with dict_lookup
+- [`08ceb928`](https://github.com/inveniosoftware/invenio-rdm-records/commit/08ceb928f4ed658f8883db91efddd25f060f42da) chore(deps): remove unused pydash
+- [`25b8331e`](https://github.com/inveniosoftware/invenio-rdm-records/commit/25b8331ed008728065eabe0ece2da5ad9507597e) refactor: use oaipmh API endpoint name in admin
+- [`bef57c9f`](https://github.com/inveniosoftware/invenio-rdm-records/commit/bef57c9f19794a6cae421284ce58e3be5b74efbc) fix: allow RDMVCSRelease to be constructed without a provider
+- [`06872b94`](https://github.com/inveniosoftware/invenio-rdm-records/commit/06872b94c144708a1e61d68f32fb34115ea1bf3c) fix(uppy): support removal of non-uploaded files
+
+#### `invenio-records` 6.2.1
+[6.2.0 → 6.2.1](https://github.com/inveniosoftware/invenio-records/compare/v6.2.0...v6.2.1)
+
+- [`03ed3687`](https://github.com/inveniosoftware/invenio-records/commit/03ed36878e48a7a7706131f06ed64281ef8ac12d) fix(relations): don't skip validation if one item is not a relation
+- [`65b57cb2`](https://github.com/inveniosoftware/invenio-records/commit/65b57cb25f3c0ccff50721a7006d8f0a775a1800) release: v6.2.1
+
+#### `invenio-records-resources` 11.3.0+oarepo.1.5ktytvi5nqtftqi6
+[11.2.0+oarepo.1.l2qp2l4cjkjoxyvd → 11.3.0+oarepo.1.5ktytvi5nqtftqi6](https://github.com/inveniosoftware/invenio-records-resources/compare/v11.2.0...v11.3.0)
+
+- [`7d4accf5`](https://github.com/inveniosoftware/invenio-records-resources/commit/7d4accf5ea6ac92a97b2e9c5f7d5cac82f176397) release: v11.3.0
+- [`73d4e57b`](https://github.com/inveniosoftware/invenio-records-resources/commit/73d4e57b88816ec1f47383438d692dd980ced4ec) fix(files): refuse zips with too many entries before parsing them
+- [`ca87f121`](https://github.com/inveniosoftware/invenio-records-resources/commit/ca87f1213ab22968c59656757ba3668cc6912b23) feat(container): add enabled/disabled service flag
+- [`d69c4d8e`](https://github.com/inveniosoftware/invenio-records-resources/commit/d69c4d8eaa0051a899a6eaf8f36f120bf6eac3d2) fix(files): limit zip central directory size before parsing
+- [`017fa940`](https://github.com/inveniosoftware/invenio-records-resources/commit/017fa940fec21ee0c9a2c5b7fb06ebc2e8834f21) fix(tests): enhance run-tests.sh
+
+#### `invenio-records-rest` 6.0.3
+[6.0.2 → 6.0.3](https://github.com/inveniosoftware/invenio-records-rest/compare/v6.0.2...v6.0.3)
+
+- [`01fff5d2`](https://github.com/inveniosoftware/invenio-records-rest/commit/01fff5d202c80566684c82a11551e3534bf9f99f) release: v6.0.3
+- [`3d2fc4bb`](https://github.com/inveniosoftware/invenio-records-rest/commit/3d2fc4bb3244c0cf928130bf1e8cdbb05f1adb1b) fix(i18n): disable fuzzy compilation
+- [`0fc3f15e`](https://github.com/inveniosoftware/invenio-records-rest/commit/0fc3f15ebedf3bb5f8e5b09de49abe15b71d8a88) fix(i18n): clear fuzzy catalog headers
+- [`7d8cddd3`](https://github.com/inveniosoftware/invenio-records-rest/commit/7d8cddd342a7f6d6ca0a6a5b974951460e00f1e4) build: bump min required Python to 3.11
+- [`df9a0813`](https://github.com/inveniosoftware/invenio-records-rest/commit/df9a0813f33e0d489c74cb168a08b799d6eb5890) fix: using `search_index_names` fixture
+- [`5cbd5cdf`](https://github.com/inveniosoftware/invenio-records-rest/commit/5cbd5cdf6a6df8708c1877c98eea405eaff864cf) chore: required version of pytest-invenio
+- [`6f4bed6c`](https://github.com/inveniosoftware/invenio-records-rest/commit/6f4bed6c22b9306b47681064cc8dacd0bec32a20) chore: use app fixture (and invenio-app) in the tests
+- [`2681c168`](https://github.com/inveniosoftware/invenio-records-rest/commit/2681c1689620fae3a4a83254784df5da4c9276a1) fix(review): removed app_config copy
+- [`c448b800`](https://github.com/inveniosoftware/invenio-records-rest/commit/c448b8004cc1f65e5ab1921cc676721f383b3fbc) chore: remove six
+
+#### `invenio-requests` 16.2.0+oarepo.1.qx2zc6a2icgkxifx
+[16.1.0+oarepo.1.54aayv5s6ydrai2k → 16.2.0+oarepo.1.qx2zc6a2icgkxifx](https://github.com/inveniosoftware/invenio-requests/compare/v16.1.0...v16.2.0)
+
+- [`3af69ebb`](https://github.com/inveniosoftware/invenio-requests/commit/3af69ebb38120b8c4072018f5467606a1e0e4a4d) release: v16.2.0
+- [`de7afead`](https://github.com/inveniosoftware/invenio-requests/commit/de7afead8de9d4ead65393e85c79ff3590faaebd) build: bump minimum required python version to 3.11
+- [`03528a68`](https://github.com/inveniosoftware/invenio-requests/commit/03528a68d77a5e0a70f558f8e8f1a17ed9dead81) ci: switch to tests-rdm-python bc module is rdm-specific
+- [`fed49c90`](https://github.com/inveniosoftware/invenio-requests/commit/fed49c903dd65eafd9c76b51937ffdc1bdcc9133) fix(mail): display full name instead of username on request comments
+- [`2b5f08ae`](https://github.com/inveniosoftware/invenio-requests/commit/2b5f08aee1886794103d5698b878191dd33af9bc) fix(mail): generic notification instead of created_by dict
+- [`2022f533`](https://github.com/inveniosoftware/invenio-requests/commit/2022f5338ccead8c4d5467006f3527a2074fd103) fix(mail): jinja user name helper method
+
+#### `invenio-s3` 6.1.1
+[6.1.0 → 6.1.1](https://github.com/inveniosoftware/invenio-s3/compare/v6.1.0...v6.1.1)
+
+- [`207eff54`](https://github.com/inveniosoftware/invenio-s3/commit/207eff548461b4acf6a11707ad0ef27c66b78dfa) release: v6.1.1
+- [`344371e9`](https://github.com/inveniosoftware/invenio-s3/commit/344371e9958decce3eeb1d3ff40b121b8b7d99b8) build: bump min required Python to 3.11
+- [`c6800305`](https://github.com/inveniosoftware/invenio-s3/commit/c680030539463526eeee4a83fe16cb6adc96a868) fix: set filename for inline files
+- [`15d61e17`](https://github.com/inveniosoftware/invenio-s3/commit/15d61e172f6dcc2a68a0b9fbb54fac4cf9058ace) tests: enable CI on maint and feature branches
+
+#### `invenio-search` 3.1.4+oarepo.1.zrzylgs6ojaohn5r
+[3.1.3+oarepo.2.ju5trmidvmah5tjo → 3.1.4+oarepo.1.zrzylgs6ojaohn5r](https://github.com/inveniosoftware/invenio-search/compare/v3.1.3...v3.1.4)
+
+- [`4b7a8125`](https://github.com/inveniosoftware/invenio-search/commit/4b7a8125c970fec12181e7a4aa31d64f04907f86) release: v3.1.4
+- [`1d6e7981`](https://github.com/inveniosoftware/invenio-search/commit/1d6e7981bce8727407f3b1626a5286ec9f551a0d) build: bump min required Python to 3.11
+- [`e4c71205`](https://github.com/inveniosoftware/invenio-search/commit/e4c71205007360be36f26264484650fb375574e0) chore: make conftest.py pytest-invenio compatible
+- [`f73e1b84`](https://github.com/inveniosoftware/invenio-search/commit/f73e1b8442b5377e0e6ad8981bba6aedd74736c5) feat: add the new search_index_names
+- [`4d29c46b`](https://github.com/inveniosoftware/invenio-search/commit/4d29c46b251f69d773d6a3d9d2debb61d8126f2e) chore: required version of pytest-invenio
+- [`384a8da8`](https://github.com/inveniosoftware/invenio-search/commit/384a8da82734505b5eb08d0686c2adac04eba35e) fix: added invenio-app as a test dependency
+- [`9678572b`](https://github.com/inveniosoftware/invenio-search/commit/9678572ba78acdf9f330d9fdf0f10ddae807e9b2) fix: adding postgresql optional dependency
+
+#### `invenio-users-resources` 14.2.0
+[14.1.0 → 14.2.0](https://github.com/inveniosoftware/invenio-users-resources/compare/v14.1.0...v14.2.0)
+
+- [`6fa32c80`](https://github.com/inveniosoftware/invenio-users-resources/commit/6fa32c8091eff92b72535924f31ea59b94dd88a2) release: v14.2.0
+- [`6d3a0f0f`](https://github.com/inveniosoftware/invenio-users-resources/commit/6d3a0f0ffe8c25fbf4c52d5b6bd0caf2fec13cb4) feat(user groups): include management state in api response
+- [`0b810c76`](https://github.com/inveniosoftware/invenio-users-resources/commit/0b810c764ba9951ffbbd96429dad349e632bd6b3) docs: remove docs directory and switch to md formatting
+- [`6db530e0`](https://github.com/inveniosoftware/invenio-users-resources/commit/6db530e00f9b444e5525088a7df23c364a28620c) fix(i18n): disable fuzzy compilation
+- [`4e71e395`](https://github.com/inveniosoftware/invenio-users-resources/commit/4e71e39543973fa154b823339455268ffdb23d82) fix(i18n): clear fuzzy catalog headers
+- [`59a1898e`](https://github.com/inveniosoftware/invenio-users-resources/commit/59a1898ed9457e5a752c41dc1834b0658f625a9e) build: bump min required Python to 3.14
+- [`ecaf0c87`](https://github.com/inveniosoftware/invenio-users-resources/commit/ecaf0c87d5cc951c775a0198e86f39dc3cb51946) chore(lint): lint according to Black 2026.12.0
+- [`10f302e1`](https://github.com/inveniosoftware/invenio-users-resources/commit/10f302e1cc62845d29caf6e1d70e543437f7687b) fix: allow username to be omitted
+- [`e8e48924`](https://github.com/inveniosoftware/invenio-users-resources/commit/e8e48924a4efb0448016354587f52dc9a3b5f5b0) ci: switch to tests-rdm-python bc module is rdm-specific
+
+#### `oarepo-app` 9.0.0rc6
+[9.0.0rc5 → 9.0.0rc6](https://github.com/oarepo/oarepo-app/compare/v9.0.0rc5...v9.0.0rc6)
+
+
+#### `oarepo-communities` 15.0.0a3
+[15.0.0a1 → 15.0.0a3](https://github.com/oarepo/oarepo-communities/compare/v15.0.0a1...v15.0.0a3)
+
+- [`31523995`](https://github.com/oarepo/oarepo-communities/commit/315239950be798d97811cee0fc4a63405fb6dfe2) feat: add global collections
+- [`b44b928c`](https://github.com/oarepo/oarepo-communities/commit/b44b928cccca80bc4bfe7abd61751f0b7f29d59a) fix: drop INVENIO_ prefix from collections config keys
+- [`3c18f298`](https://github.com/oarepo/oarepo-communities/commit/3c18f298090505eb4784b7a6ccb88a7a34d1c10f) fix: move oarepo-rdm to dependencies
+- [`2557d889`](https://github.com/oarepo/oarepo-communities/commit/2557d889695ea7b711a5d896d50e08d934fdd3ec) Add tests for global collections
+- [`a30d3e54`](https://github.com/oarepo/oarepo-communities/commit/a30d3e54aeb36a23680f3a4dca53de7b5c65ed10) Switch license headers to SPDX and apply lint fixes
+- [`c43df7e8`](https://github.com/oarepo/oarepo-communities/commit/c43df7e81b78e15121e7b35998a81b38bedbe0d3) fix: correct year in license headers
+- [`6037e0e9`](https://github.com/oarepo/oarepo-communities/commit/6037e0e959602a19ff5c04df4e8fb3f0f5051b14) fix: add COLLECTIONS_GLOBAL_ENABLED and drop hardcoded global slug
+- [`40d58c64`](https://github.com/oarepo/oarepo-communities/commit/40d58c6491a48c6cea8c01dfab9a7ee65ec08c81) fix: remove unnecessary pid_value injection into menu kwargs
+- [`e5f18eeb`](https://github.com/oarepo/oarepo-communities/commit/e5f18eebeb484dfcaac5636fc656186e78379c3a) test: merge duplicate menu visibility tests into one parametrized test
+- [`a64c4ed3`](https://github.com/oarepo/oarepo-communities/commit/a64c4ed3b599627d0499adfc6eb99a79407ffab2) test: use a constant for the collections UI URL
+- [`3a7d526c`](https://github.com/oarepo/oarepo-communities/commit/3a7d526c0e361f2fd3bb36fd605a37b6a3dd104f) fix: pass HEADER_PERMISSIONS as list to has_permissions_to
+- [`8e240a80`](https://github.com/oarepo/oarepo-communities/commit/8e240a8081b1aab929736a45233b5e8e67d4e4f8) [skip ci] Bump version to v15.0.0a2
+- [`104eb239`](https://github.com/oarepo/oarepo-communities/commit/104eb2397fce338c0282278561d4402ef755e959) fix: removed unneeded pytest-invenio
+
+#### `oarepo-rdm` 11.0.0a2
+[11.0.0a1 → 11.0.0a2](https://github.com/oarepo/oarepo-rdm/compare/v11.0.0a1...v11.0.0a2)
+
+- [`8a25c134`](https://github.com/oarepo/oarepo-rdm/commit/8a25c134621669fafbcd532b2f09fdb304e82dac) feat(deposit): show the file modification window in the files tab
+- [`fba78bd3`](https://github.com/oarepo/oarepo-rdm/commit/fba78bd3c8f0d9d4391746f9067783c5c72f448f) fix(deposit): pass allowEmptyFiles from the form config to the uploader
+- [`f6e03e08`](https://github.com/oarepo/oarepo-rdm/commit/f6e03e0881d147a8c3e9a26d6d10f3f631df1894) feat(deposit): lock the files tab while uploading, files section completion
+- [`55297abf`](https://github.com/oarepo/oarepo-rdm/commit/55297abfd48af8c4fed2d0db2ce439156eed96f0) chore(i18n): keep the license header of the generated messages index
+- [`94a5907d`](https://github.com/oarepo/oarepo-rdm/commit/94a5907d30be89fb2a28c3e61d9535b1d66ef4a1) fix(i18n): point @translations/oarepo_rdm at the oarepo_rdm_ui catalog
+
+#### `oarepo-runtime` 9.0.0a4
+[9.0.0a3 → 9.0.0a4](https://github.com/oarepo/oarepo-runtime/compare/v9.0.0a3...v9.0.0a4)
+
+- [`543419e8`](https://github.com/oarepo/oarepo-runtime/commit/543419e84c730940eea0fac66b0514803a79b5d8) fix: setuptools were pinned for pkg_resources, this pin has been removed as there are vulnerabilities it it
+- [`2b1aa09b`](https://github.com/oarepo/oarepo-runtime/commit/2b1aa09b1a901b284cf96713c3207dd7b358e8e8) [skip ci] Bump version to v9.0.0a3
 
 ---
 

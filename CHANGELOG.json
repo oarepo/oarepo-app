@@ -1,5 +1,899 @@
 [
   {
+    "version": "9.0.0rc6",
+    "breaking": false,
+    "packages": {
+      "ccmm-invenio": {
+        "version": "3.0.0a3",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "292760bf8b90b2b4241a909f96503eebb2bfe7d0",
+            "message": "Fix/agent role props main (#119)"
+          },
+          {
+            "commit": "c051c171d7ce4f22138de9c2be3ec64f4114d93e",
+            "message": "[skip ci] Bump version to v3.0.0a2"
+          }
+        ],
+        "previous_version": "3.0.0a2",
+        "github_url": "https://github.com/nrp-cz/ccmm-invenio/compare/v3.0.0a2...v3.0.0a3"
+      },
+      "invenio-access": {
+        "version": "7.2.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "7.2.0"
+      },
+      "invenio-accounts": {
+        "version": "10.1.0",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "14e2f26c32b5e9f5c299b916da11b33b282ae79d",
+            "message": "release: v10.1.0"
+          },
+          {
+            "commit": "e44cb401d4bdb3cae3c3d42534955eac06a9b34d",
+            "message": "chore(deps): replace maxminddb-geolite2 with iptocc (#581)"
+          },
+          {
+            "commit": "5058ef03ed8d82ca61c9e3324215e5c419c034e6",
+            "message": "build: bump min required Python to 3.11"
+          },
+          {
+            "commit": "2ad7eb3eca122611d97e29edcfd37813f1430edd",
+            "message": "release: v10.0.1"
+          },
+          {
+            "commit": "e782adeb8706c028d99fd2fb0acdd2343287b03b",
+            "message": "fix(webpack): make altcha bundle theme-independent"
+          },
+          {
+            "commit": "41c5a768f1226e8cb04f687cc4d2f97d7b24fd8e",
+            "message": "docs: switch to zensical and md format"
+          },
+          {
+            "commit": "6148bd8e1ae4f2a2786467d318d5476d47e40766",
+            "message": "tests: remove unused requests import"
+          },
+          {
+            "commit": "646dd33c38d502f772eac235c9d988636fafb4e8",
+            "message": "tests: we're past 3.9"
+          }
+        ],
+        "previous_version": "10.0.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-accounts/compare/v10.0.0...v10.1.0"
+      },
+      "invenio-administration": {
+        "version": "8.1.0+oarepo.1.ul54jkzk5m46usbe",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "8.1.0+oarepo.1.ul54jkzk5m46usbe"
+      },
+      "invenio-app": {
+        "version": "3.2.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "3.2.1"
+      },
+      "invenio-app-rdm": {
+        "version": "15.0.0b10.dev0+oarepo.1.664d5wwmzjib3qzg",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "15.0.0b10.dev0+oarepo.1.664d5wwmzjib3qzg"
+      },
+      "invenio-assets": {
+        "version": "4.2.10",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "fc91b657b53a37c566cef29063a2d2c6ecf39cff",
+            "message": "release: v4.2.10"
+          },
+          {
+            "commit": "b3305d7b7d4cf219e1e8b90b3639e1dbfb2e730b",
+            "message": "build: bump min required Python to 3.11"
+          },
+          {
+            "commit": "d71f56bce7208b3eb8aaf19f2b3cf381a66c7271",
+            "message": "feat(version): add tests to ensure same version py/js"
+          },
+          {
+            "commit": "5abf2b32d6be831b396132563fcb3f6085e1303c",
+            "message": "fix(version): in (rspack_)package.json files"
+          }
+        ],
+        "previous_version": "4.2.9",
+        "github_url": "https://github.com/inveniosoftware/invenio-assets/compare/v4.2.9...v4.2.10"
+      },
+      "invenio-audit-logs": {
+        "version": "5.2.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "5.2.0"
+      },
+      "invenio-banners": {
+        "version": "9.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "9.0.0"
+      },
+      "invenio-base": {
+        "version": "2.4.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.4.1"
+      },
+      "invenio-cache": {
+        "version": "3.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "3.0.2"
+      },
+      "invenio-celery": {
+        "version": "2.2.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.2.1"
+      },
+      "invenio-checks": {
+        "version": "13.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "13.0.0"
+      },
+      "invenio-collections": {
+        "version": "11.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "11.0.0"
+      },
+      "invenio-communities": {
+        "version": "30.0.2+oarepo.1.m2y2ze2t3bihytbz",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "30.0.2+oarepo.1.m2y2ze2t3bihytbz"
+      },
+      "invenio-config": {
+        "version": "1.1.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.1.1"
+      },
+      "invenio-db": {
+        "version": "2.7.1+oarepo.1.qijrpvzxccdjww27",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "658d5e3b165d6e11e8986d8b9d9f822b25503356",
+            "message": "release: v2.7.1"
+          },
+          {
+            "commit": "f235b6b6f957f7e2b31cf61a2e3d70740e8f6239",
+            "message": "build: bump min required Python to 3.11"
+          },
+          {
+            "commit": "363767b3161d419d4ebd43f3caae8730b7267ae2",
+            "message": "Fix ChoiceType rendering in alembic migrations"
+          }
+        ],
+        "previous_version": "2.7.0+oarepo.1.dlg32qv7l545cy2f",
+        "github_url": "https://github.com/inveniosoftware/invenio-db/compare/v2.7.0...v2.7.1"
+      },
+      "invenio-drafts-resources": {
+        "version": "12.0.0+oarepo.1.e3v6d67mzlwuve5v",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "12.0.0+oarepo.1.e3v6d67mzlwuve5v"
+      },
+      "invenio-files-rest": {
+        "version": "6.2.1",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "2f3b1d75a46a2f2aed34599b26c23598a94dedec",
+            "message": "release: v6.2.1"
+          },
+          {
+            "commit": "d9bdec8776af9f36cff725265c0528a78f82bb45",
+            "message": "fix(i18n): disable fuzzy compilation"
+          },
+          {
+            "commit": "799341c22ba64ca1cce27fee8fc62f3172b928f4",
+            "message": "fix(i18n): clear fuzzy catalog headers"
+          },
+          {
+            "commit": "4d7b11bc10d4b5cdbfe62c44eee3ba62191d9bd5",
+            "message": "build: bump min required Python to 3.11"
+          },
+          {
+            "commit": "f5e30dee1f071a834f345f629400486c628b4c0c",
+            "message": "fix(helpers): set filename for inline files"
+          }
+        ],
+        "previous_version": "6.2.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-files-rest/compare/v6.2.0...v6.2.1"
+      },
+      "invenio-formatter": {
+        "version": "5.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "5.0.3"
+      },
+      "invenio-i18n": {
+        "version": "4.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.3"
+      },
+      "invenio-indexer": {
+        "version": "6.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.0.2"
+      },
+      "invenio-jobs": {
+        "version": "12.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "12.0.2"
+      },
+      "invenio-jsonschemas": {
+        "version": "2.1.1+oarepo.1.dcdcs7yhenkuvvwt",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.1.1+oarepo.1.dcdcs7yhenkuvvwt"
+      },
+      "invenio-logging": {
+        "version": "4.3.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.3.1"
+      },
+      "invenio-mail": {
+        "version": "2.3.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.3.2"
+      },
+      "invenio-notifications": {
+        "version": "2.0.2+oarepo.1.lb3pw6u67cohtvlj",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.2+oarepo.1.lb3pw6u67cohtvlj"
+      },
+      "invenio-oaipmh-scythe": {
+        "version": "0.13.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "0.13.0"
+      },
+      "invenio-oaiserver": {
+        "version": "6.0.3+oarepo.1.momq7enwmswvfzv3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.0.3+oarepo.1.momq7enwmswvfzv3"
+      },
+      "invenio-oauth2server": {
+        "version": "6.2.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.2.0"
+      },
+      "invenio-oauthclient": {
+        "version": "9.4.0",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "a44f7836a9b63dcbed8612df16ddd63ae5883ab4",
+            "message": "release: v9.4.0"
+          },
+          {
+            "commit": "dcf841a3991c59d82e6a14604e34b5f685fae2d9",
+            "message": "fix(signup): support ALTCHA captcha"
+          },
+          {
+            "commit": "3ff9f77336d1908d567a52ba20626f76b80fd0ea",
+            "message": "build: bump min required Python to 3.11"
+          }
+        ],
+        "previous_version": "9.3.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-oauthclient/compare/v9.3.0...v9.4.0"
+      },
+      "invenio-pages": {
+        "version": "11.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "11.0.0"
+      },
+      "invenio-pidstore": {
+        "version": "4.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.3"
+      },
+      "invenio-previewer": {
+        "version": "7.0.1",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "bf715c48901545bc2ef81e2c5d431e8516b1493a",
+            "message": "release: v7.0.1"
+          },
+          {
+            "commit": "cef617eb8e52c13cfd3d8654fb87fd2543460830",
+            "message": "fix(zip): limit central directory size and warn on misaligned limits"
+          },
+          {
+            "commit": "645dd42ff97fc14d66cb86b070dc4c08a96c85ed",
+            "message": "fix(webarchive): better doc security aspects"
+          },
+          {
+            "commit": "e1143418f7ca8719c2ddf36d82943e19b16fd80c",
+            "message": "fix(ipynb): disable image embedding"
+          }
+        ],
+        "previous_version": "7.0.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-previewer/compare/v7.0.0...v7.0.1"
+      },
+      "invenio-queues": {
+        "version": "1.0.4",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.0.4"
+      },
+      "invenio-rdm-records": {
+        "version": "38.2.0+oarepo.1.ktnrokb6bjtkog2m",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "ec6a0308302d12e0ab16e1edf5da1f35e2f2ea71",
+            "message": "release: v38.2.0"
+          },
+          {
+            "commit": "e4ed221e39dc298659f7fa666b4967ba66e7f5e8",
+            "message": "refactor(serializers): replace pydash get with dict_lookup"
+          },
+          {
+            "commit": "08ceb928f4ed658f8883db91efddd25f060f42da",
+            "message": "chore(deps): remove unused pydash"
+          },
+          {
+            "commit": "25b8331ed008728065eabe0ece2da5ad9507597e",
+            "message": "refactor: use oaipmh API endpoint name in admin"
+          },
+          {
+            "commit": "bef57c9f19794a6cae421284ce58e3be5b74efbc",
+            "message": "fix: allow RDMVCSRelease to be constructed without a provider"
+          },
+          {
+            "commit": "06872b94c144708a1e61d68f32fb34115ea1bf3c",
+            "message": "fix(uppy): support removal of non-uploaded files"
+          }
+        ],
+        "previous_version": "38.1.0+oarepo.1.mqwpk2itgzblzv76",
+        "github_url": "https://github.com/inveniosoftware/invenio-rdm-records/compare/v38.1.0...v38.2.0"
+      },
+      "invenio-records": {
+        "version": "6.2.1",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "03ed36878e48a7a7706131f06ed64281ef8ac12d",
+            "message": "fix(relations): don't skip validation if one item is not a relation"
+          },
+          {
+            "commit": "65b57cb25f3c0ccff50721a7006d8f0a775a1800",
+            "message": "release: v6.2.1"
+          }
+        ],
+        "previous_version": "6.2.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-records/compare/v6.2.0...v6.2.1"
+      },
+      "invenio-records-files": {
+        "version": "4.0.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.1"
+      },
+      "invenio-records-permissions": {
+        "version": "4.1.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.1.0"
+      },
+      "invenio-records-resources": {
+        "version": "11.3.0+oarepo.1.5ktytvi5nqtftqi6",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "7d4accf5ea6ac92a97b2e9c5f7d5cac82f176397",
+            "message": "release: v11.3.0"
+          },
+          {
+            "commit": "73d4e57b88816ec1f47383438d692dd980ced4ec",
+            "message": "fix(files): refuse zips with too many entries before parsing them"
+          },
+          {
+            "commit": "ca87f1213ab22968c59656757ba3668cc6912b23",
+            "message": "feat(container): add enabled/disabled service flag"
+          },
+          {
+            "commit": "d69c4d8eaa0051a899a6eaf8f36f120bf6eac3d2",
+            "message": "fix(files): limit zip central directory size before parsing"
+          },
+          {
+            "commit": "017fa940fec21ee0c9a2c5b7fb06ebc2e8834f21",
+            "message": "fix(tests): enhance run-tests.sh"
+          }
+        ],
+        "previous_version": "11.2.0+oarepo.1.l2qp2l4cjkjoxyvd",
+        "github_url": "https://github.com/inveniosoftware/invenio-records-resources/compare/v11.2.0...v11.3.0"
+      },
+      "invenio-records-rest": {
+        "version": "6.0.3",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "01fff5d202c80566684c82a11551e3534bf9f99f",
+            "message": "release: v6.0.3"
+          },
+          {
+            "commit": "3d2fc4bb3244c0cf928130bf1e8cdbb05f1adb1b",
+            "message": "fix(i18n): disable fuzzy compilation"
+          },
+          {
+            "commit": "0fc3f15ebedf3bb5f8e5b09de49abe15b71d8a88",
+            "message": "fix(i18n): clear fuzzy catalog headers"
+          },
+          {
+            "commit": "7d8cddd342a7f6d6ca0a6a5b974951460e00f1e4",
+            "message": "build: bump min required Python to 3.11"
+          },
+          {
+            "commit": "df9a0813f33e0d489c74cb168a08b799d6eb5890",
+            "message": "fix: using `search_index_names` fixture"
+          },
+          {
+            "commit": "5cbd5cdf6a6df8708c1877c98eea405eaff864cf",
+            "message": "chore: required version of pytest-invenio"
+          },
+          {
+            "commit": "6f4bed6c22b9306b47681064cc8dacd0bec32a20",
+            "message": "chore: use app fixture (and invenio-app) in the tests"
+          },
+          {
+            "commit": "2681c1689620fae3a4a83254784df5da4c9276a1",
+            "message": "fix(review): removed app_config copy"
+          },
+          {
+            "commit": "c448b8004cc1f65e5ab1921cc676721f383b3fbc",
+            "message": "chore: remove six"
+          }
+        ],
+        "previous_version": "6.0.2",
+        "github_url": "https://github.com/inveniosoftware/invenio-records-rest/compare/v6.0.2...v6.0.3"
+      },
+      "invenio-records-ui": {
+        "version": "5.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "5.0.3"
+      },
+      "invenio-requests": {
+        "version": "16.2.0+oarepo.1.qx2zc6a2icgkxifx",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "3af69ebb38120b8c4072018f5467606a1e0e4a4d",
+            "message": "release: v16.2.0"
+          },
+          {
+            "commit": "de7afead8de9d4ead65393e85c79ff3590faaebd",
+            "message": "build: bump minimum required python version to 3.11"
+          },
+          {
+            "commit": "03528a68d77a5e0a70f558f8e8f1a17ed9dead81",
+            "message": "ci: switch to tests-rdm-python bc module is rdm-specific"
+          },
+          {
+            "commit": "fed49c903dd65eafd9c76b51937ffdc1bdcc9133",
+            "message": "fix(mail): display full name instead of username on request comments"
+          },
+          {
+            "commit": "2b5f08aee1886794103d5698b878191dd33af9bc",
+            "message": "fix(mail): generic notification instead of created_by dict"
+          },
+          {
+            "commit": "2022f5338ccead8c4d5467006f3527a2074fd103",
+            "message": "fix(mail): jinja user name helper method"
+          }
+        ],
+        "previous_version": "16.1.0+oarepo.1.54aayv5s6ydrai2k",
+        "github_url": "https://github.com/inveniosoftware/invenio-requests/compare/v16.1.0...v16.2.0"
+      },
+      "invenio-rest": {
+        "version": "4.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.2"
+      },
+      "invenio-s3": {
+        "version": "6.1.1",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "207eff548461b4acf6a11707ad0ef27c66b78dfa",
+            "message": "release: v6.1.1"
+          },
+          {
+            "commit": "344371e9958decce3eeb1d3ff40b121b8b7d99b8",
+            "message": "build: bump min required Python to 3.11"
+          },
+          {
+            "commit": "c680030539463526eeee4a83fe16cb6adc96a868",
+            "message": "fix: set filename for inline files"
+          },
+          {
+            "commit": "15d61e172f6dcc2a68a0b9fbb54fac4cf9058ace",
+            "message": "tests: enable CI on maint and feature branches"
+          }
+        ],
+        "previous_version": "6.1.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-s3/compare/v6.1.0...v6.1.1"
+      },
+      "invenio-search": {
+        "version": "3.1.4+oarepo.1.zrzylgs6ojaohn5r",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "4b7a8125c970fec12181e7a4aa31d64f04907f86",
+            "message": "release: v3.1.4"
+          },
+          {
+            "commit": "1d6e7981bce8727407f3b1626a5286ec9f551a0d",
+            "message": "build: bump min required Python to 3.11"
+          },
+          {
+            "commit": "e4c71205007360be36f26264484650fb375574e0",
+            "message": "chore: make conftest.py pytest-invenio compatible"
+          },
+          {
+            "commit": "f73e1b8442b5377e0e6ad8981bba6aedd74736c5",
+            "message": "feat: add the new search_index_names"
+          },
+          {
+            "commit": "4d29c46b251f69d773d6a3d9d2debb61d8126f2e",
+            "message": "chore: required version of pytest-invenio"
+          },
+          {
+            "commit": "384a8da82734505b5eb08d0686c2adac04eba35e",
+            "message": "fix: added invenio-app as a test dependency"
+          },
+          {
+            "commit": "9678572ba78acdf9f330d9fdf0f10ddae807e9b2",
+            "message": "fix: adding postgresql optional dependency"
+          }
+        ],
+        "previous_version": "3.1.3+oarepo.2.ju5trmidvmah5tjo",
+        "github_url": "https://github.com/inveniosoftware/invenio-search/compare/v3.1.3...v3.1.4"
+      },
+      "invenio-search-ui": {
+        "version": "6.0.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "6.0.0"
+      },
+      "invenio-sitemap": {
+        "version": "1.0.1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.0.1"
+      },
+      "invenio-stats": {
+        "version": "7.0.2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "7.0.2"
+      },
+      "invenio-theme": {
+        "version": "5.0.3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "5.0.3"
+      },
+      "invenio-userprofiles": {
+        "version": "7.1.0",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "7.1.0"
+      },
+      "invenio-users-resources": {
+        "version": "14.2.0",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "6fa32c8091eff92b72535924f31ea59b94dd88a2",
+            "message": "release: v14.2.0"
+          },
+          {
+            "commit": "6d3a0f0ffe8c25fbf4c52d5b6bd0caf2fec13cb4",
+            "message": "feat(user groups): include management state in api response"
+          },
+          {
+            "commit": "0b810c764ba9951ffbbd96429dad349e632bd6b3",
+            "message": "docs: remove docs directory and switch to md formatting"
+          },
+          {
+            "commit": "6db530e00f9b444e5525088a7df23c364a28620c",
+            "message": "fix(i18n): disable fuzzy compilation"
+          },
+          {
+            "commit": "4e71e39543973fa154b823339455268ffdb23d82",
+            "message": "fix(i18n): clear fuzzy catalog headers"
+          },
+          {
+            "commit": "59a1898ed9457e5a752c41dc1834b0658f625a9e",
+            "message": "build: bump min required Python to 3.14"
+          },
+          {
+            "commit": "ecaf0c87d5cc951c775a0198e86f39dc3cb51946",
+            "message": "chore(lint): lint according to Black 2026.12.0"
+          },
+          {
+            "commit": "10f302e1cc62845d29caf6e1d70e543437f7687b",
+            "message": "fix: allow username to be omitted"
+          },
+          {
+            "commit": "e8e48924a4efb0448016354587f52dc9a3b5f5b0",
+            "message": "ci: switch to tests-rdm-python bc module is rdm-specific"
+          }
+        ],
+        "previous_version": "14.1.0",
+        "github_url": "https://github.com/inveniosoftware/invenio-users-resources/compare/v14.1.0...v14.2.0"
+      },
+      "invenio-vocabularies": {
+        "version": "15.0.1+oarepo.1.ymkvah3apnzdbggw",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "15.0.1+oarepo.1.ymkvah3apnzdbggw"
+      },
+      "oarepo-antivirus": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-app": {
+        "version": "9.0.0rc6",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "9.0.0rc5",
+        "github_url": "https://github.com/oarepo/oarepo-app/compare/v9.0.0rc5...v9.0.0rc6"
+      },
+      "oarepo-ark": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-checks": {
+        "version": "4.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.0a1"
+      },
+      "oarepo-communities": {
+        "version": "15.0.0a3",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "315239950be798d97811cee0fc4a63405fb6dfe2",
+            "message": "feat: add global collections"
+          },
+          {
+            "commit": "b44b928cccca80bc4bfe7abd61751f0b7f29d59a",
+            "message": "fix: drop INVENIO_ prefix from collections config keys"
+          },
+          {
+            "commit": "3c18f298090505eb4784b7a6ccb88a7a34d1c10f",
+            "message": "fix: move oarepo-rdm to dependencies"
+          },
+          {
+            "commit": "2557d889695ea7b711a5d896d50e08d934fdd3ec",
+            "message": "Add tests for global collections"
+          },
+          {
+            "commit": "a30d3e54aeb36a23680f3a4dca53de7b5c65ed10",
+            "message": "Switch license headers to SPDX and apply lint fixes"
+          },
+          {
+            "commit": "c43df7e81b78e15121e7b35998a81b38bedbe0d3",
+            "message": "fix: correct year in license headers"
+          },
+          {
+            "commit": "6037e0e959602a19ff5c04df4e8fb3f0f5051b14",
+            "message": "fix: add COLLECTIONS_GLOBAL_ENABLED and drop hardcoded global slug"
+          },
+          {
+            "commit": "40d58c6491a48c6cea8c01dfab9a7ee65ec08c81",
+            "message": "fix: remove unnecessary pid_value injection into menu kwargs"
+          },
+          {
+            "commit": "e5f18eebeb484dfcaac5636fc656186e78379c3a",
+            "message": "test: merge duplicate menu visibility tests into one parametrized test"
+          },
+          {
+            "commit": "a64c4ed3b599627d0499adfc6eb99a79407ffab2",
+            "message": "test: use a constant for the collections UI URL"
+          },
+          {
+            "commit": "3a7d526c0e361f2fd3bb36fd605a37b6a3dd104f",
+            "message": "fix: pass HEADER_PERMISSIONS as list to has_permissions_to"
+          },
+          {
+            "commit": "8e240a8081b1aab929736a45233b5e8e67d4e4f8",
+            "message": "[skip ci] Bump version to v15.0.0a2"
+          },
+          {
+            "commit": "104eb2397fce338c0282278561d4402ef755e959",
+            "message": "fix: removed unneeded pytest-invenio"
+          }
+        ],
+        "previous_version": "15.0.0a1",
+        "github_url": "https://github.com/oarepo/oarepo-communities/compare/v15.0.0a1...v15.0.0a3"
+      },
+      "oarepo-config": {
+        "version": "4.0.0a3",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "4.0.0a3"
+      },
+      "oarepo-dashboard": {
+        "version": "10.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "10.0.0a1"
+      },
+      "oarepo-doi": {
+        "version": "9.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "9.0.0a1"
+      },
+      "oarepo-formats": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-glitchtip": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-invenio-typing-stubs": {
+        "version": "0.1.47",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "0.1.47"
+      },
+      "oarepo-kerberos": {
+        "version": "1.0.0a2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "1.0.0a2"
+      },
+      "oarepo-model": {
+        "version": "8.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "8.0.0a1"
+      },
+      "oarepo-oai-pmh-harvester": {
+        "version": "10.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "10.0.0a1"
+      },
+      "oarepo-oidc-einfra": {
+        "version": "10.0.0a2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "10.0.0a2"
+      },
+      "oarepo-previewer": {
+        "version": "2.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "2.0.0a1"
+      },
+      "oarepo-rdm": {
+        "version": "11.0.0a2",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "8a25c134621669fafbcd532b2f09fdb304e82dac",
+            "message": "feat(deposit): show the file modification window in the files tab"
+          },
+          {
+            "commit": "fba78bd3c8f0d9d4391746f9067783c5c72f448f",
+            "message": "fix(deposit): pass allowEmptyFiles from the form config to the uploader"
+          },
+          {
+            "commit": "f6e03e0881d147a8c3e9a26d6d10f3f631df1894",
+            "message": "feat(deposit): lock the files tab while uploading, files section completion"
+          },
+          {
+            "commit": "55297abfd48af8c4fed2d0db2ce439156eed96f0",
+            "message": "chore(i18n): keep the license header of the generated messages index"
+          },
+          {
+            "commit": "94a5907d30be89fb2a28c3e61d9535b1d66ef4a1",
+            "message": "fix(i18n): point @translations/oarepo_rdm at the oarepo_rdm_ui catalog"
+          }
+        ],
+        "previous_version": "11.0.0a1",
+        "github_url": "https://github.com/oarepo/oarepo-rdm/compare/v11.0.0a1...v11.0.0a2"
+      },
+      "oarepo-related-resources": {
+        "version": "8.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "8.0.0a1"
+      },
+      "oarepo-requests": {
+        "version": "12.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "12.0.0a1"
+      },
+      "oarepo-runtime": {
+        "version": "9.0.0a4",
+        "breaking": false,
+        "changes": [
+          {
+            "commit": "543419e84c730940eea0fac66b0514803a79b5d8",
+            "message": "fix: setuptools were pinned for pkg_resources, this pin has been removed as there are vulnerabilities it it"
+          },
+          {
+            "commit": "2b1aa09b1a901b284cf96713c3207dd7b358e8e8",
+            "message": "[skip ci] Bump version to v9.0.0a3"
+          }
+        ],
+        "previous_version": "9.0.0a3",
+        "github_url": "https://github.com/oarepo/oarepo-runtime/compare/v9.0.0a3...v9.0.0a4"
+      },
+      "oarepo-theme": {
+        "version": "8.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "8.0.0a1"
+      },
+      "oarepo-ui": {
+        "version": "15.0.0a5",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "15.0.0a5"
+      },
+      "oarepo-vocabularies": {
+        "version": "12.0.0a2",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "12.0.0a2"
+      },
+      "oarepo-workflows": {
+        "version": "10.0.0a1",
+        "breaking": false,
+        "changes": [],
+        "previous_version": "10.0.0a1"
+      }
+    },
+    "created": "2026-12-15T12:23:02.455605+00:00"
+  },
+  {
     "version": "9.0.0rc5",
     "breaking": false,
     "packages": {
