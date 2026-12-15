@@ -2,11 +2,29 @@
 
 ## Contents
 
+- [8.3.7](#837)
 - [8.3.6](#836)
 - [8.3.5](#835)
 - [8.3.4](#834)
 - [8.3.3](#833)
-- [8.3.2](#832)
+
+---
+
+## 8.3.7
+
+Released: **December 15, 2026 at 12:18 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 8.3.7
+[8.3.6 → 8.3.7](https://github.com/oarepo/oarepo-app/compare/v8.3.6...v8.3.7)
+
+
+#### `oarepo-doi` 8.0.3
+[8.0.2 → 8.0.3](https://github.com/oarepo/oarepo-doi/compare/v8.0.2...v8.0.3)
+
+- [`a1576380`](https://github.com/oarepo/oarepo-doi/commit/a157638016bd0988e945a3922ac51294985edddf) fix: use correct link class
+- [`958a555c`](https://github.com/oarepo/oarepo-doi/commit/958a555ce1ed3f0d6209eb05683b15c4f340e952) [skip ci] Bump version to v8.0.2
 
 ---
 

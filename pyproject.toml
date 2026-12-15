@@ -1,6 +1,6 @@
 [project]
 name = "oarepo-app"
-version = "8.3.6"
+version = "8.3.7"
 description = "Add your description here"
 readme = "README.md"
 authors = [
@@ -47,7 +47,7 @@ development = [
     "oarepo-ui>=14.2.2,<15.0.0",
     "oarepo-vocabularies>=11.0.2,<12.0.0",
     "oarepo-workflows>=9.0.1,<10.0.0",
-    "oarepo-doi>=8.0.2,<9.0.0",
+    "oarepo-doi>=8.0.3,<9.0.0",
     "oarepo-related-resources>=7.0.0,<8.0.0",
     "oarepo-previewer>=1.0.2,<2.0.0",
     "oarepo-formats>=1.1.0,<2.0.0",
@@ -84,7 +84,7 @@ production = [
     "oarepo-ui==14.2.2",
     "oarepo-vocabularies==11.0.2",
     "oarepo-workflows==9.0.1",
-    "oarepo-doi==8.0.2",
+    "oarepo-doi==8.0.3",
     "oarepo-related-resources==7.0.0",
     "oarepo-previewer==1.0.2",
     "oarepo-formats==1.1.0",
