@@ -2,11 +2,30 @@
 
 ## Contents
 
+- [8.3.8](#838)
 - [8.3.7](#837)
 - [8.3.6](#836)
 - [8.3.5](#835)
 - [8.3.4](#834)
-- [8.3.3](#833)
+
+---
+
+## 8.3.8
+
+Released: **December 18, 2026 at 18:31 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 8.3.8
+[8.3.7 → 8.3.8](https://github.com/oarepo/oarepo-app/compare/v8.3.7...v8.3.8)
+
+
+#### `oarepo-model` 7.0.2
+[7.0.1 → 7.0.2](https://github.com/oarepo/oarepo-model/compare/v7.0.1...v7.0.2)
+
+- [`97ed8919`](https://github.com/oarepo/oarepo-model/commit/97ed89197c278e913db3eab09320ccabeeb79d69) added option to add extra sort option to search options
+- [`9a25f260`](https://github.com/oarepo/oarepo-model/commit/9a25f260bfcb86c2860f003b4912c2f76548d74b) feat: add AddSortOption high-level customization
+- [`8607cd7d`](https://github.com/oarepo/oarepo-model/commit/8607cd7daa98772977c7a1e3e07e5983cad9dd04) [skip ci] Bump version to v7.0.1
 
 ---
 
