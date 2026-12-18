@@ -2,11 +2,42 @@
 
 ## Contents
 
+- [9.0.0rc7](#900rc7)
 - [9.0.0rc6](#900rc6)
 - [9.0.0rc5](#900rc5)
 - [9.0.0rc4](#900rc4)
 - [9.0.0rc3](#900rc3)
-- [9.0.0rc2](#900rc2)
+
+---
+
+## 9.0.0rc7
+
+Released: **December 18, 2026 at 18:42 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 9.0.0rc7
+[9.0.0rc6 → 9.0.0rc7](https://github.com/oarepo/oarepo-app/compare/v9.0.0rc6...v9.0.0rc7)
+
+
+#### `oarepo-config` 4.0.0a4
+[4.0.0a3 → 4.0.0a4](https://github.com/oarepo/oarepo-config/compare/v4.0.0a3...v4.0.0a4)
+
+- [`e3219e67`](https://github.com/oarepo/oarepo-config/commit/e3219e6772d0492bfac286fd32e952d0c82ca2ec) INVENIO_COLLECTIONS_COMMUNITY_SLUG configuration item added
+- [`3a958c0b`](https://github.com/oarepo/oarepo-config/commit/3a958c0bfe313dddf8d23dad0cf74e2c2e1d8803) added COLLECTIONS_MAX_TREES and COLLECTIONS_MAX_COLLECTIONS_PER_TREE config keys
+- [`bb838830`](https://github.com/oarepo/oarepo-config/commit/bb8388304a1c9bdbe8d338cbf509ed8ad2b72943) values and user configurability changes in collections configuration
+- [`5a9400e4`](https://github.com/oarepo/oarepo-config/commit/5a9400e4d71e2df3ed02ed196aa6c62962ac74cd) global collections community slug configurable;communities_collections_enabled renamed to enabled
+- [`b33ccfe0`](https://github.com/oarepo/oarepo-config/commit/b33ccfe0ab0f8c94a43df984cf7f3f6a43f1faec) community slug changed to generic string and added COLLECTIONS_GLOBAL_ENABLED option
+- [`1567ecda`](https://github.com/oarepo/oarepo-config/commit/1567ecda6b31056ce964eda900f60a85b7b5f61e) format
+- [`f81ed3b8`](https://github.com/oarepo/oarepo-config/commit/f81ed3b87ad1bc9729de508df6cd766eefab530d) review edits
+- [`1d3df1eb`](https://github.com/oarepo/oarepo-config/commit/1d3df1eba0e4998c3d6a035fe1f20ceeb2bb03dd) added tests
+- [`bc7cd62c`](https://github.com/oarepo/oarepo-config/commit/bc7cd62c9a7386aadc4c8a3aeab3a61b1fd33946) [skip ci] Bump version to v4.0.0a3
+
+#### `oarepo-model` 8.0.0a2
+[8.0.0a1 → 8.0.0a2](https://github.com/oarepo/oarepo-model/compare/v8.0.0a1...v8.0.0a2)
+
+- [`eb6d4adc`](https://github.com/oarepo/oarepo-model/commit/eb6d4adca41907a541a392424473371f16a6e599) added option to add extra sort option to search options
+- [`0e06ec2c`](https://github.com/oarepo/oarepo-model/commit/0e06ec2c21bc5e895e373e4326b55004586cae66) feat: add AddSortOption high-level customization
 
 ---
 
