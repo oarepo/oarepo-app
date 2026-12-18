@@ -1,6 +1,6 @@
 [project]
 name = "oarepo-app"
-version = "9.0.0rc6"
+version = "9.0.0rc7"
 description = "Add your description here"
 readme = "README.md"
 authors = [
@@ -33,12 +33,12 @@ antivirus-development = [
 development = [
     "oarepo[s3]>=15.0.0b10.dev0,<16.0.0",
     "marshmallow-i18n-messages>=0.1.0,<1.0.0",
-    "oarepo-config>=4.0.0a3,<5.0.0",
+    "oarepo-config>=4.0.0a4,<5.0.0",
     "oarepo-communities>=15.0.0a3,<16.0.0",
     "oarepo-dashboard>=10.0.0a1,<11.0.0",
     "oarepo-glitchtip>=2.0.0a1,<3.0.0",
     "oarepo-invenio-typing-stubs>=0.1.47,<1.0.0",
-    "oarepo-model>=8.0.0a1,<9.0.0",
+    "oarepo-model>=8.0.0a2,<9.0.0",
     "oarepo-oidc-einfra>=10.0.0a2,<11.0.0",
     "oarepo-rdm>=11.0.0a2,<12.0.0",
     "oarepo-requests>=12.0.0a1,<13.0.0",
@@ -61,12 +61,12 @@ tests = [
 production = [
     "oarepo[s3]==15.0.0b10.dev0+3.rdm.15.0.0b10.dev0",
     "marshmallow-i18n-messages==0.4.1",
-    "oarepo-config==4.0.0a3",
+    "oarepo-config==4.0.0a4",
     "oarepo-communities==15.0.0a3",
     "oarepo-dashboard==10.0.0a1",
     "oarepo-glitchtip==2.0.0a1",
     "oarepo-invenio-typing-stubs==0.1.47",
-    "oarepo-model==8.0.0a1",
+    "oarepo-model==8.0.0a2",
     "oarepo-oidc-einfra==10.0.0a2",
     "oarepo-rdm==11.0.0a2",
     "oarepo-requests==12.0.0a1",
