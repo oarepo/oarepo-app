@@ -2,11 +2,37 @@
 
 ## Contents
 
+- [9.0.0rc8](#900rc8)
 - [9.0.0rc7](#900rc7)
 - [9.0.0rc6](#900rc6)
 - [9.0.0rc5](#900rc5)
 - [9.0.0rc4](#900rc4)
-- [9.0.0rc3](#900rc3)
+
+---
+
+## 9.0.0rc8
+
+Released: **December 19, 2026 at 17:44 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 9.0.0rc8
+[9.0.0rc7 → 9.0.0rc8](https://github.com/oarepo/oarepo-app/compare/v9.0.0rc7...v9.0.0rc8)
+
+
+#### `oarepo-theme` 8.0.0a2
+[8.0.0a1 → 8.0.0a2](https://github.com/oarepo/oarepo-theme/compare/v8.0.0a1...v8.0.0a2)
+
+- [`0c17cf19`](https://github.com/oarepo/oarepo-theme/commit/0c17cf192563b6e442a42206074daefa534c7b19) fix: fix webpack tests - nonthemed webpack
+- [`aaf58d62`](https://github.com/oarepo/oarepo-theme/commit/aaf58d6246a71864691d75a5645710de080e77c3) freeze oarepo-cli version
+
+#### `oarepo-ui` 15.0.0a7
+[15.0.0a5 → 15.0.0a7](https://github.com/oarepo/oarepo-ui/compare/v15.0.0a5...v15.0.0a7)
+
+- [`fb35e58f`](https://github.com/oarepo/oarepo-ui/commit/fb35e58f55b756a174b388885dd11430dff81f4c) fix: type UIResource constructor to take its UI config
+- [`f2415410`](https://github.com/oarepo/oarepo-ui/commit/f241541073b7ed97f55509e8ebfcb5ccdc449773) [skip ci] Bump version to v15.0.0a6
+- [`393af94f`](https://github.com/oarepo/oarepo-ui/commit/393af94f59c93a648b50d436e8bc02298005868c) fix: non-themed pywebpack support
+- [`fa1a8035`](https://github.com/oarepo/oarepo-ui/commit/fa1a8035586ee517e63ba724e4400441ba8f3ad1) [skip ci] Bump version to v15.0.0a5
 
 ---
 
