@@ -2,11 +2,30 @@
 
 ## Contents
 
+- [8.3.9](#839)
 - [8.3.8](#838)
 - [8.3.7](#837)
 - [8.3.6](#836)
 - [8.3.5](#835)
-- [8.3.4](#834)
+
+---
+
+## 8.3.9
+
+Released: **December 19, 2026 at 17:31 UTC**
+
+### Updated packages
+
+#### `oarepo-app` 8.3.9
+[8.3.8 → 8.3.9](https://github.com/oarepo/oarepo-app/compare/v8.3.8...v8.3.9)
+
+
+#### `oarepo-theme` 7.0.2
+[7.0.1 → 7.0.2](https://github.com/oarepo/oarepo-theme/compare/v7.0.1...v7.0.2)
+
+- [`5187448c`](https://github.com/oarepo/oarepo-theme/commit/5187448c1498edafbf58f0e574283844a03b5eec) fix: fix webpack tests - nonthemed webpack
+- [`ee966ab4`](https://github.com/oarepo/oarepo-theme/commit/ee966ab4372deb29144925383a772ed56f210adb) pin: oarepo-cli version
+- [`bb945c7f`](https://github.com/oarepo/oarepo-theme/commit/bb945c7f3e24dd179735f28db340eb6f09127cbd) [skip ci] Bump version to v7.0.1
 
 ---
 
